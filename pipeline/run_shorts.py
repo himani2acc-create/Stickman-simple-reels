@@ -6,6 +6,9 @@ Environment (set by .github/workflows/shorts.yml):
   ART_STYLE    optional fallback style when the package has no art_style; empty or random = one of the six styles at random
   BUFFER_TOKEN Buffer token (secret). Channels are looked up from it: the reel goes to all connected YouTube and Instagram channels, no ids needed
 
+Hosting: the video goes to a GitHub Release first and only that link is given to Buffer. Only when Buffer does not accept it,
+the free temporary hosts are used (pipeline/hosting.py).
+
 Voice: Gemini prebuilt voice Iapetus with the delivery style written for the script (package voice_style), see pipeline/voice_patch.py.
 Images: Flux Schnell on Cloudflare (CF_ACCOUNT_ID / CF_API_TOKEN and the _2 pair). Look: plain black background, no music (pipeline/look_patch.py).
 """
@@ -19,7 +22,7 @@ import traceback
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, ROOT)
 
-from pipeline import buffer, package, styles, voice_patch  # noqa: E402
+from pipeline import buffer, hosting, package, styles, voice_patch  # noqa: E402
 
 OUT_DIR = os.environ.get('OUT_DIR', 'output')
 WORK_DIR = os.environ.get('WORK_DIR', 'work')
@@ -116,17 +119,37 @@ def validate_output():
     return result, urls, duration
 
 
+def _accepted(out):
+    return any(k.startswith(('YouTube', 'Instagram')) for k in out['post_ids'])
+
+
 def publish_to_buffer(urls, title, description):
-    """Try each hosted URL until at least one YouTube or Instagram channel accepts the post.
+    """Give Buffer the GitHub link first. Only when no YouTube or Instagram channel accepts it (or any other link already given),
+    upload to the free temporary hosts and try those links, one after another.
 
     post_ids keys start with 'YouTube' or 'Instagram' (plus ': <channel name>' when several channels of a kind are connected)."""
     last = None
+    tried = []
     for url in urls:
         out = buffer.publish(url, title, description)
         last = out
-        if any(k.startswith(('YouTube', 'Instagram')) for k in out['post_ids']):
+        tried.append(url)
+        if _accepted(out):
             return out
-        log('no required channel accepted ' + url + ', trying the next host')
+        log('no required channel accepted ' + url + ', trying the next link')
+    log('Buffer did not accept the GitHub link, uploading to the temporary hosts')
+    for url in hosting.temp_hosts(os.path.join(OUT_DIR, 'video.mp4')):
+        if url in tried:
+            continue
+        out = buffer.publish(url, title, description)
+        if last:
+            out['warnings'] = (last.get('warnings') or []) + out['warnings']
+        last = out
+        tried.append(url)
+        if _accepted(out):
+            out['warnings'].append('Posted through a temporary host (the GitHub link was not accepted by Buffer)')
+            return out
+        log('no required channel accepted ' + url)
     return last
 
 
