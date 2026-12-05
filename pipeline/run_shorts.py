@@ -4,6 +4,7 @@
 Environment (set by .github/workflows/shorts.yml):
   PACKAGE      the package JSON from Claude chat, see pipeline/package.py (required)
   ART_STYLE    optional fallback style when the package has no art_style; empty or random = one of the six styles at random
+  BUFFER_TOKEN Buffer token (secret). Channels are looked up from it: the reel goes to all connected YouTube and Instagram channels, no ids needed
 
 Voice: Gemini prebuilt voice Iapetus with the delivery style written for the script (package voice_style), see pipeline/voice_patch.py.
 Images: Flux Schnell on Cloudflare (CF_ACCOUNT_ID / CF_API_TOKEN and the _2 pair). Look: plain black background, no music (pipeline/look_patch.py).
@@ -116,12 +117,14 @@ def validate_output():
 
 
 def publish_to_buffer(urls, title, description):
-    """Try each hosted URL until YouTube or Instagram accepts the post."""
+    """Try each hosted URL until at least one YouTube or Instagram channel accepts the post.
+
+    post_ids keys start with 'YouTube' or 'Instagram' (plus ': <channel name>' when several channels of a kind are connected)."""
     last = None
     for url in urls:
         out = buffer.publish(url, title, description)
         last = out
-        if out['post_ids'].get('YouTube') or out['post_ids'].get('Instagram'):
+        if any(k.startswith(('YouTube', 'Instagram')) for k in out['post_ids']):
             return out
         log('no required channel accepted ' + url + ', trying the next host')
     return last
