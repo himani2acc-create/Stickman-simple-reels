@@ -1,7 +1,10 @@
 """Buffer publishing: port of the n8n node 'Schedule on Buffer (YouTube + Instagram + Facebook)'.
 
-BUFFER_TOKEN comes from a GitHub Secret. The channel ids come from repository variables:
-BUFFER_YOUTUBE_CHANNEL_ID, BUFFER_INSTAGRAM_CHANNEL_ID and (optional) BUFFER_FACEBOOK_CHANNEL_ID.
+BUFFER_TOKEN comes from a GitHub Secret. That is all that is needed: no channel ids.
+The reel goes to every YouTube and every Instagram channel connected to the Buffer account (looked up through the API with the token),
+and to the Facebook channel when one can be picked.
+Optional overrides (repository variables) when you want to limit it to specific channels, comma separated for several:
+BUFFER_YOUTUBE_CHANNEL_ID, BUFFER_INSTAGRAM_CHANNEL_ID, BUFFER_FACEBOOK_CHANNEL_ID.
 The token is never logged: every message that leaves this module is passed through redact().
 
 Thumbnail: Buffer's API rejects a custom thumbnail image on a video (thumbnailUrl), so the renderer puts the thumbnail at the very end of the
@@ -77,10 +80,23 @@ def cap_tags(text, n):
 
 
 def list_channels(token=None):
+    """Every channel of every organization the token can see: [{'id', 'name', 'service'}, ...]."""
     orgs = call('query { account { organizations { id } } }', token)
-    org_id = orgs['account']['organizations'][0]['id']
-    data = call('query { channels(input: { organizationId: ' + json.dumps(org_id) + ' }) { id name service } }', token)
-    return data.get('channels') or []
+    out = []
+    for org in (orgs.get('account') or {}).get('organizations') or []:
+        data = call('query { channels(input: { organizationId: ' + json.dumps(org['id']) + ' }) { id name service } }', token)
+        out.extend(data.get('channels') or [])
+    return out
+
+
+def _targets(channels, service, label, env_name):
+    """[(display name, channel id)] for one service: the ids in the optional env override, else all connected channels of that service."""
+    ids = [x.strip() for x in os.environ.get(env_name, '').split(',') if x.strip()]
+    if ids:
+        pairs = [(i, None) for i in ids]
+    else:
+        pairs = [(c.get('id'), c.get('name')) for c in channels() if str(c.get('service')).lower() == service and c.get('id')]
+    return [(label if len(pairs) == 1 else label + ': ' + str(cname or cid), cid) for cid, cname in pairs]
 
 
 def _create_post(token, channel_id, text, due_at, video_url, metadata, thumb_offset=0):
@@ -116,26 +132,38 @@ def due_at(seconds=60):
 
 
 def publish(video_url, title, description, thumbnail_offset_ms=0):
-    """Schedule the video on YouTube and Instagram (required) and Facebook (best effort).
+    """Schedule the video on all YouTube and Instagram channels (required) and Facebook (best effort).
 
+    No channel ids needed: channels are looked up from the Buffer account with BUFFER_TOKEN.
     thumbnail_offset_ms: position of the thumbnail frame in the video (the end frame added by pipeline/thumb_frame.py), 0 = none.
     Sent to Instagram only (the only one of the three channels Buffer supports it for).
     Returns {'results': [...], 'errors': [...], 'warnings': [...], 'post_ids': {...}}.
+    post_ids keys start with 'YouTube' / 'Instagram' / 'Facebook' (followed by ': <channel name>' when there are several of a kind).
     'errors' lists YouTube / Instagram failures; the caller decides what that means for the run."""
     token = _token()
-    yt_id = os.environ.get('BUFFER_YOUTUBE_CHANNEL_ID', '').strip()
-    ig_id = os.environ.get('BUFFER_INSTAGRAM_CHANNEL_ID', '').strip()
-    fb_id = os.environ.get('BUFFER_FACEBOOK_CHANNEL_ID', '').strip()
-    if not yt_id or not ig_id:
-        chans = [{'id': c.get('id'), 'name': c.get('name'), 'service': c.get('service')} for c in list_channels(token)]
-        raise RuntimeError('Set the BUFFER_YOUTUBE_CHANNEL_ID and BUFFER_INSTAGRAM_CHANNEL_ID repository variables. '
-                           'Your Buffer channels: ' + json.dumps(chans, ensure_ascii=False))
+    cache = []
+
+    def channels():
+        if not cache:
+            cache.append(list_channels(token))
+        return cache[0]
+
+    yt = _targets(channels, 'youtube', 'YouTube', 'BUFFER_YOUTUBE_CHANNEL_ID')
+    ig = _targets(channels, 'instagram', 'Instagram', 'BUFFER_INSTAGRAM_CHANNEL_ID')
+    out = {'results': [], 'errors': [], 'warnings': [], 'post_ids': {}}
+    if not yt:
+        out['errors'].append('YouTube: no YouTube channel connected in Buffer')
+    if not ig:
+        out['errors'].append('Instagram: no Instagram channel connected in Buffer')
+    if not yt and not ig:
+        raise RuntimeError('No YouTube or Instagram channel found in Buffer. Your Buffer channels: ' +
+                           json.dumps([{'name': c.get('name'), 'service': c.get('service')} for c in channels()], ensure_ascii=False))
     title = str(title)[:100]
     due = due_at(60)
-    out = {'results': [], 'errors': [], 'warnings': [], 'post_ids': {}}
     short = cap_tags(title + NL + NL + description, 5)
-    jobs = [('YouTube', yt_id, description, 'youtube: { title: ' + json.dumps(title, ensure_ascii=False) + ', categoryId: "22" }', 0),
-            ('Instagram', ig_id, short, 'instagram: { type: reel, shouldShareToFeed: true }', int(thumbnail_offset_ms or 0))]
+    yt_meta = 'youtube: { title: ' + json.dumps(title, ensure_ascii=False) + ', categoryId: "22" }'
+    ig_meta = 'instagram: { type: reel, shouldShareToFeed: true }'
+    jobs = [(n, cid, description, yt_meta, 0) for n, cid in yt] + [(n, cid, short, ig_meta, int(thumbnail_offset_ms or 0)) for n, cid in ig]
     for name, cid, text, meta, offset in jobs:
         try:
             pid = _post(token, name, cid, text, due, video_url, meta, offset, out)
@@ -146,16 +174,18 @@ def publish(video_url, title, description, thumbnail_offset_ms=0):
             out['errors'].append(name + ': ' + redact(e)[:300])
             log(name + ' failed: ' + redact(e)[:200])
     try:
-        if not fb_id:
-            fbs = [c for c in list_channels(token) if str(c.get('service')).lower() == 'facebook']
+        fb_ids = [x.strip() for x in os.environ.get('BUFFER_FACEBOOK_CHANNEL_ID', '').split(',') if x.strip()]
+        if not fb_ids:
+            fbs = [c for c in channels() if str(c.get('service')).lower() == 'facebook']
             pick = fbs[0] if len(fbs) == 1 else next((c for c in fbs if re.search(r'8\s*minute', str(c.get('name')), re.I)), None)
             if not pick:
                 raise RuntimeError('several Facebook channels found, set BUFFER_FACEBOOK_CHANNEL_ID: ' + json.dumps(fbs, ensure_ascii=False)
                                    if fbs else 'no Facebook channel found in Buffer')
-            fb_id = pick['id']
-        pid = _post(token, 'Facebook', fb_id, short, due, video_url, 'facebook: { type: reel }', 0, out)
-        out['results'].append('Facebook scheduled')
-        out['post_ids']['Facebook'] = pid
+            fb_ids = [pick['id']]
+        for fb_id in fb_ids:
+            pid = _post(token, 'Facebook', fb_id, short, due, video_url, 'facebook: { type: reel }', 0, out)
+            out['results'].append('Facebook scheduled')
+            out['post_ids']['Facebook' if len(fb_ids) == 1 else 'Facebook: ' + fb_id] = pid
     except Exception as e:  # noqa
         out['warnings'].append('Facebook: ' + redact(e)[:300])
     return out
