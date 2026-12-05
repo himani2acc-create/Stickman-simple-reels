@@ -1,14 +1,13 @@
-"""Temporary public hosting of the finished reel so Buffer can fetch it by URL.
+"""Public hosting of the finished reel so Buffer can fetch it by URL.
 
-Replaces render_hindi.upload_video (patched in run_hindi.py). Every host is tried, each URL is checked to really serve a video,
-and the working URLs are returned in order (run_shorts.publish_to_buffer tries them one after another).
+Replaces render_hindi.upload_video (patched in run_hindi.py).
 
-Hosts, in order:
-  1. GitHub Release of this repo (public repo, free, no extra key; needs GH_TOKEN, passed by shorts.yml). Most reliable.
-  2. litterbox.catbox.moe (temporary, 72 hours)
-  3. tmpfiles.org (temporary, about 1 hour; direct /dl/ link)
-  4. 0x0.st
-  5. catbox.moe and uguu.se (the old hosts, last)
+Order of use:
+  1. upload_video(): ONLY the GitHub Release of this repo (public repo, free, needs GH_TOKEN from shorts.yml). Its link is checked and,
+     when it serves the video, it is the only URL returned. (A browser may download this link instead of playing it: that is normal,
+     Buffer just needs the raw file.)
+  2. temp_hosts(): the free temporary hosts (litterbox, tmpfiles, 0x0.st, catbox, uguu). Used only when the GitHub upload or link check
+     fails here, or later by pipeline/run_shorts.py when Buffer did not accept the GitHub link.
 """
 import os
 import time
@@ -83,8 +82,7 @@ def _uguu(path):
     return r.text.strip() if r.status_code == 200 else ''
 
 
-HOSTS = [('github release', _github_release), ('litterbox', _litterbox), ('tmpfiles', _tmpfiles),
-         ('0x0.st', _0x0), ('catbox', _catbox), ('uguu', _uguu)]
+TEMP_HOSTS = [('litterbox', _litterbox), ('tmpfiles', _tmpfiles), ('0x0.st', _0x0), ('catbox', _catbox), ('uguu', _uguu)]
 
 
 def serves_video(url, min_bytes=100000):
@@ -101,23 +99,26 @@ def serves_video(url, min_bytes=100000):
         return False
 
 
-def upload_video(path, want=3):
+def _try(name, fn, path):
+    for attempt in range(2):
+        try:
+            url = fn(path)
+            if url.startswith('http'):
+                return url
+            log(name + ' gave no link: ' + url[:100])
+        except Exception as e:  # noqa
+            log(name + ' failed (try ' + str(attempt + 1) + '/2): ' + str(e)[:150])
+        time.sleep(3)
+    return ''
+
+
+def temp_hosts(path, want=2):
+    """Upload to the free temporary hosts until `want` links that serve a video are found. Returns the working URLs (else unchecked ones)."""
     good, unverified = [], []
-    for name, fn in HOSTS:
+    for name, fn in TEMP_HOSTS:
         if len(good) >= want:
             break
-        url = ''
-        for attempt in range(2):
-            try:
-                url = fn(path)
-                if url.startswith('http'):
-                    break
-                log(name + ' gave no link: ' + url[:100])
-                url = ''
-            except Exception as e:  # noqa
-                log(name + ' failed (try ' + str(attempt + 1) + '/2): ' + str(e)[:150])
-                url = ''
-            time.sleep(3)
+        url = _try(name, fn, path)
         if not url:
             continue
         if serves_video(url):
@@ -127,3 +128,13 @@ def upload_video(path, want=3):
             log('uploaded to ' + name + ' but the link does not serve a video: ' + url)
             unverified.append(url)
     return good or unverified
+
+
+def upload_video(path):
+    """GitHub Release only. Temporary hosts are used here only when the GitHub link cannot be made or fails the check."""
+    gh = _try('github release', _github_release, path)
+    if gh and serves_video(gh):
+        log('uploaded to the GitHub release (checked ok): ' + gh)
+        return [gh]
+    log('GitHub release link not usable' + (' (does not serve a video): ' + gh if gh else '') + ', using the temporary hosts instead')
+    return temp_hosts(path) + ([gh] if gh else [])
