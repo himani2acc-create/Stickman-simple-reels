@@ -1,31 +1,31 @@
 {
-  "title": "रिश्ते में चुप्पी सबसे बड़ा ज़हर है",
-  "description": "जब रिश्ते में बातें बंद हो जाती हैं, तो दूरी अपने आप बढ़ने लगती है। अपने जीवनसाथी को ये ज़रूर भेजिए।",
-  "hashtags": ["रिश्ते", "प्यार", "रिलेशनशिप", "जीवनसाथी", "Reels"],
-  "hook": "लड़ाई से नहीं, चुप्पी से टूटते हैं रिश्ते",
+  "title": "अपनों को वक़्त दो, वरना वक़्त निकल जाएगा",
+  "description": "हम पैसे कमाने में इतने खो जाते हैं कि जिनके लिए कमा रहे हैं, उन्हीं के लिए वक़्त नहीं बचता। आज अपने किसी अपने को ये ज़रूर भेजिए।",
+  "hashtags": ["परिवार", "माँबाप", "ज़िंदगी", "जीवनसीख", "Reels"],
+  "hook": "जिनके लिए कमा रहे हो, उन्हीं के लिए वक़्त नहीं?",
   "art_style": "stickman_sepia",
   "voice_style": "धीमी, भावुक और अपनेपन वाली आवाज़, जैसे कोई करीबी दोस्त दिल की बात समझा रहा हो",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "रिश्ते लड़ाई से नहीं टूटते,",
-      "image_prompt": "A simple hand-drawn stickman couple sitting on opposite ends of a sofa, both looking away from each other, a big empty gap between them, soft sepia pencil sketch style, plain solid black background, centered composition, vertical 9:16 frame"
+      "narration": "हम सब भाग रहे हैं, कमाने के लिए, कुछ बनने के लिए,",
+      "image_prompt": "A simple hand-drawn stickman running fast with a briefcase and a phone in hand, a clock floating behind him, soft sepia pencil sketch style, plain solid black background, centered composition, vertical 9:16 frame"
     },
     {
-      "narration": "वो टूटते हैं उस चुप्पी से, जब दोनों कुछ कहना चाहते हैं पर कहते नहीं।",
-      "image_prompt": "A lonely stickman sitting at a table at night holding a phone, a glowing thought bubble with an unsent message, sepia pencil sketch style, plain solid black background, emotional mood, vertical 9:16 frame"
+      "narration": "और घर पर माँ-बाप चुपचाप हमारे फ़ोन का इंतज़ार करते रहते हैं।",
+      "image_prompt": "Two elderly stickmen sitting together on a small bench at night, looking at an old phone placed between them, a warm dim lamp glowing above, sepia pencil sketch style, plain solid black background, emotional mood, vertical 9:16 frame"
     },
     {
-      "narration": "छोटी-छोटी बातें जमा होती हैं, और एक दिन दीवार बन जाती हैं।",
-      "image_prompt": "Two stickmen on either side of a growing wall built from small bricks labeled with tiny hearts cracked in half, sepia pencil sketch style, plain solid black background, symbolic and emotional, vertical 9:16 frame"
+      "narration": "वो हमसे पैसे नहीं माँगते, बस थोड़ा सा वक़्त माँगते हैं।",
+      "image_prompt": "An elderly stickman holding out an open empty hand toward a small glowing clock instead of coins, gentle warm light, sepia pencil sketch style, plain solid black background, symbolic and tender, vertical 9:16 frame"
     },
     {
-      "narration": "इसलिए जो दिल में है, आज ही कह दो।",
-      "image_prompt": "A stickman turning toward the other stickman and speaking gently with open hands, a warm glowing heart floating between them, sepia pencil sketch style, plain solid black background, hopeful mood, vertical 9:16 frame"
+      "narration": "आज किसी बहाने से मत टालना, उन्हें फ़ोन करो, उनके पास बैठो।",
+      "image_prompt": "A stickman putting down his briefcase and sitting beside two elderly stickmen, all three close together, a warm glowing heart floating above them, sepia pencil sketch style, plain solid black background, hopeful mood, vertical 9:16 frame"
     },
     {
-      "narration": "क्योंकि बात करने से रिश्ते बचते हैं, चुप रहने से नहीं।",
-      "image_prompt": "Two stickmen hugging closely under a warm glowing heart, the wall between them crumbling into dust, sepia pencil sketch style, plain solid black background, tender and uplifting, vertical 9:16 frame"
+      "narration": "क्योंकि एक दिन पैसा बहुत होगा, पर उन्हें सुनाने के लिए कोई आवाज़ नहीं बचेगी।",
+      "image_prompt": "A lone stickman standing in front of an empty bench with a faint glowing heart above it, soft falling petals, sepia pencil sketch style, plain solid black background, bittersweet and emotional, vertical 9:16 frame"
     }
   ]
 }
