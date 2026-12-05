@@ -1,10 +1,12 @@
 name: Simple Stickman Reel
 
-# One job: payload (package JSON from Claude chat) -> voice -> Cloudflare images -> video -> Buffer.
+# One job: payload (package JSON from Claude chat) -> voice -> Cloudflare images -> video -> temporary host -> Buffer.
 # Chat package: pushing jobs/package.json starts a run that uses it.
 # Manual run (GitHub Mobile): Actions > Simple Stickman Reel > Run workflow, then paste the package JSON.
 # Secrets: GEMINI_API_KEY, GEMINI_API_KEY_2, CF_ACCOUNT_ID, CF_API_TOKEN, CF_ACCOUNT_ID_2, CF_API_TOKEN_2, BUFFER_TOKEN.
-# Variables (or secrets): BUFFER_YOUTUBE_CHANNEL_ID, BUFFER_INSTAGRAM_CHANNEL_ID, BUFFER_FACEBOOK_CHANNEL_ID (optional).
+# Buffer channel ids are NOT needed: the reel goes to all connected YouTube and Instagram channels.
+# Optional variables (or secrets) to limit it: BUFFER_YOUTUBE_CHANNEL_ID, BUFFER_INSTAGRAM_CHANNEL_ID, BUFFER_FACEBOOK_CHANNEL_ID.
+# Hosting: the video is first put on a GitHub Release of this repo (GH_TOKEN below), then on free temporary hosts; see pipeline/hosting.py.
 # Look: plain black background, no music, always. Art style: from the package, else the art_style input, else random.
 
 on:
@@ -97,6 +99,7 @@ jobs:
           BUFFER_YOUTUBE_CHANNEL_ID: ${{ vars.BUFFER_YOUTUBE_CHANNEL_ID || secrets.BUFFER_YOUTUBE_CHANNEL_ID }}
           BUFFER_INSTAGRAM_CHANNEL_ID: ${{ vars.BUFFER_INSTAGRAM_CHANNEL_ID || secrets.BUFFER_INSTAGRAM_CHANNEL_ID }}
           BUFFER_FACEBOOK_CHANNEL_ID: ${{ vars.BUFFER_FACEBOOK_CHANNEL_ID || secrets.BUFFER_FACEBOOK_CHANNEL_ID }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           if [ "$GITHUB_EVENT_NAME" = "push" ] && [ -f jobs/package.json ]; then
             export PACKAGE="$(cat jobs/package.json)"
@@ -108,7 +111,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "reel-${{ github.run_number }}" output/video.mp4 \
+          # the hosting step already made release reel-N and attached the video; this only fills in when it did not
+          gh release view "reel-${{ github.run_number }}" >/dev/null 2>&1 || gh release create "reel-${{ github.run_number }}" output/video.mp4 \
             --title "Reel ${{ github.run_number }}" --notes "Made by run ${{ github.run_id }}" || true
           # keep only the 20 newest releases
           gh release list --limit 100 --json tagName --jq '.[20:][].tagName' | xargs -r -I{} gh release delete {} --yes --cleanup-tag || true
