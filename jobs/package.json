@@ -1,31 +1,31 @@
 {
-  "title": "रिश्तेदारी की शादी का कार्ड आया और पति जाने को तैयार नहीं, तो क्या करें?",
-  "description": "शादी का कार्ड आया और पति बोले, मेरा तो सिर दर्द कर रहा है। ऐसे में बिना झगड़े पति को साथ ले जाने के तीन मज़ेदार तरीके। ये रील अपनी उस सहेली को भेजिए जिसका पति हर शादी से बचता है।",
-  "hashtags": ["शादी", "पतिपत्नी", "मज़ेदार", "रिश्तेदारी", "Reels"],
-  "hook": "शादी का कार्ड आया और पति बोले, मैं नहीं जाऊँगा! अब क्या करें?",
+  "title": "शादी में सोने का व्यवहार दिया था, पर लौटाने का नाम ही नहीं ले रहे?",
+  "description": "शादी में बड़े प्यार से सोने का व्यवहार किया था, पर सामने वाले लौटाना भूल गए। ऐसे में क्या करें? आपके साथ भी ऐसा हुआ है तो कमेंट में बताइए, और ये रील उस सहेली को भेजिए जिसके साथ यही हुआ है।",
+  "hashtags": ["शादी", "व्यवहार", "रिश्तेदारी", "मज़ेदार", "Reels"],
+  "hook": "शादी में सोना दिया था, अब लौटाने का नाम ही नहीं? 😅",
   "art_style": "stickman_sepia",
   "voice_style": "चंचल, मज़ेदार और हँसी वाली आवाज़, जैसे कोई पक्की सहेली चटपटा किस्सा सुना रही हो",
   "mood": "funny",
   "scenes": [
     {
-      "narration": "रिश्तेदारी की शादी का कार्ड आया। पत्नी खुशी से उछल पड़ी, और पति ने तुरंत सिर पकड़कर कहा, “मेरा तो सिर दर्द कर रहा है।”",
-      "image_prompt": "A happy stickman wife holding a wedding invitation card with sparkles, a stickman husband on the sofa holding his head with a dramatic sad face, soft sepia pencil sketch style, plain solid black background, funny mood, centered composition, vertical 9:16 frame"
+      "narration": "शादी में हमने बड़े प्यार से सोने की सुई और धागा व्यवहार में दिया था। सोचा, वक़्त आने पर वो भी हमारा मान रखेंगे।",
+      "image_prompt": "A smiling stickman woman handing a small gift box with a golden needle and thread sparkle to another stickman woman at a wedding, festive decorations in simple lines, soft sepia pencil sketch style, plain solid black background, funny warm mood, centered composition, vertical 9:16 frame"
     },
     {
-      "narration": "पहला तरीका, गुस्सा नहीं, प्यार से कहो, “तुम साथ चलोगे तो मुझे बहुत अच्छा लगेगा।” ये सुनकर पति थोड़ा पिघल जाता है।",
-      "image_prompt": "A stickman wife gently holding her stickman husband's hand and smiling sweetly, small hearts floating between them, the husband looking softened and surprised, soft sepia pencil sketch style, plain solid black background, warm funny mood, vertical 9:16 frame"
+      "narration": "साल बीत गए। हमारे घर शादी आई, सबने खूब खाया, खूब नाचा, पर व्यवहार की बारी आई तो वही रिश्तेदार अचानक चुप हो गए।",
+      "image_prompt": "A stickman relative at a wedding looking away whistling innocently with sweat drops, a stickman woman staring at him with raised eyebrows holding a notebook, soft sepia pencil sketch style, plain solid black background, funny mood, vertical 9:16 frame"
     },
     {
-      "narration": "दूसरा तरीका, खाने की याद दिलाओ। “वहाँ पनीर बनेगा, गुलाब जामुन भी मिलेंगे।” बस, पति की आँखों में चमक आ जाती है।",
-      "image_prompt": "A stickman husband with sparkling eyes and a drooling mouth imagining a big plate of paneer and gulab jamun in a thought bubble, a stickman wife smiling slyly beside him, soft sepia pencil sketch style, plain solid black background, funny mood, vertical 9:16 frame"
+      "narration": "पहला तरीका, हिसाब की एक छोटी डायरी रखो। किसे क्या दिया, कब दिया, सब लिखा हो, तो याद दिलाना आसान हो जाता है।",
+      "image_prompt": "A stickman woman writing carefully in a small diary with a pencil, small icons of gold ring and needle floating above the pages, a thought bubble with a tick mark, soft sepia pencil sketch style, plain solid black background, funny mood, vertical 9:16 frame"
     },
     {
-      "narration": "तीसरा तरीका, छोटी सी डील करो। “बस दो घंटे रुकेंगे, फिर सीधे घर, और लौटते हुए तुम्हारी पसंद की आइसक्रीम।” अब पति पूरी तरह मान जाता है।",
-      "image_prompt": "A stickman wife holding up two fingers and an ice cream cone in the other hand making a deal, a stickman husband nodding and shaking her hand with a big grin, soft sepia pencil sketch style, plain solid black background, funny mood, vertical 9:16 frame"
+      "narration": "दूसरा तरीका, हँसते हुए प्यार से बात छेड़ो, “मौसी जी, याद है ना, आपकी बेटी की शादी में हमने क्या किया था?” कई बार इतने में ही बात बन जाती है।",
+      "image_prompt": "A smiling stickman woman gently tapping the shoulder of an older stickman aunt, both with warm smiles and tiny hearts floating between them, the aunt with an embarrassed blush, soft sepia pencil sketch style, plain solid black background, funny warm mood, vertical 9:16 frame"
     },
     {
-      "narration": "और शादी वाले दिन सबसे पहले तैयार होकर कौन खड़ा था? वही पति! ये रील उस सहेली को भेज दो, जिसका पति हर शादी से बचता है।",
-      "image_prompt": "A stickman husband already dressed in a kurta and standing at the door with his arms crossed and a proud smile, a stickman wife still doing her makeup in the background looking shocked, soft sepia pencil sketch style, plain solid black background, funny joyful mood, vertical 9:16 frame"
+      "narration": "क्योंकि रिश्ता सोने से बड़ा है, पर मान का हक़ भी बनता है। आपके साथ भी ऐसा हुआ है? कमेंट में बताइए, और ये रील उस सहेली को भेजिए जिसके साथ यही हुआ है।",
+      "image_prompt": "Two stickman women hugging happily with sparkles and a golden heart above them, a small comment bubble and a share arrow icon floating nearby, soft sepia pencil sketch style, plain solid black background, joyful funny mood, vertical 9:16 frame"
     }
   ]
 }
