@@ -1,31 +1,31 @@
 {
-  "title": "शादी में सोने का व्यवहार दिया था, पर लौटाने का नाम ही नहीं ले रहे?",
-  "description": "शादी में बड़े प्यार से सोने का व्यवहार किया था, पर सामने वाले लौटाना भूल गए। ऐसे में क्या करें? आपके साथ भी ऐसा हुआ है तो कमेंट में बताइए, और ये रील उस सहेली को भेजिए जिसके साथ यही हुआ है।",
-  "hashtags": ["शादी", "व्यवहार", "रिश्तेदारी", "मज़ेदार", "Reels"],
-  "hook": "शादी में सोना दिया था, अब लौटाने का नाम ही नहीं? 😅",
+  "title": "सास-ससुर बच्चे को जो देते हैं, वो कोई स्कूल नहीं दे सकता",
+  "description": "दादा-दादी की गोद में बच्चा सिर्फ़ लाड़ नहीं, संस्कार भी सीखता है। इन अनमोल रिश्तों की क़द्र कीजिए। ये रील उस अपने को भेजिए जो बच्चे को दादा-दादी से मिलवाना चाहता है।",
+  "hashtags": ["सासससुर", "दादादादी", "परिवार", "संस्कार", "बच्चे", "Reels"],
+  "hook": "बच्चे को दादा-दादी से दूर मत करना 🥹",
   "art_style": "stickman_sepia",
-  "voice_style": "चंचल, मज़ेदार और हँसी वाली आवाज़, जैसे कोई पक्की सहेली चटपटा किस्सा सुना रही हो",
-  "mood": "funny",
+  "voice_style": "धीमी, भावुक और अपनेपन वाली आवाज़, जैसे कोई क़रीबी दोस्त दिल की बात समझा रहा हो",
+  "mood": "emotional",
   "scenes": [
     {
-      "narration": "शादी में हमने बड़े प्यार से सोने की सुई और धागा व्यवहार में दिया था। सोचा, वक़्त आने पर वो भी हमारा मान रखेंगे।",
-      "image_prompt": "A smiling stickman woman handing a small gift box with a golden needle and thread sparkle to another stickman woman at a wedding, festive decorations in simple lines, soft sepia pencil sketch style, plain solid black background, funny warm mood, centered composition, vertical 9:16 frame"
+      "narration": "हम सोचते हैं कि बच्चे को सब कुछ हम ही सिखा देंगे। पर कुछ बातें सिर्फ़ सास-ससुर की गोद में बैठकर ही सीखी जाती हैं।",
+      "image_prompt": "A simple hand-drawn stickman child sitting on the lap of an elderly stickman grandfather and grandmother, warm smiles, tiny hearts floating, soft sepia pencil sketch style, plain solid black background, centered composition, vertical 9:16 frame"
     },
     {
-      "narration": "साल बीत गए। हमारे घर शादी आई, सबने खूब खाया, खूब नाचा, पर व्यवहार की बारी आई तो वही रिश्तेदार अचानक चुप हो गए।",
-      "image_prompt": "A stickman relative at a wedding looking away whistling innocently with sweat drops, a stickman woman staring at him with raised eyebrows holding a notebook, soft sepia pencil sketch style, plain solid black background, funny mood, vertical 9:16 frame"
+      "narration": "वो बच्चे को कहानियाँ सुनाते हैं, जिनमें संस्कार छिपे होते हैं। वो बिना कहे सिखा देते हैं कि बड़ों का मान कैसे किया जाता है।",
+      "image_prompt": "An elderly stickman grandmother telling a story to a stickman child with a small thought bubble of a moon and stars, the child listening wide eyed, soft sepia pencil sketch style, plain solid black background, emotional warm mood, vertical 9:16 frame"
     },
     {
-      "narration": "पहला तरीका, हिसाब की एक छोटी डायरी रखो। किसे क्या दिया, कब दिया, सब लिखा हो, तो याद दिलाना आसान हो जाता है।",
-      "image_prompt": "A stickman woman writing carefully in a small diary with a pencil, small icons of gold ring and needle floating above the pages, a thought bubble with a tick mark, soft sepia pencil sketch style, plain solid black background, funny mood, vertical 9:16 frame"
+      "narration": "कभी-कभी हमें उनकी रोक-टोक बुरी लगती है। पर वही रोक-टोक बच्चे के लिए सबसे मज़बूत दीवार बन जाती है, जो उसे ग़लत रास्ते से बचाती है।",
+      "image_prompt": "A stickman grandfather gently holding a stickman child's hand at the edge of a road, a protective glowing circle around the child, a stickman mother watching from a distance, soft sepia pencil sketch style, plain solid black background, emotional mood, vertical 9:16 frame"
     },
     {
-      "narration": "दूसरा तरीका, हँसते हुए प्यार से बात छेड़ो, “मौसी जी, याद है ना, आपकी बेटी की शादी में हमने क्या किया था?” कई बार इतने में ही बात बन जाती है।",
-      "image_prompt": "A smiling stickman woman gently tapping the shoulder of an older stickman aunt, both with warm smiles and tiny hearts floating between them, the aunt with an embarrassed blush, soft sepia pencil sketch style, plain solid black background, funny warm mood, vertical 9:16 frame"
+      "narration": "इसलिए छोटी-छोटी बातों पर दूरी मत बनाओ। बच्चे को उनके साथ वक़्त बिताने दो, क्योंकि ये वक़्त हमेशा नहीं रहेगा।",
+      "image_prompt": "A stickman mother smiling and gently pushing a stickman child toward elderly stickman grandparents who are opening their arms, soft sepia pencil sketch style, plain solid black background, emotional warm mood, vertical 9:16 frame"
     },
     {
-      "narration": "क्योंकि रिश्ता सोने से बड़ा है, पर मान का हक़ भी बनता है। आपके साथ भी ऐसा हुआ है? कमेंट में बताइए, और ये रील उस सहेली को भेजिए जिसके साथ यही हुआ है।",
-      "image_prompt": "Two stickman women hugging happily with sparkles and a golden heart above them, a small comment bubble and a share arrow icon floating nearby, soft sepia pencil sketch style, plain solid black background, joyful funny mood, vertical 9:16 frame"
+      "narration": "एक दिन वो नहीं होंगे, तब बच्चे के पास उनकी यादें होंगी। उन यादों को आज ही बनने दो। ये रील उस अपने को भेजिए, जिसे ये समझना ज़रूरी है।",
+      "image_prompt": "A stickman child looking at an old framed photo of grandparents with a tear and a small smile, a warm glowing light around the photo, soft sepia pencil sketch style, plain solid black background, emotional mood, vertical 9:16 frame"
     }
   ]
 }
