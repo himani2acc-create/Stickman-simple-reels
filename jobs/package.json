@@ -1,33 +1,31 @@
 {
-  "title": "तुलना करना सुकून का सबसे बड़ा दुश्मन है",
-  "description": "हम दूसरों की चमक देखकर अपनी रोशनी भूल जाते हैं। जो ख़ुद से दूसरों की तुलना करता रहता है, वो कभी ख़ुश नहीं रह पाता। ये बात किसी अपने को ज़रूर भेजिए।",
-  "hashtags": ["सुकून", "ज़िंदगी", "जीवनसीख", "मोटिवेशन", "Reels"],
-  "hook": "दूसरों को देखते-देखते ख़ुद को भूल गए?",
+  "title": "हर औरत का रोज़ का सबसे बड़ा सवाल: आज खाने में क्या बनाऊँ?",
+  "description": "न गणित, न विज्ञान, औरतों के लिए सबसे मुश्किल सवाल यही है। अगर आपके घर में भी रोज़ यही हाल है, तो ये रील अपनी उस सहेली को ज़रूर भेजिए जो रोज़ यही सोचती है।",
+  "hashtags": ["औरतें", "मज़ेदार", "घरकीबातें", "हँसी", "Reels"],
+  "hook": "आज खाने में क्या बनाऊँ? हर औरत का रोज़ का सवाल!",
   "art_style": "stickman_sepia",
-  "voice_style": "धीमी, भावुक और अपनेपन वाली आवाज़, जैसे कोई करीबी दोस्त दिल की बात समझा रहा हो",
-  "mood": "emotional",
+  "voice_style": "चंचल, मज़ेदार और हँसी वाली आवाज़, जैसे कोई पक्की सहेली चटपटा किस्सा सुना रही हो",
+  "mood": "funny",
   "scenes": [
     {
-      "narration": "हम सब दूसरों की ज़िंदगी देखकर अपनी ज़िंदगी नापते रहते हैं,",
-      "image_prompt": "A simple hand-drawn stickman standing alone looking at a phone screen full of tiny happy stickmen with bright glowing stars above them, soft sepia pencil sketch style, plain solid black background, centered composition, vertical 9:16 frame"
+      "narration": "हर औरत की ज़िंदगी का सबसे मुश्किल सवाल, न गणित का, न विज्ञान का, बस इतना, “आज खाने में क्या बनाऊँ?”",
+      "image_prompt": "A simple hand-drawn stickman woman with a bun hairstyle standing in a kitchen scratching her head, big floating question marks above her head, soft sepia pencil sketch style, plain solid black background, funny mood, centered composition, vertical 9:16 frame"
     },
     {
-      "narration": "किसी की गाड़ी, किसी का घर, किसी की हँसी।",
-      "image_prompt": "A stickman looking through a window at other stickmen celebrating in a warm lit house, he stands outside in the dark alone, sepia pencil sketch style, plain solid black background, emotional mood, vertical 9:16 frame"
+      "narration": "पति से पूछो तो जवाब मिलता है, “कुछ भी बना दो।” और कुछ भी बना दो, तो कहते हैं, “अरे, ये क्यों बना दिया?”",
+      "image_prompt": "A simple hand-drawn stickman husband sitting on a sofa shrugging with a clueless face, a stickman wife beside him holding a ladle looking annoyed, soft sepia pencil sketch style, plain solid black background, funny mood, vertical 9:16 frame"
     },
     {
-      "narration": "पर हमें उनकी रातें नहीं दिखतीं, जिनमें वो भी चुपचाप रोते हैं।",
-      "image_prompt": "A stickman sitting alone on the edge of a bed at night with his head in his hands, a happy smiling mask lying on the floor beside him, sepia pencil sketch style, plain solid black background, symbolic and emotional, vertical 9:16 frame"
+      "narration": "बच्चों से पूछो, तो एक को पिज़्ज़ा चाहिए, दूसरे को पास्ता, और तीसरा कहता है, “मुझे तो भूख ही नहीं है।”",
+      "image_prompt": "Three small stickman kids pointing in different directions and shouting with open mouths, a tired stickman mother standing in the middle holding a spoon, soft sepia pencil sketch style, plain solid black background, funny chaotic mood, vertical 9:16 frame"
     },
     {
-      "narration": "इसलिए कल के अपने आप से तुलना करो, किसी और से नहीं।",
-      "image_prompt": "A stickman climbing a small staircase, a fainter shadow of himself a few steps below, a warm glowing light above, sepia pencil sketch style, plain solid black background, hopeful mood, vertical 9:16 frame"
+      "narration": "आख़िर में तीन घंटे सोचकर वो वही दाल चावल बनाती है, जो सबको पसंद है, पर तारीफ़ कोई नहीं करता।",
+      "image_prompt": "A stickman woman proudly serving a simple bowl of dal and rice on a table, the whole stickman family eating silently with their heads down, soft sepia pencil sketch style, plain solid black background, funny mood, vertical 9:16 frame"
     },
     {
-      "narration": "क्योंकि जिस दिन तुम अपनी रफ़्तार से चलना सीख गए, उसी दिन सुकून मिल जाएगा।",
-      "image_prompt": "A calm stickman walking slowly along a quiet path under a gentle glowing moon, smiling peacefully, soft falling petals, sepia pencil sketch style, plain solid black background, tender and uplifting, vertical 9:16 frame"
+      "narration": "तो अगली बार उससे बस इतना कह दो, “आज खाना मैं बनाता हूँ।” फिर उसके चेहरे की चमक देखना। और ये रील उस सहेली को भेज दो, जो रोज़ यही सोचती है।",
+      "image_prompt": "A happy stickman woman relaxing with her feet up and a cup of tea, sparkles and tiny hearts around her, a stickman husband wearing an apron cooking in the background, soft sepia pencil sketch style, plain solid black background, joyful mood, vertical 9:16 frame"
     }
   ]
 }
-
-
