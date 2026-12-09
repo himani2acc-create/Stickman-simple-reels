@@ -1,31 +1,31 @@
 {
-  "title": "बच्चा आपका है, तो उसकी देखभाल सबसे पहले आपकी ज़िम्मेदारी है",
-  "description": "बच्चे को सिर्फ़ खाना और कपड़े नहीं, आपका वक़्त, आपका प्यार और आपका भरोसा भी चाहिए। बचपन लौटकर नहीं आता। ये रील उस अपने को भेजिए जो माँ-बाप बना है या बनने वाला है।",
-  "hashtags": ["बच्चेकीदेखभाल", "माँबाप", "परवरिश", "बचपन", "परिवार", "Reels"],
-  "hook": "बच्चा हो जाए तो सबसे पहले ये बातें याद रखना 🥹",
+  "title": "डिलीवरी का वक़्त हर औरत को ज़िंदगी भर याद रहता है",
+  "description": "जिस दिन एक माँ दर्द से गुज़रकर नई ज़िंदगी को दुनिया में लाती है, उस दिन कौन साथ खड़ा था, ये वो कभी नहीं भूलती। उसका साथ दीजिए, उसे अकेला मत छोड़िए। ये रील उस अपने को भेजिए जिसे ये समझना ज़रूरी है।",
+  "hashtags": ["डिलीवरी", "माँ", "औरतकादर्द", "परिवार", "साथ", "Reels"],
+  "hook": "डिलीवरी का वक़्त हर माँ को याद रहता है 🥹",
   "art_style": "stickman_sepia",
   "voice_style": "धीमी, भावुक और अपनेपन वाली आवाज़, जैसे कोई क़रीबी दोस्त दिल की बात समझा रहा हो",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "जब आपका बच्चा होता है, तो आप सिर्फ़ माँ-बाप नहीं बनते, एक पूरी ज़िंदगी की ज़िम्मेदारी उठाते हैं। उसकी देखभाल अब आपका सबसे बड़ा काम है।",
-      "image_prompt": "A simple hand-drawn stickman father and stickman mother gently holding a tiny stickman baby in their arms, tiny hearts floating around, soft sepia pencil sketch style, plain solid black background, centered composition, vertical 9:16 frame"
+      "narration": "डिलीवरी का वक़्त सबको याद रहता है। पर सबसे ज़्यादा उस औरत को, जिसने उस दर्द को अपने शरीर पर झेला है।",
+      "image_prompt": "A simple hand-drawn stickman mother lying on a hospital bed looking tired but brave, a soft glow around her, soft sepia pencil sketch style, plain solid black background, centered composition, vertical 9:16 frame"
     },
     {
-      "narration": "बच्चे को सिर्फ़ खाना और कपड़े नहीं चाहिए। उसे आपका वक़्त चाहिए, आपकी गोद चाहिए, और ये एहसास चाहिए कि वो सुरक्षित है।",
-      "image_prompt": "A stickman mother sitting on the floor playing with a small stickman child and building blocks, the child laughing, a warm glow around them, soft sepia pencil sketch style, plain solid black background, emotional warm mood, vertical 9:16 frame"
+      "narration": "उस वक़्त उसे ताने नहीं, सहारा चाहिए। उसे हिसाब नहीं, एक हाथ चाहिए जो कहे कि मैं तुम्हारे साथ हूँ।",
+      "image_prompt": "A stickman husband holding the hand of a stickman wife lying on a hospital bed, his eyes full of care, small hearts floating, soft sepia pencil sketch style, plain solid black background, emotional warm mood, vertical 9:16 frame"
     },
     {
-      "narration": "फ़ोन और काम के बीच कभी बच्चे की बात अनसुनी मत करना। वो छोटा है, पर वो सब महसूस करता है। आपकी बेरुख़ी उसके दिल में घर कर जाती है।",
-      "image_prompt": "A stickman father looking at a phone while a small sad stickman child stands beside him holding a toy and looking up, soft sepia pencil sketch style, plain solid black background, emotional mood, vertical 9:16 frame"
+      "narration": "जो उस दिन उसके साथ खड़ा रहा, वो उसे कभी नहीं भूलती। और जो उस दिन मुँह फेरकर चला गया, वो भी उसे हमेशा याद रहता है।",
+      "image_prompt": "A stickman mother sitting alone on a bed with a tear, one faint stickman standing beside her supportively and another stickman walking away in the distance, soft sepia pencil sketch style, plain solid black background, emotional mood, vertical 9:16 frame"
     },
     {
-      "narration": "उसे डाँटने से पहले समझो, और ग़लती पर भी गले लगाना सीखो। जो बच्चा प्यार में पलता है, वही बड़ा होकर दूसरों को प्यार देना जानता है।",
-      "image_prompt": "A stickman mother kneeling down and hugging a crying stickman child tightly, a soft glowing light around the two, soft sepia pencil sketch style, plain solid black background, emotional mood, vertical 9:16 frame"
+      "narration": "माँ बनने के बाद भी उसे आराम और प्यार चाहिए। उसकी थकान समझो, उसके आँसुओं को कमज़ोरी मत समझो, और उसे कभी अकेला मत छोड़ो।",
+      "image_prompt": "A stickman family gently surrounding a tired stickman mother holding a tiny baby, one stickman bringing her a warm cup, soft sepia pencil sketch style, plain solid black background, emotional warm mood, vertical 9:16 frame"
     },
     {
-      "narration": "बचपन लौटकर नहीं आता। आज जो वक़्त आप उसे दोगे, वही कल उसकी सबसे प्यारी याद बनेगा। ये रील उस अपने को भेजिए, जिसे ये समझना ज़रूरी है।",
-      "image_prompt": "A grown stickman looking at an old framed photo of himself as a child with his parents, a tear and a small smile, warm glowing light around the photo, soft sepia pencil sketch style, plain solid black background, emotional mood, vertical 9:16 frame"
+      "narration": "वो वक़्त लौटकर नहीं आता, पर उसकी यादें ज़िंदगी भर रहती हैं। आज उसे अपना प्यार दो, ताकि वो याद एक मीठी याद बने। ये रील उस अपने को भेजिए, जिसे ये समझना ज़रूरी है।",
+      "image_prompt": "A stickman mother smiling softly with a tiny stickman baby in her arms and the family stickmen around her, warm glowing light and small hearts, soft sepia pencil sketch style, plain solid black background, emotional warm mood, vertical 9:16 frame"
     }
   ]
 }
