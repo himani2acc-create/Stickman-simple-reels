@@ -1,31 +1,31 @@
 {
-  "title": "पढ़ा-लिखा परिवार वही, जो बहू को टूटने न दे",
-  "description": "अनपढ़ सास के घर पढ़ी-लिखी बहू निभा लेती है, लेकिन पढ़े-लिखे परिवार में कम पढ़ी-लिखी बहू को अक्सर तोड़ दिया जाता है। असली पढ़ाई डिग्री में नहीं, व्यवहार में दिखती है। अगर बात दिल को छू गई, तो इसे शेयर कीजिए और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["सासबहू", "परिवार", "रिश्ते", "बहू", "सोच", "जीवनसीख", "Reels"],
-  "hook": "असली पढ़ा-लिखा कौन? 🥺",
+  "title": "डिलीवरी के बाद सेवा नहीं, ताने मिले? माँ का दिल रोता है",
+  "description": "डिलीवरी के बाद जब माँ को सबसे ज़्यादा सहारे और देखभाल की ज़रूरत होती है, तब कई घरों में सासू माँ सेवा नहीं करतीं, उल्टा ताने सुनाती हैं। भूलिए मत, कभी आप भी बहू थीं। अगर बात दिल को छू गई, तो इसे शेयर कीजिए और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["डिलीवरी", "नईमाँ", "सासबहू", "माँ", "परिवार", "रिश्ते", "Reels"],
+  "hook": "डिलीवरी के बाद सेवा तो दूर, ताने मिले? 🥺",
   "art_style": "indian_storybook",
   "voice_style": "धीमी, भावुक और अपनेपन वाली आवाज़, जैसे कोई क़रीबी सहेली दिल की बात कह रही हो",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "अगर सास अनपढ़ हो, तो पढ़ी-लिखी बहू भी उस घर में निभा जाती है। क्योंकि वहाँ दिल बड़ा होता है, और अपनापन सीधा होता है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration inside a simple warm Indian village home: an elderly Indian mother-in-law in a faded green saree lovingly feeding a roti to her smiling young educated daughter-in-law in a yellow saree holding a book and a bag, mud walls, brass utensils, golden evening light, vivid colors"
+      "narration": "जिस दिन बच्चा गोद में आया, उस दिन माँ को लगा कि अब घर वाले उसे हथेली पर रखेंगे। पर डिलीवरी के दो दिन बाद ही सासू माँ ने कह दिया, कि हमने भी तो बच्चे पैदा किए हैं, इतना नाटक मत करो।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration inside a warm Indian bedroom: a pale exhausted young Indian new mother in a pastel pink nightsuit sitting on the bed holding her newborn wrapped in a soft yellow blanket, an elderly Indian mother-in-law in a maroon saree standing with folded arms and a stern face at the door, sunlight through the window, vivid colors"
     },
     {
-      "narration": "लेकिन जब किसी पढ़े-लिखे परिवार में एक कम पढ़ी-लिखी लड़की बहू बनकर आती है, तो कई बार उसे हर बात पर ताने मिलते हैं। तुम्हें कुछ आता ही नहीं, ये बात बार-बार सुनाई जाती है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration inside a modern Indian drawing room: a shy young Indian bride in a red saree with lowered head stands in the middle while well-dressed family members with laptops and phones sit on a sofa pointing at her and laughing, her eyes teary, bright living room light, vivid colors"
+      "narration": "टाँकों का दर्द, रातों की नींद गायब, और शरीर में जान नहीं। फिर भी कोई एक गिलास पानी तक नहीं पूछता। ना गरम खाना, ना दवा का ध्यान, बस हर बात पर ताने और शिकायतें।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a tired young Indian new mother in a pink nightsuit sitting on a bed at night holding her crying baby, empty glass and cold untouched plate on the side table, dark circles under her eyes, the rest of the family laughing and watching television in the next room seen through the doorway, warm lamp light, vivid colors"
     },
     {
-      "narration": "वो लड़की धीरे-धीरे अपनी हँसी खोने लगती है। उसकी बात कोई नहीं सुनता, उसकी कोशिश कोई नहीं देखता। और एक दिन, वो अंदर से टूट जाती है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a young Indian woman in a faded pink saree sitting alone on the edge of a bed in a dim bedroom at night, hugging her knees, a single window with a pale moon, her tears falling, lonely heartbreaking mood, soft blue and warm lamp colors, vivid colors"
+      "narration": "वो माँ अंदर ही अंदर रोती है। क्योंकि उसे खाना नहीं, सेवा नहीं, बस दो मीठे बोल चाहिए थे। कि बेटा, तू आराम कर, मैं हूँ ना।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a young Indian new mother in a faded pink saree sitting on the floor in a corner of a room hugging her baby close, silent tears rolling down her cheeks, a window with soft evening light behind her, lonely heartbreaking mood, vivid colors"
     },
     {
-      "narration": "सच ये है, कि पढ़ाई डिग्री से नहीं, व्यवहार से पहचानी जाती है। जो घर किसी का सहारा बनना न सीखे, वो कितना भी पढ़ा-लिखा हो, असल में अनपढ़ ही है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration split in two: on one side a framed university degree certificate and graduation cap, on the other a kind Indian mother-in-law gently placing her hand on the shoulder of a young bride in a red saree, glowing warm light on the kindness side, marigold flowers, vivid colors"
+      "narration": "सासू माँ, ज़रा याद कीजिए, कभी आप भी तो किसी की बहू थीं। जो दर्द आपने सहा, वो अपनी बहू को क्यों देना? जो सहारा आपको नहीं मिला, वही सहारा बनकर दिखाइए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an elderly Indian mother-in-law in a maroon saree sitting alone in a dim room looking at an old faded photograph of herself as a young bride, a tear in her eye, a soft golden memory glow around the photo, reflective emotional mood, vivid colors"
     },
     {
-      "narration": "बहू को ताना नहीं, थोड़ा वक़्त दीजिए। सिखाइए, अपनाइए, और बेटी जैसा मान दीजिए। अगर आपके दिल को ये बात छू गई, तो इस रील को ज़्यादा से ज़्यादा शेयर कीजिए, और हमें फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a happy Indian family in a bright courtyard: an Indian mother-in-law in a maroon saree teaching her smiling young daughter-in-law in a red saree to cook together, father and husband smiling nearby, small floating hearts, marigold garlands, warm glowing lights, joyful heartwarming mood, vivid colors"
+      "narration": "डिलीवरी के बाद की सेवा, बहू पर कोई एहसान नहीं, ये उसका हक़ है। जिस घर में माँ को प्यार मिलता है, वहीं बच्चा भी खिलखिलाकर बड़ा होता है। अगर आपके दिल को ये बात छू गई, तो इस रील को ज़्यादा से ज़्यादा शेयर कीजिए, और हमें फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a happy Indian family: an elderly mother-in-law in a maroon saree lovingly feeding warm food to the smiling young new mother in a pink saree resting on the bed, the husband holding the baby and smiling, small floating hearts, marigold flowers, warm glowing lights, joyful heartwarming mood, vivid colors"
     }
   ]
 }
