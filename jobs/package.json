@@ -1,31 +1,31 @@
 {
-  "title": "मुँह पे कुछ और, पीठ पीछे कुछ और: ऐसे लोगों से दूर रहो",
-  "description": "सबसे ज़्यादा दुख वही लोग देते हैं जो मुँह पर मीठा बोलते हैं और पीठ पीछे कुछ और। और कई बार ऐसे लोग घर में ही होते हैं। ये रील उस अपने को भेजिए जिसे ये बात समझनी ज़रूरी है।",
-  "hashtags": ["दोहरेचेहरे", "रिश्ते", "परिवार", "सच्चाई", "ज़िंदगी", "Reels"],
-  "hook": "मुँह पे कुछ और, पीठ पीछे कुछ और 💔",
+  "title": "दोहरे चेहरे वालों को ऐसे पहचानो, और चुप रहकर जवाब दो",
+  "description": "जो मुँह पर कुछ और और पीठ पीछे कुछ और बोलता है, उसे पहचानना सीखिए। उनसे लड़िए मत, बस दूरी बना लीजिए। ये रील उस अपने को भेजिए जिसे ये बात समझनी ज़रूरी है।",
+  "hashtags": ["दोहरेचेहरे", "सच्चेरिश्ते", "पीठपीछे", "ज़िंदगीकेसबक", "सीख", "Reels"],
+  "hook": "जो पीठ पीछे बुराई करे, वो अपना नहीं होता 😔",
   "art_style": "stickman_sepia",
   "voice_style": "धीमी, भावुक और अपनेपन वाली आवाज़, जैसे कोई क़रीबी दोस्त दिल की बात समझा रहा हो",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "कुछ लोग मुँह पे कुछ और बोलते हैं, और पीठ के पीछे कुछ और। सामने मीठी बातें, पीछे ज़हर भरी बातें।",
-      "image_prompt": "A simple hand-drawn stickman smiling and shaking hands with another stickman in front, while behind his back a second faint stickman face whispers with a dark frown, soft sepia pencil sketch style, plain solid black background, centered composition, vertical 9:16 frame"
+      "narration": "जो मुँह पर कुछ और बोले और पीठ पीछे कुछ और, वो कभी आपका अपना नहीं हो सकता। सच्चा इंसान वही है, जो सामने भी वही कहे जो पीछे कहता है।",
+      "image_prompt": "A simple hand-drawn stickman standing alone looking thoughtful, a faint shadow of another stickman with two faces behind him, soft sepia pencil sketch style, plain solid black background, centered composition, vertical 9:16 frame"
     },
     {
-      "narration": "सबसे ज़्यादा दर्द तब होता है, जब ये लोग बाहर के नहीं, घर के ही होते हैं। क्योंकि अपनों से हम धोखे की उम्मीद नहीं करते।",
-      "image_prompt": "A simple hand-drawn stickman standing inside a small house outline looking hurt, two stickman relatives in the doorway whispering to each other and pointing, soft sepia pencil sketch style, plain solid black background, emotional mood, vertical 9:16 frame"
+      "narration": "पहचान आसान है। वो आपके सामने खूब तारीफ़ करेगा, पर दूसरों के सामने आपकी कमियाँ गिनाएगा। और आपकी ख़ुशी में उसकी मुस्कान नकली होगी।",
+      "image_prompt": "A stickman with a wide fake smile clapping in front of another stickman, while whispering to a third stickman with a hand beside his mouth, soft sepia pencil sketch style, plain solid black background, emotional mood, vertical 9:16 frame"
     },
     {
-      "narration": "ऐसे लोग आपके सामने आपके अपने बनते हैं, और आपके जाते ही आपकी बुराई शुरू कर देते हैं। इनकी मुस्कान में अपनापन नहीं, मतलब होता है।",
-      "image_prompt": "A stickman holding a smiling mask in front of his face with a sad frowning face visible behind the mask, soft sepia pencil sketch style, plain solid black background, emotional mood, vertical 9:16 frame"
+      "narration": "सबसे बुरा तब लगता है, जब ऐसा इंसान घर में ही निकले। वही रिश्तेदार जिसे आपने अपना माना, वही आपकी बातें दूसरों तक पहुँचाता है।",
+      "image_prompt": "A stickman sitting sadly at a small family table inside a house outline, another stickman relative at the door passing a message to a crowd of tiny stickmen outside, soft sepia pencil sketch style, plain solid black background, emotional mood, vertical 9:16 frame"
     },
     {
-      "narration": "इसलिए ऐसे लोगों से दूरी बनाना सीखो। हर किसी को अपने दिल की बात मत बताओ, और हर मीठी बात पर भरोसा मत करो।",
-      "image_prompt": "A stickman calmly drawing a line on the ground between himself and a group of whispering stickmen, a small protective glow around him, soft sepia pencil sketch style, plain solid black background, emotional mood, vertical 9:16 frame"
+      "narration": "ऐसे लोगों से लड़ने की ज़रूरत नहीं है। बस अपनी बातें उनसे साझा करना बंद कर दो, और उनसे थोड़ी दूरी बना लो। आपकी चुप्पी ही सबसे बड़ा जवाब है।",
+      "image_prompt": "A stickman calmly turning his back and walking away on a straight path from a group of whispering stickmen, head held high, soft sepia pencil sketch style, plain solid black background, emotional mood, vertical 9:16 frame"
     },
     {
-      "narration": "जो सामने भी वही हो और पीछे भी वही, बस ऐसे सच्चे लोगों को अपने क़रीब रखो। ये रील उस अपने को भेजिए, जिसे ये बात समझनी ज़रूरी है।",
-      "image_prompt": "A stickman standing peacefully holding hands with two honest stickmen, warm glowing light around them, small hearts floating, soft sepia pencil sketch style, plain solid black background, emotional warm mood, vertical 9:16 frame"
+      "narration": "अपना सुकून ऐसे लोगों पर बर्बाद मत करो। जो सच्चे हैं, उन्हीं के साथ रहो। और ये रील उस अपने को भेजिए, जिसे ये समझना ज़रूरी है।",
+      "image_prompt": "A stickman sitting peacefully under a small tree with a glowing warm light, two honest stickman friends sitting beside him smiling, small hearts floating, soft sepia pencil sketch style, plain solid black background, emotional warm mood, vertical 9:16 frame"
     }
   ]
 }
