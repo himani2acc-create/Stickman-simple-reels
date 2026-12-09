@@ -3,29 +3,29 @@
   "description": "जिसने कभी अपनी सास की सेवा नहीं की, वो बहू से सेवा की उम्मीद करे, तो बहू का दिल टूट जाता है। सेवा हुक्म से नहीं, प्यार से मिलती है। ये रील उस सास और उस बहू को भेजिए जिसे ये समझना ज़रूरी है। शेयर, लाइक और फॉलो ज़रूर कीजिए।",
   "hashtags": ["सास", "बहू", "सासबहू", "परिवार", "रिश्ते", "प्यार", "Reels"],
   "hook": "सास भी कभी बहू थी 🥹",
-  "art_style": "stickman_sepia",
+  "art_style": "indian_storybook",
   "voice_style": "धीमी, भावुक और अपनेपन वाली आवाज़, जैसे कोई क़रीबी दोस्त दिल की बात समझा रहा हो",
   "mood": "emotional",
   "scenes": [
     {
       "narration": "कितनी अजीब बात है, जिस सास ने कभी अपनी सास की सेवा नहीं की, वही सास अपनी बहू से कहती है, कि सेवा करना बहू का धर्म है।",
-      "image_prompt": "A simple hand-drawn stickman elderly mother-in-law with a bun sitting on a chair pointing her finger, a young stickman daughter-in-law standing tired with a tray of tea, soft sepia pencil sketch style, plain solid black background, centered composition, vertical 9:16 frame"
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration inside a warm Indian home courtyard in the afternoon: an elderly Indian mother-in-law with grey hair in a bun, wearing a maroon saree, sits on a wooden chair and points her finger firmly, while a young Indian daughter-in-law in a bright yellow saree with a red bindi stands tired and quiet holding a tray of tea, colorful rangoli on the floor, tulsi plant and brass utensils in the background, warm golden light, vivid colors"
     },
     {
       "narration": "बहू सुबह से रात तक सबके लिए करती है, फिर भी उसे सुनना पड़ता है कि तुमने किया ही क्या है। उसका दिल रोज़ थोड़ा-थोड़ा टूटता है, पर वो चुप रहती है।",
-      "image_prompt": "A stickman daughter-in-law working alone in the kitchen late at night with a single tear, tiny stickman family sleeping in the background, soft sepia pencil sketch style, plain solid black background, emotional mood, vertical 9:16 frame"
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a small Indian kitchen at night: a young Indian daughter-in-law in a bright yellow saree with a red bindi stands alone washing steel utensils, a single tear on her cheek, a warm yellow lamp glowing, steaming pots and a clay stove around her, the family sleeping in the dim room behind, deep blue night window, emotional cinematic lighting, vivid colors"
     },
     {
       "narration": "सेवा हुक्म चलाने से नहीं मिलती, सेवा प्यार से मिलती है। जो इज़्ज़त बोओगी, वही इज़्ज़त लौटकर आएगी, और जो कड़वाहट बोओगी, वही बुढ़ापे में मिलेगी।",
-      "image_prompt": "A stickman elderly woman planting a small seedling that grows into a heart-shaped tree, a young stickman daughter-in-law watering it gently, soft sepia pencil sketch style, plain solid black background, emotional warm mood, vertical 9:16 frame"
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in a sunny Indian courtyard garden: an elderly Indian woman in a maroon saree and a young Indian woman in a bright yellow saree together water a small green sapling that is blossoming into pink flowers shaped like hearts, golden morning sunlight, marigold flowers, blue sky, soft glowing warm colors, hopeful mood"
     },
     {
       "narration": "सास जी, याद कीजिए, आप भी कभी किसी के घर बहू बनकर आई थीं। जो दर्द आपने सहा, वो अपनी बहू को मत दीजिए। उसे बेटी की तरह अपनाइए, फिर देखिए, वो आपकी सेवा बेटी से भी बढ़कर करेगी।",
-      "image_prompt": "A stickman mother-in-law gently hugging a stickman daughter-in-law, small hearts floating around them, a faint memory bubble of the mother-in-law as a young bride, soft sepia pencil sketch style, plain solid black background, emotional warm mood, vertical 9:16 frame"
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration inside a warm Indian home: an elderly Indian mother-in-law in a maroon saree lovingly hugging a young daughter-in-law in a bright yellow saree, both with soft teary smiles, a glowing memory bubble above showing the older woman as a young shy bride in a red wedding saree, small floating hearts, warm golden lamp light, vivid colors"
     },
     {
       "narration": "जिस घर में सास बहू को बेटी मानती है, वहाँ सेवा बोझ नहीं, प्यार बन जाती है। अगर ये बात आपके दिल को छू गई, तो इस रील को ज़्यादा से ज़्यादा शेयर कीजिए, लाइक कीजिए, और हमें फॉलो ज़रूर कीजिए।",
-      "image_prompt": "A stickman family of mother-in-law, daughter-in-law, son and a child smiling together in a warm glow with small hearts, soft sepia pencil sketch style, plain solid black background, emotional warm mood, vertical 9:16 frame"
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a happy Indian family in a festive decorated home: a smiling elderly mother-in-law in a maroon saree, a daughter-in-law in a bright yellow saree, a son in a blue kurta and a little child in an orange outfit, all sitting close together around a diya-lit puja thali, marigold garlands, warm glowing lights, joyful and heartwarming mood, vivid colors"
     }
   ]
 }
