@@ -1,31 +1,31 @@
 {
-  "title": "सास-ससुर बच्चे को जो देते हैं, वो कोई स्कूल नहीं दे सकता",
-  "description": "दादा-दादी की गोद में बच्चा सिर्फ़ लाड़ नहीं, संस्कार भी सीखता है। इन अनमोल रिश्तों की क़द्र कीजिए। ये रील उस अपने को भेजिए जो बच्चे को दादा-दादी से मिलवाना चाहता है।",
-  "hashtags": ["सासससुर", "दादादादी", "परिवार", "संस्कार", "बच्चे", "Reels"],
-  "hook": "बच्चे को दादा-दादी से दूर मत करना 🥹",
+  "title": "मुँह पे कुछ और, पीठ पीछे कुछ और: ऐसे लोगों से दूर रहो",
+  "description": "सबसे ज़्यादा दुख वही लोग देते हैं जो मुँह पर मीठा बोलते हैं और पीठ पीछे कुछ और। और कई बार ऐसे लोग घर में ही होते हैं। ये रील उस अपने को भेजिए जिसे ये बात समझनी ज़रूरी है।",
+  "hashtags": ["दोहरेचेहरे", "रिश्ते", "परिवार", "सच्चाई", "ज़िंदगी", "Reels"],
+  "hook": "मुँह पे कुछ और, पीठ पीछे कुछ और 💔",
   "art_style": "stickman_sepia",
   "voice_style": "धीमी, भावुक और अपनेपन वाली आवाज़, जैसे कोई क़रीबी दोस्त दिल की बात समझा रहा हो",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "हम सोचते हैं कि बच्चे को सब कुछ हम ही सिखा देंगे। पर कुछ बातें सिर्फ़ सास-ससुर की गोद में बैठकर ही सीखी जाती हैं।",
-      "image_prompt": "A simple hand-drawn stickman child sitting on the lap of an elderly stickman grandfather and grandmother, warm smiles, tiny hearts floating, soft sepia pencil sketch style, plain solid black background, centered composition, vertical 9:16 frame"
+      "narration": "कुछ लोग मुँह पे कुछ और बोलते हैं, और पीठ के पीछे कुछ और। सामने मीठी बातें, पीछे ज़हर भरी बातें।",
+      "image_prompt": "A simple hand-drawn stickman smiling and shaking hands with another stickman in front, while behind his back a second faint stickman face whispers with a dark frown, soft sepia pencil sketch style, plain solid black background, centered composition, vertical 9:16 frame"
     },
     {
-      "narration": "वो बच्चे को कहानियाँ सुनाते हैं, जिनमें संस्कार छिपे होते हैं। वो बिना कहे सिखा देते हैं कि बड़ों का मान कैसे किया जाता है।",
-      "image_prompt": "An elderly stickman grandmother telling a story to a stickman child with a small thought bubble of a moon and stars, the child listening wide eyed, soft sepia pencil sketch style, plain solid black background, emotional warm mood, vertical 9:16 frame"
+      "narration": "सबसे ज़्यादा दर्द तब होता है, जब ये लोग बाहर के नहीं, घर के ही होते हैं। क्योंकि अपनों से हम धोखे की उम्मीद नहीं करते।",
+      "image_prompt": "A simple hand-drawn stickman standing inside a small house outline looking hurt, two stickman relatives in the doorway whispering to each other and pointing, soft sepia pencil sketch style, plain solid black background, emotional mood, vertical 9:16 frame"
     },
     {
-      "narration": "कभी-कभी हमें उनकी रोक-टोक बुरी लगती है। पर वही रोक-टोक बच्चे के लिए सबसे मज़बूत दीवार बन जाती है, जो उसे ग़लत रास्ते से बचाती है।",
-      "image_prompt": "A stickman grandfather gently holding a stickman child's hand at the edge of a road, a protective glowing circle around the child, a stickman mother watching from a distance, soft sepia pencil sketch style, plain solid black background, emotional mood, vertical 9:16 frame"
+      "narration": "ऐसे लोग आपके सामने आपके अपने बनते हैं, और आपके जाते ही आपकी बुराई शुरू कर देते हैं। इनकी मुस्कान में अपनापन नहीं, मतलब होता है।",
+      "image_prompt": "A stickman holding a smiling mask in front of his face with a sad frowning face visible behind the mask, soft sepia pencil sketch style, plain solid black background, emotional mood, vertical 9:16 frame"
     },
     {
-      "narration": "इसलिए छोटी-छोटी बातों पर दूरी मत बनाओ। बच्चे को उनके साथ वक़्त बिताने दो, क्योंकि ये वक़्त हमेशा नहीं रहेगा।",
-      "image_prompt": "A stickman mother smiling and gently pushing a stickman child toward elderly stickman grandparents who are opening their arms, soft sepia pencil sketch style, plain solid black background, emotional warm mood, vertical 9:16 frame"
+      "narration": "इसलिए ऐसे लोगों से दूरी बनाना सीखो। हर किसी को अपने दिल की बात मत बताओ, और हर मीठी बात पर भरोसा मत करो।",
+      "image_prompt": "A stickman calmly drawing a line on the ground between himself and a group of whispering stickmen, a small protective glow around him, soft sepia pencil sketch style, plain solid black background, emotional mood, vertical 9:16 frame"
     },
     {
-      "narration": "एक दिन वो नहीं होंगे, तब बच्चे के पास उनकी यादें होंगी। उन यादों को आज ही बनने दो। ये रील उस अपने को भेजिए, जिसे ये समझना ज़रूरी है।",
-      "image_prompt": "A stickman child looking at an old framed photo of grandparents with a tear and a small smile, a warm glowing light around the photo, soft sepia pencil sketch style, plain solid black background, emotional mood, vertical 9:16 frame"
+      "narration": "जो सामने भी वही हो और पीछे भी वही, बस ऐसे सच्चे लोगों को अपने क़रीब रखो। ये रील उस अपने को भेजिए, जिसे ये बात समझनी ज़रूरी है।",
+      "image_prompt": "A stickman standing peacefully holding hands with two honest stickmen, warm glowing light around them, small hearts floating, soft sepia pencil sketch style, plain solid black background, emotional warm mood, vertical 9:16 frame"
     }
   ]
 }
