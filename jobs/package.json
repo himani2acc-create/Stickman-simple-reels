@@ -1,31 +1,31 @@
 {
-  "title": "सास भी कभी बहू थी, ये बात क्यों भूल जाती हैं",
-  "description": "जिसने कभी अपनी सास की सेवा नहीं की, वो बहू से सेवा की उम्मीद करे, तो बहू का दिल टूट जाता है। सेवा हुक्म से नहीं, प्यार से मिलती है। ये रील उस सास और उस बहू को भेजिए जिसे ये समझना ज़रूरी है। शेयर, लाइक और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["सास", "बहू", "सासबहू", "परिवार", "रिश्ते", "प्यार", "Reels"],
-  "hook": "सास भी कभी बहू थी 🥹",
+  "title": "डिलीवरी के 20 दिन बाद ही काम? माँ भी इंसान है",
+  "description": "डिलीवरी के बाद, चाहे नॉर्मल हो या सिजेरियन, माँ के शरीर को आराम और देखभाल चाहिए। फिर भी बीस दिन बाद ही कहा जाता है कि अब काम करो। ये रील हर उस माँ के नाम जो थककर भी चुप रहती है। शेयर और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["माँ", "डिलीवरी", "नईमाँ", "सिजेरियन", "परिवार", "रिश्ते", "Reels"],
+  "hook": "डिलीवरी के 20 दिन बाद ही काम? 🥺",
   "art_style": "indian_storybook",
-  "voice_style": "धीमी, भावुक और अपनेपन वाली आवाज़, जैसे कोई क़रीबी दोस्त दिल की बात समझा रहा हो",
+  "voice_style": "धीमी, भावुक और अपनेपन वाली आवाज़, जैसे कोई क़रीबी सहेली दिल की बात कह रही हो",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "कितनी अजीब बात है, जिस सास ने कभी अपनी सास की सेवा नहीं की, वही सास अपनी बहू से कहती है, कि सेवा करना बहू का धर्म है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration inside a warm Indian home courtyard in the afternoon: an elderly Indian mother-in-law with grey hair in a bun, wearing a maroon saree, sits on a wooden chair and points her finger firmly, while a young Indian daughter-in-law in a bright yellow saree with a red bindi stands tired and quiet holding a tray of tea, colorful rangoli on the floor, tulsi plant and brass utensils in the background, warm golden light, vivid colors"
+      "narration": "डिलीवरी को अभी बीस दिन भी नहीं हुए, और घर में कहा जाने लगता है, कि अब आराम बहुत हो गया, चलो काम पर लगो।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration inside a warm Indian bedroom in the morning: a pale tired young Indian new mother in a pastel pink nightsuit sits on the bed edge holding her newborn baby wrapped in a soft yellow blanket, an elderly Indian woman in a maroon saree stands at the door pointing toward the kitchen, sunlight through a window, vivid colors"
     },
     {
-      "narration": "बहू सुबह से रात तक सबके लिए करती है, फिर भी उसे सुनना पड़ता है कि तुमने किया ही क्या है। उसका दिल रोज़ थोड़ा-थोड़ा टूटता है, पर वो चुप रहती है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a small Indian kitchen at night: a young Indian daughter-in-law in a bright yellow saree with a red bindi stands alone washing steel utensils, a single tear on her cheek, a warm yellow lamp glowing, steaming pots and a clay stove around her, the family sleeping in the dim room behind, deep blue night window, emotional cinematic lighting, vivid colors"
+      "narration": "चाहे नॉर्मल डिलीवरी हो या सिजेरियन, जिसके टाँके अभी ताज़ा हों, उस माँ से भी उम्मीद की जाती है कि वो सबके लिए खाना बनाए, झाड़ू लगाए और सबको खुश रखे।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a small Indian kitchen: a young Indian new mother in a pink saree holding her lower belly with one hand in pain while stirring a pot with the other, stacks of utensils, vegetables and a steaming pressure cooker around her, tired eyes, warm yellow kitchen light, vivid colors"
     },
     {
-      "narration": "सेवा हुक्म चलाने से नहीं मिलती, सेवा प्यार से मिलती है। जो इज़्ज़त बोओगी, वही इज़्ज़त लौटकर आएगी, और जो कड़वाहट बोओगी, वही बुढ़ापे में मिलेगी।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in a sunny Indian courtyard garden: an elderly Indian woman in a maroon saree and a young Indian woman in a bright yellow saree together water a small green sapling that is blossoming into pink flowers shaped like hearts, golden morning sunlight, marigold flowers, blue sky, soft glowing warm colors, hopeful mood"
+      "narration": "कहा जाता है कि जब तक काम करोगी, तब तक बच्चे को लेंगे, उसके बाद बच्चा भी तुम्हारे साथ ही संभालना। माँ थके या ना थके, किसी को फ़र्क़ नहीं पड़ता।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in an Indian courtyard: a young Indian new mother in a pink saree carries a crying baby on one arm while sweeping the floor with the other hand, family members in the background sitting and chatting with tea cups, nobody helping, dark circles under her eyes, warm afternoon light, vivid colors"
     },
     {
-      "narration": "सास जी, याद कीजिए, आप भी कभी किसी के घर बहू बनकर आई थीं। जो दर्द आपने सहा, वो अपनी बहू को मत दीजिए। उसे बेटी की तरह अपनाइए, फिर देखिए, वो आपकी सेवा बेटी से भी बढ़कर करेगी।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration inside a warm Indian home: an elderly Indian mother-in-law in a maroon saree lovingly hugging a young daughter-in-law in a bright yellow saree, both with soft teary smiles, a glowing memory bubble above showing the older woman as a young shy bride in a red wedding saree, small floating hearts, warm golden lamp light, vivid colors"
+      "narration": "पर सच ये है, कि डिलीवरी के बाद माँ का शरीर भी नया जन्म लेता है। उसे आराम चाहिए, पौष्टिक खाना चाहिए, और सबसे ज़्यादा, अपनों का साथ चाहिए। डॉक्टर भी यही कहते हैं।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a cozy Indian bedroom: a young Indian new mother in a pastel pink nightsuit resting peacefully on the bed with her baby sleeping beside her, a bowl of warm food and a glass of milk on a bedside table, a kind Indian doctor in a white coat smiling nearby, soft golden light, vivid warm colors"
     },
     {
-      "narration": "जिस घर में सास बहू को बेटी मानती है, वहाँ सेवा बोझ नहीं, प्यार बन जाती है। अगर ये बात आपके दिल को छू गई, तो इस रील को ज़्यादा से ज़्यादा शेयर कीजिए, लाइक कीजिए, और हमें फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a happy Indian family in a festive decorated home: a smiling elderly mother-in-law in a maroon saree, a daughter-in-law in a bright yellow saree, a son in a blue kurta and a little child in an orange outfit, all sitting close together around a diya-lit puja thali, marigold garlands, warm glowing lights, joyful and heartwarming mood, vivid colors"
+      "narration": "माँ कोई मशीन नहीं है। जिस दिन घर वाले उसे सहारा देंगे, उस दिन वो दुगुने प्यार से सबका ख़याल रखेगी। अगर आपके दिल को ये बात छू गई, तो इस रील को ज़्यादा से ज़्यादा शेयर कीजिए, और हमें फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a happy Indian family at home: a young Indian husband in a blue kurta holding the baby, an elderly mother-in-law in a maroon saree serving tea to the smiling new mother in a pink saree who is sitting comfortably, small floating hearts, marigold flowers, warm glowing lights, joyful heartwarming mood, vivid colors"
     }
   ]
 }
