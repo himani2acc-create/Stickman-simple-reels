@@ -1,31 +1,31 @@
 {
-  "title": "डिलीवरी का वक़्त हर औरत को ज़िंदगी भर याद रहता है",
-  "description": "जिस दिन एक माँ दर्द से गुज़रकर नई ज़िंदगी को दुनिया में लाती है, उस दिन कौन साथ खड़ा था, ये वो कभी नहीं भूलती। उसका साथ दीजिए, उसे अकेला मत छोड़िए। ये रील उस अपने को भेजिए जिसे ये समझना ज़रूरी है।",
-  "hashtags": ["डिलीवरी", "माँ", "औरतकादर्द", "परिवार", "साथ", "Reels"],
-  "hook": "डिलीवरी का वक़्त हर माँ को याद रहता है 🥹",
+  "title": "सास भी कभी बहू थी, ये बात क्यों भूल जाती हैं",
+  "description": "जिसने कभी अपनी सास की सेवा नहीं की, वो बहू से सेवा की उम्मीद करे, तो बहू का दिल टूट जाता है। सेवा हुक्म से नहीं, प्यार से मिलती है। ये रील उस सास और उस बहू को भेजिए जिसे ये समझना ज़रूरी है। शेयर, लाइक और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["सास", "बहू", "सासबहू", "परिवार", "रिश्ते", "प्यार", "Reels"],
+  "hook": "सास भी कभी बहू थी 🥹",
   "art_style": "stickman_sepia",
   "voice_style": "धीमी, भावुक और अपनेपन वाली आवाज़, जैसे कोई क़रीबी दोस्त दिल की बात समझा रहा हो",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "डिलीवरी का वक़्त सबको याद रहता है। पर सबसे ज़्यादा उस औरत को, जिसने उस दर्द को अपने शरीर पर झेला है।",
-      "image_prompt": "A simple hand-drawn stickman mother lying on a hospital bed looking tired but brave, a soft glow around her, soft sepia pencil sketch style, plain solid black background, centered composition, vertical 9:16 frame"
+      "narration": "कितनी अजीब बात है, जिस सास ने कभी अपनी सास की सेवा नहीं की, वही सास अपनी बहू से कहती है, कि सेवा करना बहू का धर्म है।",
+      "image_prompt": "A simple hand-drawn stickman elderly mother-in-law with a bun sitting on a chair pointing her finger, a young stickman daughter-in-law standing tired with a tray of tea, soft sepia pencil sketch style, plain solid black background, centered composition, vertical 9:16 frame"
     },
     {
-      "narration": "उस वक़्त उसे ताने नहीं, सहारा चाहिए। उसे हिसाब नहीं, एक हाथ चाहिए जो कहे कि मैं तुम्हारे साथ हूँ।",
-      "image_prompt": "A stickman husband holding the hand of a stickman wife lying on a hospital bed, his eyes full of care, small hearts floating, soft sepia pencil sketch style, plain solid black background, emotional warm mood, vertical 9:16 frame"
+      "narration": "बहू सुबह से रात तक सबके लिए करती है, फिर भी उसे सुनना पड़ता है कि तुमने किया ही क्या है। उसका दिल रोज़ थोड़ा-थोड़ा टूटता है, पर वो चुप रहती है।",
+      "image_prompt": "A stickman daughter-in-law working alone in the kitchen late at night with a single tear, tiny stickman family sleeping in the background, soft sepia pencil sketch style, plain solid black background, emotional mood, vertical 9:16 frame"
     },
     {
-      "narration": "जो उस दिन उसके साथ खड़ा रहा, वो उसे कभी नहीं भूलती। और जो उस दिन मुँह फेरकर चला गया, वो भी उसे हमेशा याद रहता है।",
-      "image_prompt": "A stickman mother sitting alone on a bed with a tear, one faint stickman standing beside her supportively and another stickman walking away in the distance, soft sepia pencil sketch style, plain solid black background, emotional mood, vertical 9:16 frame"
+      "narration": "सेवा हुक्म चलाने से नहीं मिलती, सेवा प्यार से मिलती है। जो इज़्ज़त बोओगी, वही इज़्ज़त लौटकर आएगी, और जो कड़वाहट बोओगी, वही बुढ़ापे में मिलेगी।",
+      "image_prompt": "A stickman elderly woman planting a small seedling that grows into a heart-shaped tree, a young stickman daughter-in-law watering it gently, soft sepia pencil sketch style, plain solid black background, emotional warm mood, vertical 9:16 frame"
     },
     {
-      "narration": "माँ बनने के बाद भी उसे आराम और प्यार चाहिए। उसकी थकान समझो, उसके आँसुओं को कमज़ोरी मत समझो, और उसे कभी अकेला मत छोड़ो।",
-      "image_prompt": "A stickman family gently surrounding a tired stickman mother holding a tiny baby, one stickman bringing her a warm cup, soft sepia pencil sketch style, plain solid black background, emotional warm mood, vertical 9:16 frame"
+      "narration": "सास जी, याद कीजिए, आप भी कभी किसी के घर बहू बनकर आई थीं। जो दर्द आपने सहा, वो अपनी बहू को मत दीजिए। उसे बेटी की तरह अपनाइए, फिर देखिए, वो आपकी सेवा बेटी से भी बढ़कर करेगी।",
+      "image_prompt": "A stickman mother-in-law gently hugging a stickman daughter-in-law, small hearts floating around them, a faint memory bubble of the mother-in-law as a young bride, soft sepia pencil sketch style, plain solid black background, emotional warm mood, vertical 9:16 frame"
     },
     {
-      "narration": "वो वक़्त लौटकर नहीं आता, पर उसकी यादें ज़िंदगी भर रहती हैं। आज उसे अपना प्यार दो, ताकि वो याद एक मीठी याद बने। ये रील उस अपने को भेजिए, जिसे ये समझना ज़रूरी है।",
-      "image_prompt": "A stickman mother smiling softly with a tiny stickman baby in her arms and the family stickmen around her, warm glowing light and small hearts, soft sepia pencil sketch style, plain solid black background, emotional warm mood, vertical 9:16 frame"
+      "narration": "जिस घर में सास बहू को बेटी मानती है, वहाँ सेवा बोझ नहीं, प्यार बन जाती है। अगर ये बात आपके दिल को छू गई, तो इस रील को ज़्यादा से ज़्यादा शेयर कीजिए, लाइक कीजिए, और हमें फॉलो ज़रूर कीजिए।",
+      "image_prompt": "A stickman family of mother-in-law, daughter-in-law, son and a child smiling together in a warm glow with small hearts, soft sepia pencil sketch style, plain solid black background, emotional warm mood, vertical 9:16 frame"
     }
   ]
 }
