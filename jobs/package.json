@@ -1,31 +1,31 @@
 {
-  "title": "डिलीवरी के बाद सेवा नहीं, ताने मिले? माँ का दिल रोता है",
-  "description": "डिलीवरी के बाद जब माँ को सबसे ज़्यादा सहारे और देखभाल की ज़रूरत होती है, तब कई घरों में सासू माँ सेवा नहीं करतीं, उल्टा ताने सुनाती हैं। भूलिए मत, कभी आप भी बहू थीं। अगर बात दिल को छू गई, तो इसे शेयर कीजिए और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["डिलीवरी", "नईमाँ", "सासबहू", "माँ", "परिवार", "रिश्ते", "Reels"],
-  "hook": "डिलीवरी के बाद सेवा तो दूर, ताने मिले? 🥺",
+  "title": "दादा-दादी का रिश्ता सिर्फ़ दिखावे का? बच्चे के साथ ये मत कीजिए",
+  "description": "कई घरों में दादा-दादी का रिश्ता सिर्फ़ दिखावे में रह जाता है। बातें बड़ी-बड़ी, पर जब बच्चे को प्यार और वक़्त देने की बारी आती है, तो कोई आगे नहीं आता। सोचिए, जिस बच्चे को अपनों की गोद चाहिए, वो अकेला क्यों रहे? अगर बात दिल को छू गई, तो इसे शेयर कीजिए, कमेंट में अपनी बात बताइए और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["दादादादी", "परिवार", "रिश्ते", "बच्चे", "संस्कार", "दिखावा", "Reels"],
+  "hook": "दादा-दादी का रिश्ता, सिर्फ़ दिखावे का? 💔",
   "art_style": "indian_storybook",
-  "voice_style": "धीमी, भावुक और अपनेपन वाली आवाज़, जैसे कोई क़रीबी सहेली दिल की बात कह रही हो",
+  "voice_style": "धीमी, भावुक और अपनेपन वाली आवाज़, जैसे कोई क़रीबी दोस्त दिल की बात कह रहा हो",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "जिस दिन बच्चा गोद में आया, उस दिन माँ को लगा कि अब घर वाले उसे हथेली पर रखेंगे। पर डिलीवरी के दो दिन बाद ही सासू माँ ने कह दिया, कि हमने भी तो बच्चे पैदा किए हैं, इतना नाटक मत करो।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration inside a warm Indian bedroom: a pale exhausted young Indian new mother in a pastel pink nightsuit sitting on the bed holding her newborn wrapped in a soft yellow blanket, an elderly Indian mother-in-law in a maroon saree standing with folded arms and a stern face at the door, sunlight through the window, vivid colors"
+      "narration": "दादा-दादी का रिश्ता, सुनने में कितना प्यारा लगता है। पर कई घरों में ये रिश्ता सिर्फ़ दिखावे का रह गया है। फ़ोटो में सब साथ, और असल में कोई किसी का नहीं।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration inside a warm Indian living room: an elderly Indian grandfather in a white kurta and a grandmother in a green saree posing with fake smiles with a small child for a family photo, while their eyes look distant and cold, festive decorations and marigold garlands, bright sunlight, vivid colors"
     },
     {
-      "narration": "टाँकों का दर्द, रातों की नींद गायब, और शरीर में जान नहीं। फिर भी कोई एक गिलास पानी तक नहीं पूछता। ना गरम खाना, ना दवा का ध्यान, बस हर बात पर ताने और शिकायतें।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a tired young Indian new mother in a pink nightsuit sitting on a bed at night holding her crying baby, empty glass and cold untouched plate on the side table, dark circles under her eyes, the rest of the family laughing and watching television in the next room seen through the doorway, warm lamp light, vivid colors"
+      "narration": "रिश्तेदारों के सामने कहते हैं, हमारा तो पोता जान है। पर जब माँ-बाप को दो घड़ी बच्चे को छोड़ना पड़े, तो जवाब मिलता है, हमसे ना हो पाएगा, हम तो थक जाते हैं।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an elderly Indian grandmother in a green saree sitting on a sofa waving her hand to refuse, while a worried young Indian mother in a yellow salwar suit holds her small child at the doorway with a bag on her shoulder, warm Indian home interior, vivid colors"
     },
     {
-      "narration": "वो माँ अंदर ही अंदर रोती है। क्योंकि उसे खाना नहीं, सेवा नहीं, बस दो मीठे बोल चाहिए थे। कि बेटा, तू आराम कर, मैं हूँ ना।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a young Indian new mother in a faded pink saree sitting on the floor in a corner of a room hugging her baby close, silent tears rolling down her cheeks, a window with soft evening light behind her, lonely heartbreaking mood, vivid colors"
+      "narration": "और बच्चा? वो मासूम सब समझता है। उसे महँगे खिलौने नहीं चाहिए, उसे चाहिए दादी की कहानी, और दादा की उँगली। जो प्यार उसे वहाँ नहीं मिलता, वो उसके दिल में खालीपन छोड़ जाता है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a lonely small Indian child in an orange t-shirt sitting alone on the floor with colorful untouched toys around, looking sadly at the door, an empty cushioned chair beside him, soft evening light through the window, touching emotional mood, vivid colors"
     },
     {
-      "narration": "सासू माँ, ज़रा याद कीजिए, कभी आप भी तो किसी की बहू थीं। जो दर्द आपने सहा, वो अपनी बहू को क्यों देना? जो सहारा आपको नहीं मिला, वही सहारा बनकर दिखाइए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an elderly Indian mother-in-law in a maroon saree sitting alone in a dim room looking at an old faded photograph of herself as a young bride, a tear in her eye, a soft golden memory glow around the photo, reflective emotional mood, vivid colors"
+      "narration": "इसीलिए माँ-बाप मजबूर होकर कहते हैं, चाहे बच्चे को अकेले कमरे में रख लें, पर ऐसे दिखावटी रिश्तों के पास नहीं छोड़ेंगे। क्योंकि जहाँ अपनापन ना हो, वहाँ भरोसा भी नहीं टिकता।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an Indian mother in a yellow salwar suit hugging her small child tightly in a cosy room, a dim lamp glowing beside them, a heavy closed wooden door behind them, protective and heartbreaking mood, vivid colors"
     },
     {
-      "narration": "डिलीवरी के बाद की सेवा, बहू पर कोई एहसान नहीं, ये उसका हक़ है। जिस घर में माँ को प्यार मिलता है, वहीं बच्चा भी खिलखिलाकर बड़ा होता है। अगर आपके दिल को ये बात छू गई, तो इस रील को ज़्यादा से ज़्यादा शेयर कीजिए, और हमें फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a happy Indian family: an elderly mother-in-law in a maroon saree lovingly feeding warm food to the smiling young new mother in a pink saree resting on the bed, the husband holding the baby and smiling, small floating hearts, marigold flowers, warm glowing lights, joyful heartwarming mood, vivid colors"
+      "narration": "दादा-दादी, रिश्ता निभाइए, दिखाइए मत। बच्चे को गोद दीजिए, वक़्त दीजिए, कहानियाँ दीजिए। यही बच्चे की सबसे बड़ी दौलत है। अगर आपको ये बात सही लगी, तो इस रील को शेयर कीजिए, कमेंट में अपनी राय बताइए, और हमें फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a happy Indian family: a smiling grandfather in a white kurta and grandmother in a green saree lovingly hugging and telling a story to a laughing small child in the middle, the parents smiling beside them, floating hearts, marigold flowers, warm glowing lights, joyful heartwarming mood, vivid colors"
     }
   ]
 }
