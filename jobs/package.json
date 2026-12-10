@@ -1,31 +1,31 @@
 {
-  "title": "पति ना हो तो ससुराल में बहू का हाल! और मायके में? फ़र्क़ देखिए",
-  "description": "जिस दिन पति घर पर नहीं होता, उस दिन ससुराल में पत्नी कैसा महसूस करती है, ये वही जानती है। वहीं मायके में पति ना हो, तब भी उसे अपनापन मिलता है। सोचिए, बहू के साथ ऐसा फ़र्क़ क्यों? अगर बात दिल को छू गई, तो इसे ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["सासबहू", "ससुराल", "मायका", "पत्नी", "बहू", "रिश्ते", "Reels"],
-  "hook": "पति ना हो तो ससुराल में बहू का हाल? 🥺",
+  "title": "बहू का जन्मदिन याद नहीं, पर उसकी हर ग़लती याद है! ससुराल का सच",
+  "description": "ससुराल वालों को बहू की सालगिरह और जन्मदिन कभी याद नहीं रहता, पर कब जवाब दिया, कब पैर नहीं छुए, कब इज़्ज़त नहीं की, ये सब उन्हें हमेशा याद रहता है। जबकि बहू सबके जन्मदिन याद रखती है, सबकी पसंद का ध्यान रखती है। अगर आपके घर की भी यही कहानी है, तो इसे ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["ससुराल", "बहू", "सासबहू", "रिश्ते", "इज़्ज़त", "सच्चाई", "Reels"],
+  "hook": "बहू का जन्मदिन याद नहीं, पर हर ग़लती याद है! 💔",
   "art_style": "indian_storybook",
-  "voice_style": "धीमी, भावुक और दर्द भरी आवाज़, जैसे कोई क़रीबी सहेली दिल की बात कह रही हो",
+  "voice_style": "धीमी, भावुक और दर्द भरी आवाज़, जैसे कोई क़रीबी सहेली दिल का कड़वा सच कह रही हो",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "ज़रा सोचिए, जिस दिन पति घर पर ना हो, उस दिन ससुराल में एक पत्नी को कैसा लगता है। पूरा घर अपना है, पर अपना कोई नहीं लगता। उस दिन उसे अपनी जगह सबसे ज़्यादा समझ आती है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration inside an Indian joint-family home: a young Indian wife in a pink saree standing alone in the courtyard looking at the main gate with a sad quiet face, the in-laws chatting together in the background ignoring her, warm evening light, vivid colors"
+      "narration": "ससुराल वालों को कभी याद नहीं रहता, कि बहू का जन्मदिन कब है, और शादी की सालगिरह कब है। वो दिन आता है, और चुपचाप निकल जाता है। ना कोई बधाई, ना कोई मीठा बोल।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration inside an Indian home: a young Indian bahu in a pink saree standing quietly near a wall calendar with a circled date, looking at it with a sad hopeful face, while the in-laws sit nearby watching television and ignoring her completely, warm evening light, vivid colors"
     },
     {
-      "narration": "सुबह से रात तक काम में लगी रहती है। रसोई, बर्तन, सबकी फ़रमाइशें। पर ना कोई पूछता है, थक गई हो क्या, और ना कोई कहता है, बैठ जा, आज मैं कर देती हूँ। बस हर बात पर हुक्म मिलता है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a tired young Indian wife in a pink saree working in a busy kitchen with a pile of utensils and a heavy tray, sweat on her forehead, an elderly mother-in-law in a maroon saree sitting on a cot and pointing with a stern face, warm Indian home interior, vivid colors"
+      "narration": "पर हाँ, उन्हें ये हमेशा याद रहता है, कि बहू ने कब पलटकर जवाब दिया था। कब पैर नहीं छुए थे, और कब किसी की इज़्ज़त नहीं की। सालों पुरानी एक-एक बात, तारीख़ के साथ याद रहती है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an elderly Indian mother-in-law in a maroon saree sitting on a cot with a stern face, pointing a finger and counting on her fingers, while the young bahu in a pink saree stands with her head bowed in front of her, other family members whispering in the background, tense emotional mood, vivid colors"
     },
     {
-      "narration": "खाने के वक़्त भी सबसे आख़िर में बैठती है, जो बचा वही खा लेती है। और रात को कमरे में अकेली बैठकर सोचती है, कि अगर आज वो होते, तो शायद ये आँखें नम ना होतीं।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a lonely young Indian wife in a pink saree sitting alone at night on the edge of her bed in a quiet bedroom, a small plate of leftover food untouched beside her, silent tears on her cheeks, soft lamp light, heartbreaking mood, vivid colors"
+      "narration": "और बहू? वो तो सबके जन्मदिन याद रखती है। सास का, ससुर का, ननद का, देवर का। सबकी पसंद का खाना बनाती है, सबके लिए तोहफ़े सँभालकर रखती है। पर जब उसकी बारी आती है, तो सब भूल जाते हैं।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a young Indian bahu in a pink saree happily preparing a birthday cake and gifts in a decorated Indian living room for her mother-in-law, balloons and marigold garlands around, while a small calendar on the wall shows her own birthday date ignored, warm glowing lights, vivid colors"
     },
     {
-      "narration": "और वही बेटी जब मायके जाती है, तो पति ना भी हो, तब भी उसे सुकून मिलता है। माँ गरम खाना खिलाती है, पापा सिर पर हाथ रखते हैं, और भाई कहता है, दीदी, तू आराम कर। वहाँ वो बहू नहीं, बेटी होती है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a happy young Indian woman in a pink saree sitting in her parents' home, her smiling mother serving her hot food, her father lovingly placing a hand on her head, her brother smiling beside her, marigold flowers and warm glowing lights, joyful heartwarming mood, vivid colors"
+      "narration": "एक बहू को महँगे तोहफ़े नहीं चाहिए। बस इतना चाहिए, कि कोई सुबह आकर कह दे, जन्मदिन मुबारक हो बेटा। इतने से भी उसका पूरा दिन बन जाता है। पर ये दो मीठे बोल भी उसे नसीब नहीं होते।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a young Indian bahu in a pink saree sitting alone on her bed at night, a single small diya burning in front of her as a birthday candle, silent tears rolling down her cheeks, soft lamp light, lonely heartbreaking mood, vivid colors"
     },
     {
-      "narration": "सासू माँ, जो प्यार आप अपनी बेटी को देती हैं, वही बहू को भी दीजिए। क्योंकि बहू को सिर्फ़ पति का नहीं, पूरे परिवार का सहारा चाहिए। अगर बात दिल को छू गई, तो इस रील को ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए, और हमें फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a happy Indian family in a decorated courtyard: an elderly mother-in-law in a maroon saree lovingly hugging the smiling young daughter-in-law in a pink saree, the whole family smiling around them, floating hearts, marigold garlands, golden sunlight, joyful heartwarming mood, vivid colors"
+      "narration": "इसलिए ससुराल वालों से बस इतना कहना है, ग़लतियाँ गिनना छोड़िए, और बहू की ख़ुशियाँ गिनना सीखिए। जिस दिन आप उसकी ख़ुशी याद रखेंगे, उस दिन वो आपकी हर बात दिल से निभाएगी। अगर बात दिल को छू गई, तो इस रील को ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए, और हमें फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a joyful Indian family in a decorated living room: the elderly mother-in-law in a maroon saree and the father-in-law in a white kurta surprising the smiling young bahu in a pink saree with a birthday cake and gifts, balloons, floating hearts, marigold garlands, warm golden lights, joyful heartwarming mood, vivid colors"
     }
   ]
 }
