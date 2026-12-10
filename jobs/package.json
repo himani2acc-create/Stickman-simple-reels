@@ -1,31 +1,31 @@
 {
-  "title": "दादा-दादी का रिश्ता सिर्फ़ दिखावा! बच्चे को अंधेरे कमरे में रख लो, पर इनके पास मत छोड़ो",
-  "description": "दादा-दादी का रिश्ता कई घरों में सिर्फ़ दिखावा है। फ़ोटो में प्यार, और असल में बच्चे के लिए ना वक़्त, ना गोद, ना अपनापन। ऐसे दिखावटी रिश्तों के पास बच्चे को छोड़ने से अच्छा है, उसे अपने पास रखो। अगर आपके घर की भी यही कहानी है, तो इसे शेयर कीजिए, कमेंट में अपनी बात लिखिए और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["दादादादी", "परिवार", "रिश्ते", "बच्चे", "दिखावा", "सच्चाई", "Reels"],
-  "hook": "दादा-दादी का रिश्ता? सिर्फ़ दिखावा! 💔",
+  "title": "पति ना हो तो ससुराल में बहू का हाल! और मायके में? फ़र्क़ देखिए",
+  "description": "जिस दिन पति घर पर नहीं होता, उस दिन ससुराल में पत्नी कैसा महसूस करती है, ये वही जानती है। वहीं मायके में पति ना हो, तब भी उसे अपनापन मिलता है। सोचिए, बहू के साथ ऐसा फ़र्क़ क्यों? अगर बात दिल को छू गई, तो इसे ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["सासबहू", "ससुराल", "मायका", "पत्नी", "बहू", "रिश्ते", "Reels"],
+  "hook": "पति ना हो तो ससुराल में बहू का हाल? 🥺",
   "art_style": "indian_storybook",
-  "voice_style": "धीमी, भारी और दर्द भरी आवाज़, जैसे कोई अपने दिल का कड़वा सच खुलकर कह रहा हो",
+  "voice_style": "धीमी, भावुक और दर्द भरी आवाज़, जैसे कोई क़रीबी सहेली दिल की बात कह रही हो",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "दादा-दादी का रिश्ता। सुनने में कितना मीठा लगता है। पर सच ये है, कि बहुत से घरों में ये रिश्ता सिर्फ़ दिखावा है। रिश्तेदारों के सामने प्यार, और पीठ पीछे बेरुख़ी।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration inside a warm Indian living room: an elderly Indian grandfather in a white kurta and a grandmother in a green saree posing with fake wide smiles beside relatives for a photo, while one of them rolls their eyes coldly behind the child, festive decorations and marigold garlands, bright sunlight, vivid colors"
+      "narration": "ज़रा सोचिए, जिस दिन पति घर पर ना हो, उस दिन ससुराल में एक पत्नी को कैसा लगता है। पूरा घर अपना है, पर अपना कोई नहीं लगता। उस दिन उसे अपनी जगह सबसे ज़्यादा समझ आती है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration inside an Indian joint-family home: a young Indian wife in a pink saree standing alone in the courtyard looking at the main gate with a sad quiet face, the in-laws chatting together in the background ignoring her, warm evening light, vivid colors"
     },
     {
-      "narration": "जब तक लोग देख रहे हैं, पोता-पोती जान हैं। और जब माँ-बाप को ज़रूरत पड़ती है, तब जवाब मिलता है, हमसे नहीं होगा, हम तो आराम करेंगे। बच्चा बोझ बन जाता है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an elderly Indian grandmother in a green saree turning her face away with a harsh refusing gesture, while a worried young Indian mother in a yellow salwar suit holds her small child at the doorway with a bag on her shoulder, tense emotional mood, warm Indian home interior, vivid colors"
+      "narration": "सुबह से रात तक काम में लगी रहती है। रसोई, बर्तन, सबकी फ़रमाइशें। पर ना कोई पूछता है, थक गई हो क्या, और ना कोई कहता है, बैठ जा, आज मैं कर देती हूँ। बस हर बात पर हुक्म मिलता है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a tired young Indian wife in a pink saree working in a busy kitchen with a pile of utensils and a heavy tray, sweat on her forehead, an elderly mother-in-law in a maroon saree sitting on a cot and pointing with a stern face, warm Indian home interior, vivid colors"
     },
     {
-      "narration": "और वो मासूम बच्चा? वो सब देखता है, सब समझता है। उसे ना खिलौने चाहिए, ना पैसे। उसे बस अपनों की गोद चाहिए। पर जब अपने ही मुँह फेर लें, तो उसका छोटा सा दिल टूट जाता है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a lonely small Indian child in an orange t-shirt sitting alone on the floor with colorful untouched toys around, tears on his cheeks, looking at a closed door, an empty cushioned chair beside him, soft evening light through the window, heartbreaking mood, vivid colors"
+      "narration": "खाने के वक़्त भी सबसे आख़िर में बैठती है, जो बचा वही खा लेती है। और रात को कमरे में अकेली बैठकर सोचती है, कि अगर आज वो होते, तो शायद ये आँखें नम ना होतीं।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a lonely young Indian wife in a pink saree sitting alone at night on the edge of her bed in a quiet bedroom, a small plate of leftover food untouched beside her, silent tears on her cheeks, soft lamp light, heartbreaking mood, vivid colors"
     },
     {
-      "narration": "इसीलिए कहता हूँ, चाहे अपने बच्चे को अंधेरे कमरे में रख लो, लेकिन ऐसे दिखावटी दादा-दादी के पास कभी मत छोड़ो। जहाँ अपनापन ना हो, वहाँ बच्चा भीड़ में भी अकेला रहता है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an Indian mother in a yellow salwar suit hugging her small child tightly in a small cosy room, a dim lamp glowing beside them, a heavy closed wooden door behind them with cold shadows outside, protective and heartbreaking mood, vivid colors"
+      "narration": "और वही बेटी जब मायके जाती है, तो पति ना भी हो, तब भी उसे सुकून मिलता है। माँ गरम खाना खिलाती है, पापा सिर पर हाथ रखते हैं, और भाई कहता है, दीदी, तू आराम कर। वहाँ वो बहू नहीं, बेटी होती है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a happy young Indian woman in a pink saree sitting in her parents' home, her smiling mother serving her hot food, her father lovingly placing a hand on her head, her brother smiling beside her, marigold flowers and warm glowing lights, joyful heartwarming mood, vivid colors"
     },
     {
-      "narration": "रिश्ता निभाया जाता है, दिखाया नहीं जाता। अगर आपके घर की भी यही कहानी है, तो इस रील को शेयर कीजिए, कमेंट में अपनी बात लिखिए, और हमें फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a determined Indian mother in a yellow salwar suit holding her small child in her arms and walking out of a big old house into a bright golden sunrise, marigold petals floating in the air, hopeful yet emotional mood, vivid colors"
+      "narration": "सासू माँ, जो प्यार आप अपनी बेटी को देती हैं, वही बहू को भी दीजिए। क्योंकि बहू को सिर्फ़ पति का नहीं, पूरे परिवार का सहारा चाहिए। अगर बात दिल को छू गई, तो इस रील को ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए, और हमें फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a happy Indian family in a decorated courtyard: an elderly mother-in-law in a maroon saree lovingly hugging the smiling young daughter-in-law in a pink saree, the whole family smiling around them, floating hearts, marigold garlands, golden sunlight, joyful heartwarming mood, vivid colors"
     }
   ]
 }
