@@ -1,31 +1,31 @@
 {
-  "title": "दादा-दादी का रिश्ता सिर्फ़ दिखावे का? बच्चे के साथ ये मत कीजिए",
-  "description": "कई घरों में दादा-दादी का रिश्ता सिर्फ़ दिखावे में रह जाता है। बातें बड़ी-बड़ी, पर जब बच्चे को प्यार और वक़्त देने की बारी आती है, तो कोई आगे नहीं आता। सोचिए, जिस बच्चे को अपनों की गोद चाहिए, वो अकेला क्यों रहे? अगर बात दिल को छू गई, तो इसे शेयर कीजिए, कमेंट में अपनी बात बताइए और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["दादादादी", "परिवार", "रिश्ते", "बच्चे", "संस्कार", "दिखावा", "Reels"],
-  "hook": "दादा-दादी का रिश्ता, सिर्फ़ दिखावे का? 💔",
+  "title": "दादा-दादी का रिश्ता सिर्फ़ दिखावा! बच्चे को अंधेरे कमरे में रख लो, पर इनके पास मत छोड़ो",
+  "description": "दादा-दादी का रिश्ता कई घरों में सिर्फ़ दिखावा है। फ़ोटो में प्यार, और असल में बच्चे के लिए ना वक़्त, ना गोद, ना अपनापन। ऐसे दिखावटी रिश्तों के पास बच्चे को छोड़ने से अच्छा है, उसे अपने पास रखो। अगर आपके घर की भी यही कहानी है, तो इसे शेयर कीजिए, कमेंट में अपनी बात लिखिए और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["दादादादी", "परिवार", "रिश्ते", "बच्चे", "दिखावा", "सच्चाई", "Reels"],
+  "hook": "दादा-दादी का रिश्ता? सिर्फ़ दिखावा! 💔",
   "art_style": "indian_storybook",
-  "voice_style": "धीमी, भावुक और अपनेपन वाली आवाज़, जैसे कोई क़रीबी दोस्त दिल की बात कह रहा हो",
+  "voice_style": "धीमी, भारी और दर्द भरी आवाज़, जैसे कोई अपने दिल का कड़वा सच खुलकर कह रहा हो",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "दादा-दादी का रिश्ता, सुनने में कितना प्यारा लगता है। पर कई घरों में ये रिश्ता सिर्फ़ दिखावे का रह गया है। फ़ोटो में सब साथ, और असल में कोई किसी का नहीं।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration inside a warm Indian living room: an elderly Indian grandfather in a white kurta and a grandmother in a green saree posing with fake smiles with a small child for a family photo, while their eyes look distant and cold, festive decorations and marigold garlands, bright sunlight, vivid colors"
+      "narration": "दादा-दादी का रिश्ता। सुनने में कितना मीठा लगता है। पर सच ये है, कि बहुत से घरों में ये रिश्ता सिर्फ़ दिखावा है। रिश्तेदारों के सामने प्यार, और पीठ पीछे बेरुख़ी।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration inside a warm Indian living room: an elderly Indian grandfather in a white kurta and a grandmother in a green saree posing with fake wide smiles beside relatives for a photo, while one of them rolls their eyes coldly behind the child, festive decorations and marigold garlands, bright sunlight, vivid colors"
     },
     {
-      "narration": "रिश्तेदारों के सामने कहते हैं, हमारा तो पोता जान है। पर जब माँ-बाप को दो घड़ी बच्चे को छोड़ना पड़े, तो जवाब मिलता है, हमसे ना हो पाएगा, हम तो थक जाते हैं।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an elderly Indian grandmother in a green saree sitting on a sofa waving her hand to refuse, while a worried young Indian mother in a yellow salwar suit holds her small child at the doorway with a bag on her shoulder, warm Indian home interior, vivid colors"
+      "narration": "जब तक लोग देख रहे हैं, पोता-पोती जान हैं। और जब माँ-बाप को ज़रूरत पड़ती है, तब जवाब मिलता है, हमसे नहीं होगा, हम तो आराम करेंगे। बच्चा बोझ बन जाता है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an elderly Indian grandmother in a green saree turning her face away with a harsh refusing gesture, while a worried young Indian mother in a yellow salwar suit holds her small child at the doorway with a bag on her shoulder, tense emotional mood, warm Indian home interior, vivid colors"
     },
     {
-      "narration": "और बच्चा? वो मासूम सब समझता है। उसे महँगे खिलौने नहीं चाहिए, उसे चाहिए दादी की कहानी, और दादा की उँगली। जो प्यार उसे वहाँ नहीं मिलता, वो उसके दिल में खालीपन छोड़ जाता है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a lonely small Indian child in an orange t-shirt sitting alone on the floor with colorful untouched toys around, looking sadly at the door, an empty cushioned chair beside him, soft evening light through the window, touching emotional mood, vivid colors"
+      "narration": "और वो मासूम बच्चा? वो सब देखता है, सब समझता है। उसे ना खिलौने चाहिए, ना पैसे। उसे बस अपनों की गोद चाहिए। पर जब अपने ही मुँह फेर लें, तो उसका छोटा सा दिल टूट जाता है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a lonely small Indian child in an orange t-shirt sitting alone on the floor with colorful untouched toys around, tears on his cheeks, looking at a closed door, an empty cushioned chair beside him, soft evening light through the window, heartbreaking mood, vivid colors"
     },
     {
-      "narration": "इसीलिए माँ-बाप मजबूर होकर कहते हैं, चाहे बच्चे को अकेले कमरे में रख लें, पर ऐसे दिखावटी रिश्तों के पास नहीं छोड़ेंगे। क्योंकि जहाँ अपनापन ना हो, वहाँ भरोसा भी नहीं टिकता।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an Indian mother in a yellow salwar suit hugging her small child tightly in a cosy room, a dim lamp glowing beside them, a heavy closed wooden door behind them, protective and heartbreaking mood, vivid colors"
+      "narration": "इसीलिए कहता हूँ, चाहे अपने बच्चे को अंधेरे कमरे में रख लो, लेकिन ऐसे दिखावटी दादा-दादी के पास कभी मत छोड़ो। जहाँ अपनापन ना हो, वहाँ बच्चा भीड़ में भी अकेला रहता है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an Indian mother in a yellow salwar suit hugging her small child tightly in a small cosy room, a dim lamp glowing beside them, a heavy closed wooden door behind them with cold shadows outside, protective and heartbreaking mood, vivid colors"
     },
     {
-      "narration": "दादा-दादी, रिश्ता निभाइए, दिखाइए मत। बच्चे को गोद दीजिए, वक़्त दीजिए, कहानियाँ दीजिए। यही बच्चे की सबसे बड़ी दौलत है। अगर आपको ये बात सही लगी, तो इस रील को शेयर कीजिए, कमेंट में अपनी राय बताइए, और हमें फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a happy Indian family: a smiling grandfather in a white kurta and grandmother in a green saree lovingly hugging and telling a story to a laughing small child in the middle, the parents smiling beside them, floating hearts, marigold flowers, warm glowing lights, joyful heartwarming mood, vivid colors"
+      "narration": "रिश्ता निभाया जाता है, दिखाया नहीं जाता। अगर आपके घर की भी यही कहानी है, तो इस रील को शेयर कीजिए, कमेंट में अपनी बात लिखिए, और हमें फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a determined Indian mother in a yellow salwar suit holding her small child in her arms and walking out of a big old house into a bright golden sunrise, marigold petals floating in the air, hopeful yet emotional mood, vivid colors"
     }
   ]
 }
