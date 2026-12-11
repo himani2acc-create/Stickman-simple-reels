@@ -1,31 +1,31 @@
 {
-  "title": "बहू ने मेरा बेटा अलग कर दिया? आपने भी तो किसी का बेटा अलग किया था!",
-  "description": "हर सास कहती है कि बहू ने मेरा बेटा छीन लिया। पर क्या कभी सोचा, कि आपने भी किसी का बेटा उसके घर से अलग किया था? बेटा बहू से नहीं, घर के बर्ताव से दूर होता है। अगर आपके घर की भी यही कहानी है, तो इसे ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["सास", "बहू", "सासबहू", "ससुराल", "बेटा", "रिश्ते", "सच्चाई", "Reels"],
-  "hook": "बहू ने बेटा अलग कर दिया? 💔",
+  "title": "अपने बच्चों से दुलार, बहू के बच्चों से दूरी? सासू माँ ये दोहरा बर्ताव क्यों!",
+  "description": "अपनी बेटी के बच्चों पर जान लुटाना और बहू के बच्चों से मुँह फेर लेना, क्या यही इंसाफ़ है? दादा-दादी ने नाती-पोते को कुछ दिलाया, तो छीनकर रख लिया, कि ये मेरी बेटी के बच्चों के काम आएगा। याद रखिए, बच्चे सब देखते और समझते हैं। अगर आपके घर में भी यही हो रहा है, तो इसे ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["सास", "बहू", "सासबहू", "ससुराल", "दादीनानी", "बच्चे", "रिश्ते", "सच्चाई", "Reels"],
+  "hook": "अपने बच्चे सोना, बहू के बच्चे पराए? 💔",
   "art_style": "indian_storybook",
   "voice_style": "धीमी, भावुक और सच्ची आवाज़, जैसे कोई क़रीबी सहेली दिल की बात और कड़वा सच कह रही हो",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "आज हर दूसरी सास यही कहती है, कि बहू ने मेरा बेटा मुझसे अलग कर दिया। पड़ोसियों से रोती है, रिश्तेदारों से शिकायत करती है, कि जिस बेटे को पाल पोसकर बड़ा किया, उसे बहू ले गई।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration inside an Indian home courtyard: an elderly mother-in-law in a maroon saree sitting with neighbour women, wiping her tears and complaining, while a young bahu in a pink saree stands quietly in the background with her head bowed, emotional mood, warm light, vivid colors"
+      "narration": "कितना अजीब है न, कि जो माँ अपनी बेटी के बच्चों पर जान छिड़कती है, वही माँ अपनी बहू के बच्चों के साथ दोहरा बर्ताव करती है। एक को गोद में बिठाकर दुलार, और दूसरे को देखकर माथे पर बल।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration inside an Indian home: an elderly grandmother in a maroon saree lovingly hugging and feeding sweets to her married daughter's child on a cot, while her daughter-in-law's small child stands aside in the doorway looking sad and ignored, emotional mood, warm light, vivid colors"
     },
     {
-      "narration": "पर सासू माँ, ज़रा एक बार पीछे मुड़कर देखिए। जब आप बहू बनकर इस घर में आई थीं, तब आपने भी तो किसी का बेटा अलग किया था। किसी माँ ने भी तो अपने बेटे को पाल पोसकर बड़ा किया था।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a flashback in an old Indian village home: a young bride in a red wedding saree standing beside her young husband, while his old mother in a white saree watches from the doorway with teary eyes, nostalgic warm memory feel but colorful, emotional mood, vivid colors"
+      "narration": "दादा दादी अगर बहू के बच्चे के लिए कोई खिलौना या कपड़े ले आएँ, तो सासू माँ उसे भी छीनकर अलमारी में रख लेती हैं, और कहती हैं, ये तो मेरी बेटी के बच्चों के काम आएगा।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an elderly grandmother in a maroon saree snatching a gift bag with toys and new clothes from the hands of her husband and locking it in a wooden cupboard, while a small grandchild watches with teary eyes in the background, dramatic emotional mood, vivid colors"
     },
     {
-      "narration": "तब आपको वो माँ का दर्द नहीं दिखा, क्योंकि तब आप ख़ुद अपनी गृहस्थी बसा रही थीं। आज वही दर्द आपको अपना लग रहा है, क्योंकि अब आपकी बारी है। ये दुनिया का चक्र है, जो बोया है, वही लौटकर आता है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an elderly mother-in-law in a maroon saree sitting alone on a cot in an Indian courtyard looking at an old wedding photo with sad thoughtful eyes, a wheel of seasons feel with falling leaves, emotional reflective mood, vivid colors"
+      "narration": "ज़रा सोचिए, उस मासूम के दिल पर क्या गुज़रती होगी, जो दादी के घर आता है, तो उम्मीद लेकर आता है। उसे कपड़ों की नहीं, अपनेपन की भूख होती है। और माँ, वो सब देखकर भी चुप रहती है, क्योंकि वो बहू है, उसकी कोई सुनवाई नहीं।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a young mother in a pink saree standing quietly in the kitchen doorway, tears in her eyes, holding her small crying child close to her chest, while the grandmother laughs with another child in the living room in the background, heartbreaking emotional mood, vivid colors"
     },
     {
-      "narration": "और सच ये है, कि बेटा बहू की वजह से दूर नहीं होता। बेटा दूर होता है ताने सुनकर, रोज़ की कलह देखकर, और अपनी पत्नी को चुपचाप रोते देखकर। जहाँ सुकून नहीं मिलता, इंसान वहाँ से दूर ही जाता है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a young Indian man in a blue shirt standing between his scolding mother in a maroon saree and his crying wife in a pink saree in a living room, looking tired and helpless with his hands on his head, tense emotional mood, vivid colors"
+      "narration": "सासू माँ, बेटी भी आपकी है, तो बेटा भी आपका है। और जिसे आप पराया समझ रही हैं, वो भी आपके ही ख़ून का अंश है। बच्चे भेदभाव भूलते नहीं, वो सब याद रखते हैं। आज जो बीज बोएँगी, कल वही फल मिलेगा।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a small Indian child standing at a window looking at his grandmother who is laughing with another child, thoughtful hurt expression, a small tree sapling in a pot with a heart-shaped leaf on the window sill, emotional reflective mood, vivid colors"
     },
     {
-      "narration": "इसलिए सासू माँ से बस इतना कहना है, बेटे को खोने का डर छोड़िए, बहू को अपनाइए। बहू को बेटी मानेंगी, तो बेटा भी आपके पास रहेगा और बहू भी। अगर बात दिल को छू गई, तो इस रील को ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए, और हमें फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a happy Indian joint family in a decorated living room: an elderly mother-in-law in a maroon saree hugging her smiling bahu in a pink saree while the son in a blue shirt smiles beside them, marigold garlands, warm golden light, floating hearts, heartwarming hopeful mood, vivid colors"
+      "narration": "इसलिए सबको एक नज़र से देखिए, एक जैसा प्यार दीजिए। वही सच्ची दादी नानी होती है। अगर बात दिल को छू गई, तो इस रील को ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए, और हमें फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a happy Indian grandmother in a maroon saree sitting on a charpai in a decorated courtyard hugging both grandchildren equally, her daughter and her daughter-in-law smiling beside her, marigold garlands, warm golden light, floating hearts, heartwarming hopeful mood, vivid colors"
     }
   ]
 }
