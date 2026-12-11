@@ -1,31 +1,31 @@
 {
-  "title": "माँ ने क्या-क्या छोड़ा, ये कोई नहीं गिनता! एक बार ज़रूर सुनिए",
-  "description": "माँ ने अपनी नींद छोड़ी, अपनी पसंद छोड़ी, अपने सपने छोड़े, और बदले में कभी कुछ नहीं माँगा। आज वक़्त निकालकर उसे बस इतना कह दीजिए, कि माँ, आपने बहुत किया। अगर बात दिल को छू गई, तो इसे अपनी माँ को भेजिए, ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["माँ", "माँकाप्यार", "माँबेटा", "त्याग", "परिवार", "भावुक", "रिश्ते", "ज़िंदगी", "Reels"],
-  "hook": "जिस माँ ने सब छोड़ दिया, उसे हमने क्या दिया? 💔",
+  "title": "पापा कभी कहते नहीं, पर सब सहते हैं! पिता का त्याग कौन देखता है",
+  "description": "पापा ने अपने सपने दबा दिए, अपनी ज़रूरतें टाल दीं, और हमारी हर ख़्वाहिश पूरी की। वो कभी जताते नहीं, कभी रोते नहीं, बस चुपचाप निभाते हैं। आज उन्हें बस इतना कह दीजिए, कि पापा, आपने बहुत किया। अगर बात दिल को छू गई, तो इसे अपने पापा को भेजिए, ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["पापा", "पिता", "पापाकाप्यार", "त्याग", "परिवार", "भावुक", "रिश्ते", "ज़िंदगी", "Reels"],
+  "hook": "जो पापा कभी कुछ नहीं माँगते, उन्हें हमने क्या दिया? 💔",
   "art_style": "indian_storybook",
   "voice_style": "धीमी, भावुक और सच्ची आवाज़, जैसे कोई क़रीबी दोस्त दिल की बात कह रहा हो",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "क्या आपने कभी गिना है, कि माँ ने आपके लिए क्या-क्या छोड़ा? अपनी नींद छोड़ी, अपनी पसंद का खाना छोड़ा, अपने शौक़ छोड़े, और कभी एक बार भी जताया नहीं।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration inside a simple Indian home at night: a tired mother in a yellow saree sitting beside a sleeping child's bed, gently patting the child, a small oil lamp glowing, emotional warm mood, vivid colors"
+      "narration": "पापा कभी नहीं कहते, कि वो थक गए हैं। सुबह सबसे पहले उठते हैं, और रात को सबके बाद घर लौटते हैं। चेहरे पर थकान होती है, पर आपको देखते ही मुस्कुरा देते हैं।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a tired Indian father in a simple shirt returning home at night with a bag on his shoulder, his small child running to hug him at the doorway, warm lamp light from inside the house, emotional heartwarming mood, vivid colors"
     },
     {
-      "narration": "जब आप बीमार पड़े, तो वो रात भर जागी। जब आपको भूख लगी, तो उसने अपनी रोटी भी आपकी थाली में रख दी। और जब पूछा गया, कि तुमने खाया, तो मुस्कुराकर बोली, हाँ, मेरा तो पेट भरा है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an Indian mother in a simple saree putting her last roti on her child's plate in a rustic kitchen, smiling softly while her own plate is empty, heartfelt emotional mood, warm golden light, vivid colors"
+      "narration": "पापा ने सालों तक एक ही चप्पल पहनी, एक ही पुरानी घड़ी चलाई, पर आपकी फ़ीस कभी नहीं रुकने दी। आपके नए जूते आए, तो उन्होंने कहा, मेरा तो अभी चल रहा है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an Indian father looking at his worn-out torn sandals while buying brand new shoes for his smiling child in a small village shop, quiet sacrifice, emotional mood, warm light, vivid colors"
     },
     {
-      "narration": "फिर हम बड़े हो गए। हमारे पास सबके लिए वक़्त है, बस माँ के लिए नहीं। वो फ़ोन पर पूछती है, बेटा, कब आओगे, और हम कहते हैं, माँ, अभी बहुत काम है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an elderly Indian mother in a white saree sitting alone on a charpai in a courtyard holding an old mobile phone to her ear with hopeful eyes, an empty chair beside her, evening light, lonely emotional mood, vivid colors"
+      "narration": "पापा रोते नहीं, क्योंकि उन्हें लगता है, कि अगर वो टूट गए, तो घर कौन सँभालेगा। उनका प्यार शब्दों में नहीं, उनकी मेहनत में छुपा होता है। हम बस उसे देख नहीं पाते।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an Indian father sitting alone on a rooftop at dusk, wiping a tear secretly with his gamchha, city lights glowing in the distance, lonely yet strong emotional mood, vivid colors"
     },
     {
-      "narration": "याद रखिए, माँ को आपके पैसे नहीं चाहिए, उसे आपका थोड़ा सा वक़्त चाहिए। एक फ़ोन कॉल, एक साथ बैठकर खाया हुआ खाना, और एक बार गले लगाकर कहना, माँ, आपने बहुत किया।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a grown son hugging his elderly mother tightly in a decorated Indian courtyard, both with teary happy eyes, marigold flowers around, warm golden sunset light, heartwarming emotional mood, vivid colors"
+      "narration": "आज जब पापा के बाल सफ़ेद हो गए, तो हमारे पास उनसे बात करने का वक़्त नहीं है। उन्हें आपके पैसे नहीं चाहिए, बस इतना सुनना है, कि पापा, आपकी वजह से मैं आज यहाँ हूँ।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a grown son sitting beside his elderly white-haired father on a charpai in a courtyard, holding his hand lovingly, father smiling with moist eyes, golden evening light, heartwarming emotional mood, vivid colors"
     },
     {
-      "narration": "आज अपनी माँ को फ़ोन कीजिए, क्योंकि माँ हमेशा नहीं रहती। अगर बात दिल को छू गई, तो इस रील को अपनी माँ तक पहुँचाइए, ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए, और हमें फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a young man sitting at home calling his mother on a mobile phone with a loving smile, a framed photo of his mother on the wall, floating red hearts, soft warm light, hopeful emotional mood, vivid colors"
+      "narration": "आज अपने पापा को फ़ोन कीजिए, और कहिए, कि आपने बहुत किया। अगर बात दिल को छू गई, तो इस रील को अपने पापा तक पहुँचाइए, ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए, और हमें फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a young daughter hugging her father tightly from behind in a decorated Indian living room, father smiling with happy tears, floating red hearts, soft warm light, hopeful emotional mood, vivid colors"
     }
   ]
 }
