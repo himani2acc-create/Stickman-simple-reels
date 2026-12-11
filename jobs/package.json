@@ -1,31 +1,31 @@
 {
-  "title": "अपने बच्चों से दुलार, बहू के बच्चों से दूरी? सासू माँ ये दोहरा बर्ताव क्यों!",
-  "description": "अपनी बेटी के बच्चों पर जान लुटाना और बहू के बच्चों से मुँह फेर लेना, क्या यही इंसाफ़ है? दादा-दादी ने नाती-पोते को कुछ दिलाया, तो छीनकर रख लिया, कि ये मेरी बेटी के बच्चों के काम आएगा। याद रखिए, बच्चे सब देखते और समझते हैं। अगर आपके घर में भी यही हो रहा है, तो इसे ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["सास", "बहू", "सासबहू", "ससुराल", "दादीनानी", "बच्चे", "रिश्ते", "सच्चाई", "Reels"],
-  "hook": "अपने बच्चे सोना, बहू के बच्चे पराए? 💔",
+  "title": "माँ ने क्या-क्या छोड़ा, ये कोई नहीं गिनता! एक बार ज़रूर सुनिए",
+  "description": "माँ ने अपनी नींद छोड़ी, अपनी पसंद छोड़ी, अपने सपने छोड़े, और बदले में कभी कुछ नहीं माँगा। आज वक़्त निकालकर उसे बस इतना कह दीजिए, कि माँ, आपने बहुत किया। अगर बात दिल को छू गई, तो इसे अपनी माँ को भेजिए, ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["माँ", "माँकाप्यार", "माँबेटा", "त्याग", "परिवार", "भावुक", "रिश्ते", "ज़िंदगी", "Reels"],
+  "hook": "जिस माँ ने सब छोड़ दिया, उसे हमने क्या दिया? 💔",
   "art_style": "indian_storybook",
-  "voice_style": "धीमी, भावुक और सच्ची आवाज़, जैसे कोई क़रीबी सहेली दिल की बात और कड़वा सच कह रही हो",
+  "voice_style": "धीमी, भावुक और सच्ची आवाज़, जैसे कोई क़रीबी दोस्त दिल की बात कह रहा हो",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "कितना अजीब है न, कि जो माँ अपनी बेटी के बच्चों पर जान छिड़कती है, वही माँ अपनी बहू के बच्चों के साथ दोहरा बर्ताव करती है। एक को गोद में बिठाकर दुलार, और दूसरे को देखकर माथे पर बल।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration inside an Indian home: an elderly grandmother in a maroon saree lovingly hugging and feeding sweets to her married daughter's child on a cot, while her daughter-in-law's small child stands aside in the doorway looking sad and ignored, emotional mood, warm light, vivid colors"
+      "narration": "क्या आपने कभी गिना है, कि माँ ने आपके लिए क्या-क्या छोड़ा? अपनी नींद छोड़ी, अपनी पसंद का खाना छोड़ा, अपने शौक़ छोड़े, और कभी एक बार भी जताया नहीं।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration inside a simple Indian home at night: a tired mother in a yellow saree sitting beside a sleeping child's bed, gently patting the child, a small oil lamp glowing, emotional warm mood, vivid colors"
     },
     {
-      "narration": "दादा दादी अगर बहू के बच्चे के लिए कोई खिलौना या कपड़े ले आएँ, तो सासू माँ उसे भी छीनकर अलमारी में रख लेती हैं, और कहती हैं, ये तो मेरी बेटी के बच्चों के काम आएगा।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an elderly grandmother in a maroon saree snatching a gift bag with toys and new clothes from the hands of her husband and locking it in a wooden cupboard, while a small grandchild watches with teary eyes in the background, dramatic emotional mood, vivid colors"
+      "narration": "जब आप बीमार पड़े, तो वो रात भर जागी। जब आपको भूख लगी, तो उसने अपनी रोटी भी आपकी थाली में रख दी। और जब पूछा गया, कि तुमने खाया, तो मुस्कुराकर बोली, हाँ, मेरा तो पेट भरा है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an Indian mother in a simple saree putting her last roti on her child's plate in a rustic kitchen, smiling softly while her own plate is empty, heartfelt emotional mood, warm golden light, vivid colors"
     },
     {
-      "narration": "ज़रा सोचिए, उस मासूम के दिल पर क्या गुज़रती होगी, जो दादी के घर आता है, तो उम्मीद लेकर आता है। उसे कपड़ों की नहीं, अपनेपन की भूख होती है। और माँ, वो सब देखकर भी चुप रहती है, क्योंकि वो बहू है, उसकी कोई सुनवाई नहीं।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a young mother in a pink saree standing quietly in the kitchen doorway, tears in her eyes, holding her small crying child close to her chest, while the grandmother laughs with another child in the living room in the background, heartbreaking emotional mood, vivid colors"
+      "narration": "फिर हम बड़े हो गए। हमारे पास सबके लिए वक़्त है, बस माँ के लिए नहीं। वो फ़ोन पर पूछती है, बेटा, कब आओगे, और हम कहते हैं, माँ, अभी बहुत काम है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an elderly Indian mother in a white saree sitting alone on a charpai in a courtyard holding an old mobile phone to her ear with hopeful eyes, an empty chair beside her, evening light, lonely emotional mood, vivid colors"
     },
     {
-      "narration": "सासू माँ, बेटी भी आपकी है, तो बेटा भी आपका है। और जिसे आप पराया समझ रही हैं, वो भी आपके ही ख़ून का अंश है। बच्चे भेदभाव भूलते नहीं, वो सब याद रखते हैं। आज जो बीज बोएँगी, कल वही फल मिलेगा।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a small Indian child standing at a window looking at his grandmother who is laughing with another child, thoughtful hurt expression, a small tree sapling in a pot with a heart-shaped leaf on the window sill, emotional reflective mood, vivid colors"
+      "narration": "याद रखिए, माँ को आपके पैसे नहीं चाहिए, उसे आपका थोड़ा सा वक़्त चाहिए। एक फ़ोन कॉल, एक साथ बैठकर खाया हुआ खाना, और एक बार गले लगाकर कहना, माँ, आपने बहुत किया।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a grown son hugging his elderly mother tightly in a decorated Indian courtyard, both with teary happy eyes, marigold flowers around, warm golden sunset light, heartwarming emotional mood, vivid colors"
     },
     {
-      "narration": "इसलिए सबको एक नज़र से देखिए, एक जैसा प्यार दीजिए। वही सच्ची दादी नानी होती है। अगर बात दिल को छू गई, तो इस रील को ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए, और हमें फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a happy Indian grandmother in a maroon saree sitting on a charpai in a decorated courtyard hugging both grandchildren equally, her daughter and her daughter-in-law smiling beside her, marigold garlands, warm golden light, floating hearts, heartwarming hopeful mood, vivid colors"
+      "narration": "आज अपनी माँ को फ़ोन कीजिए, क्योंकि माँ हमेशा नहीं रहती। अगर बात दिल को छू गई, तो इस रील को अपनी माँ तक पहुँचाइए, ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए, और हमें फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a young man sitting at home calling his mother on a mobile phone with a loving smile, a framed photo of his mother on the wall, floating red hearts, soft warm light, hopeful emotional mood, vivid colors"
     }
   ]
 }
