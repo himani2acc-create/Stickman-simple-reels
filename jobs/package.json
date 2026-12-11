@@ -1,31 +1,31 @@
 {
-  "title": "अपनी सास को मारती है, और बहू को ताना देती है, कोई गृहस्थी नहीं सँभालती!",
-  "description": "जो सास अपनी सास के साथ बुरा बर्ताव करती थी, वही आज बहू को ताने देती है कि तुझे गृहस्थी सँभालनी नहीं आती। पर जो आप बोओगे, वही कल आपको काटना पड़ेगा। अगर आपके घर की भी यही कहानी है, तो इसे ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["सास", "बहू", "सासबहू", "ससुराल", "ताने", "गृहस्थी", "सच्चाई", "Reels"],
-  "hook": "अपनी सास को मारा, और बहू को ताना! 💔",
+  "title": "बहू ने मेरा बेटा अलग कर दिया? आपने भी तो किसी का बेटा अलग किया था!",
+  "description": "हर सास कहती है कि बहू ने मेरा बेटा छीन लिया। पर क्या कभी सोचा, कि आपने भी किसी का बेटा उसके घर से अलग किया था? बेटा बहू से नहीं, घर के बर्ताव से दूर होता है। अगर आपके घर की भी यही कहानी है, तो इसे ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["सास", "बहू", "सासबहू", "ससुराल", "बेटा", "रिश्ते", "सच्चाई", "Reels"],
+  "hook": "बहू ने बेटा अलग कर दिया? 💔",
   "art_style": "indian_storybook",
-  "voice_style": "धीमी, भावुक और कड़वी आवाज़, जैसे कोई क़रीबी सहेली दिल का दर्द और सच्चाई कह रही हो",
+  "voice_style": "धीमी, भावुक और सच्ची आवाज़, जैसे कोई क़रीबी सहेली दिल की बात और कड़वा सच कह रही हो",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "कुछ सासें ऐसी होती हैं, जो हर वक़्त बहू को ताने मारती हैं। कहती हैं, तुझे तो गृहस्थी सँभालनी ही नहीं आती। तू कोई घर नहीं चला सकती। सुबह से शाम तक, बस यही ताने।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration inside an Indian home: an angry elderly mother-in-law in a maroon saree pointing her finger and scolding, while a young Indian bahu in a pink saree stands with her head bowed holding a plate of food in the kitchen, tense emotional mood, warm light, vivid colors"
+      "narration": "आज हर दूसरी सास यही कहती है, कि बहू ने मेरा बेटा मुझसे अलग कर दिया। पड़ोसियों से रोती है, रिश्तेदारों से शिकायत करती है, कि जिस बेटे को पाल पोसकर बड़ा किया, उसे बहू ले गई।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration inside an Indian home courtyard: an elderly mother-in-law in a maroon saree sitting with neighbour women, wiping her tears and complaining, while a young bahu in a pink saree stands quietly in the background with her head bowed, emotional mood, warm light, vivid colors"
     },
     {
-      "narration": "पर क्या आपको पता है, कि यही सास अपनी सास के साथ क्या करती थी? उन्हें डाँटती थी, उन पर हाथ उठाती थी, और उन्हें रोटी के लिए तरसाती थी। अपनी सास की तो कभी सेवा नहीं की।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a flashback in an old Indian courtyard: a younger woman in a green saree shouting at a frail very old woman in a white saree sitting on a cot, the old woman covering her face in fear and sadness, sepia-tinted warm memory feel but colorful, emotional heartbreaking mood, vivid colors"
+      "narration": "पर सासू माँ, ज़रा एक बार पीछे मुड़कर देखिए। जब आप बहू बनकर इस घर में आई थीं, तब आपने भी तो किसी का बेटा अलग किया था। किसी माँ ने भी तो अपने बेटे को पाल पोसकर बड़ा किया था।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a flashback in an old Indian village home: a young bride in a red wedding saree standing beside her young husband, while his old mother in a white saree watches from the doorway with teary eyes, nostalgic warm memory feel but colorful, emotional mood, vivid colors"
     },
     {
-      "narration": "और आज वही सास, बहू को सिखाती है कि गृहस्थी कैसे चलती है। जिसने ख़ुद कभी रिश्ता निभाया नहीं, वो आज बहू से हर रिश्ता निभाने की उम्मीद करती है। ये कैसा इंसाफ़ है?",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an elderly mother-in-law in a maroon saree sitting proudly on a chair giving orders, while the young bahu in a pink saree silently does all the household work, sweeping the floor and cooking, with sad tired eyes, Indian home interior, vivid colors"
+      "narration": "तब आपको वो माँ का दर्द नहीं दिखा, क्योंकि तब आप ख़ुद अपनी गृहस्थी बसा रही थीं। आज वही दर्द आपको अपना लग रहा है, क्योंकि अब आपकी बारी है। ये दुनिया का चक्र है, जो बोया है, वही लौटकर आता है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an elderly mother-in-law in a maroon saree sitting alone on a cot in an Indian courtyard looking at an old wedding photo with sad thoughtful eyes, a wheel of seasons feel with falling leaves, emotional reflective mood, vivid colors"
     },
     {
-      "narration": "बहू सब कुछ सुनती है, चुपचाप सहती है। रात को अकेले में रोती है, पर किसी से कुछ नहीं कहती। क्योंकि उसे पता है, कि हर ताना उसके दिल पर एक घाव छोड़ जाता है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a young Indian bahu in a pink saree sitting alone in a dim bedroom corner at night, hugging her knees and crying silently, a small diya glowing beside her, soft lamp light, lonely heartbreaking mood, vivid colors"
+      "narration": "और सच ये है, कि बेटा बहू की वजह से दूर नहीं होता। बेटा दूर होता है ताने सुनकर, रोज़ की कलह देखकर, और अपनी पत्नी को चुपचाप रोते देखकर। जहाँ सुकून नहीं मिलता, इंसान वहाँ से दूर ही जाता है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a young Indian man in a blue shirt standing between his scolding mother in a maroon saree and his crying wife in a pink saree in a living room, looking tired and helpless with his hands on his head, tense emotional mood, vivid colors"
     },
     {
-      "narration": "इसलिए सासू माँ से बस इतना कहना है, ताने देने से पहले, अपना अतीत याद कीजिए। जो आप बोएँगी, वही कल आपको काटना पड़ेगा। बहू को बेटी समझिए, तो वो आपको माँ बनाकर रखेगी। अगर बात दिल को छू गई, तो इस रील को ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए, और हमें फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an elderly mother-in-law in a maroon saree with tearful regretful eyes hugging her smiling young bahu in a pink saree in a decorated Indian living room, marigold garlands, warm golden light, floating hearts, heartwarming hopeful mood, vivid colors"
+      "narration": "इसलिए सासू माँ से बस इतना कहना है, बेटे को खोने का डर छोड़िए, बहू को अपनाइए। बहू को बेटी मानेंगी, तो बेटा भी आपके पास रहेगा और बहू भी। अगर बात दिल को छू गई, तो इस रील को ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए, और हमें फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a happy Indian joint family in a decorated living room: an elderly mother-in-law in a maroon saree hugging her smiling bahu in a pink saree while the son in a blue shirt smiles beside them, marigold garlands, warm golden light, floating hearts, heartwarming hopeful mood, vivid colors"
     }
   ]
 }
