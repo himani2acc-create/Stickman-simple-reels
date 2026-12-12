@@ -1,31 +1,31 @@
 {
-  "title": "बूढ़े माँ-बाप को पैसे नहीं, आपका थोड़ा सा वक़्त चाहिए! बाद में सिर्फ़ पछतावा रह जाएगा",
-  "description": "जिन माँ-बाप ने हमें चलना सिखाया, आज वो हमारे दो मिनट के लिए तरसते हैं। पैसे भेजना काफ़ी नहीं, उनके पास बैठिए, उनकी बातें सुनिए। वक़्त निकल गया, तो सिर्फ़ पछतावा बचेगा। इस रील को उस इंसान को भेजिए जो अपने माँ-बाप को भूल गया है, कमेंट में अपनी बात लिखिए और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["माँबाप", "माँ", "पापा", "परिवार", "पछतावा", "वक़्त", "रिश्ते", "भावुक", "Reels"],
-  "hook": "माँ-बाप को पैसे नहीं, आपका वक़्त चाहिए 💔",
+  "title": "एक ही घर में, एक ही कमरे में, फिर भी कोई किसी से बात नहीं करता! मोबाइल ने क्या छीन लिया",
+  "description": "पूरा परिवार एक कमरे में बैठा है, पर सबकी नज़र अपने फ़ोन पर है। बच्चा माँ को कुछ बताना चाहता है, दादी किसी से दो बातें करना चाहती हैं, और किसी के पास वक़्त नहीं। आज एक घंटा फ़ोन बंद कीजिए और परिवार के साथ बैठिए। इस रील को अपने घर वालों को भेजिए, कमेंट में अपनी बात लिखिए और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["मोबाइल", "परिवार", "रिश्ते", "वक़्त", "बच्चे", "दादीमाँ", "सच्चाई", "भावुक", "Reels"],
+  "hook": "एक ही कमरे में सब हैं, फिर भी सब अकेले हैं 💔",
   "art_style": "indian_storybook",
-  "voice_style": "धीमी, भावुक और दिल छू लेने वाली आवाज़, जैसे कोई बेटा अपने दिल का पछतावा बयान कर रहा हो",
+  "voice_style": "धीमी, भावुक और दिल को चुभने वाली आवाज़, जैसे कोई अपने ही घर की सच्चाई दर्द के साथ बता रहा हो",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "वो माँ-बाप, जिन्होंने हमें उँगली पकड़कर चलना सिखाया। आज वही हमारे दो मिनट के लिए तरसते हैं। फ़ोन हाथ में है, पर उनके लिए वक़्त नहीं है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an elderly Indian father and mother sitting alone on a charpai in a village courtyard looking at an old phone with hopeful eyes, soft evening light, emotional mood, vivid colors"
+      "narration": "एक ही घर, एक ही कमरा, और पूरा परिवार साथ बैठा है। पापा फ़ोन में, माँ फ़ोन में, बच्चे भी फ़ोन में। साथ बैठे हैं, पर कोई किसी के साथ नहीं है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an Indian family of father, mother and two children sitting together in a living room, every person staring silently at their own mobile phone, glowing screens lighting their faces, lonely emotional mood, vivid colors"
     },
     {
-      "narration": "हर महीने पैसे भेज देते हैं, और सोचते हैं कि फ़र्ज़ पूरा हुआ। पर माँ को पैसे नहीं चाहिए। उसे बस इतना सुनना है, माँ, खाना खाया? तबीयत कैसी है?",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a young Indian man in a city apartment sending money on his phone while far away his old mother in a village home waits quietly by the doorway, split scene, emotional mood, vivid colors"
+      "narration": "छोटा बच्चा माँ का पल्लू खींचकर कुछ बताना चाहता है। माँ की नज़र फ़ोन पर है, और बस इतना कहती है, हाँ हाँ, बाद में बताना। वो बाद कभी नहीं आता।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a small Indian child tugging at his mother's saree with a hopeful face while the mother looks down at her phone ignoring him, sad emotional mood, warm home light, vivid colors"
     },
     {
-      "narration": "बचपन में आपकी एक आवाज़ पर वो दौड़ पड़ते थे। रात भर जागकर आपको सुलाया था। और आज आपके पास उनके लिए दो घड़ी बैठने का भी वक़्त नहीं है?",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a young Indian mother lovingly holding a feverish child awake at night by a small lamp, warm golden glow, tender emotional mood, vivid colors"
+      "narration": "दादी एक कोने में चुपचाप बैठी हैं। उनके पास कहानियाँ हैं, दुआएँ हैं, बहुत सारी बातें हैं। पर किसी के पास उन्हें सुनने का दो पल का भी वक़्त नहीं है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an elderly Indian grandmother sitting quietly alone in the corner of a room on a cot while the rest of the family is busy with phones in the background, lonely emotional mood, soft light, vivid colors"
     },
     {
-      "narration": "एक दिन ऐसा आएगा, जब आप वक़्त निकालेंगे, पर वो कुर्सी ख़ाली होगी। तब कोई बैंक बैलेंस, कोई बड़ी गाड़ी, उनकी एक आवाज़ वापस नहीं ला पाएगी।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a grown Indian man sitting alone crying beside an empty wooden chair with a garlanded photo of his parents on the wall, dim sad light, emotional mood, vivid colors"
+      "narration": "और वही बच्चा जब बड़ा हुआ, तो अकेला बैठा रहा। उसे अपने माँ-बाप से बात करना ही नहीं आया। क्योंकि बचपन में उसे बात सुनने वाला कोई मिला ही नहीं।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a grown Indian young man sitting alone on a staircase of his home staring at his phone with a lonely sad face, faded memory of his mother ignoring him as a child behind him, emotional mood, vivid colors"
     },
     {
-      "narration": "इसलिए आज ही फ़ोन उठाइए, उनके पास जाइए, उनके साथ बैठकर चाय पीजिए। उनके लिए आप ही उनकी पूरी दुनिया हैं। अगर बात दिल को छू गई, तो इस रील को शेयर कीजिए, कमेंट में अपनी बात लिखिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a smiling Indian son sitting between his elderly parents sharing tea and laughing together in a bright home courtyard, happy tears, warm sunlight, vivid colors"
+      "narration": "इसलिए आज एक घंटा फ़ोन बंद कीजिए। साथ बैठकर खाना खाइए, हँसिए, बातें कीजिए। यही पल लौटकर नहीं आएँगे। अगर बात दिल को छू गई, तो इस रील को शेयर कीजिए, कमेंट में अपनी बात लिखिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a happy Indian family sitting together on the floor around a meal in a bright home, phones kept aside, laughing and talking warmly, grandmother smiling, golden warm light, vivid colors"
     }
   ]
 }
