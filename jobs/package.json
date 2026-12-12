@@ -1,31 +1,31 @@
 {
-  "title": "जब बुरा वक़्त आया, तब पता चला कौन अपना है! वो दोस्त जो सबसे पहले ग़ायब हुए",
-  "description": "अच्छे दिनों में सब साथ होते हैं, पर बुरे दिनों में गिनती के लोग बचते हैं। जो उस वक़्त आपके साथ खड़ा रहा, वही आपका असली अपना है। आज उस इंसान को याद कीजिए और उसे शुक्रिया कह दीजिए। अगर आपको भी ऐसा कोई याद आया, तो इस रील को उसे भेजिए, ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["दोस्ती", "सच्चादोस्त", "बुराबक़्त", "अपनेपराए", "रिश्ते", "भावुक", "ज़िंदगी", "सच्चाई", "Reels"],
-  "hook": "बुरे वक़्त में सबसे पहले कौन ग़ायब हुआ? 💔",
+  "title": "बेटे की शादी क्यों की? बहू से इतनी ही दिक़्क़त है, तो बेटों को कुंवारा ही रखिए!",
+  "description": "बहू घर आती है तो ताने, हर बात पर शिकायत, और बेटे से भी नाराज़गी। तो फिर शादी क्यों की थी? बहू भी किसी की बेटी है, उसे भी इज़्ज़त और अपनापन चाहिए। अगर आपको भी लगता है कि घर में बहू को बेटी जैसा प्यार मिलना चाहिए, तो इस रील को ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["बहू", "सासबहू", "ससुराल", "शादी", "बेटीजैसीबहू", "रिश्ते", "सच्चाई", "परिवार", "Reels"],
+  "hook": "बहू से इतनी ही दिक़्क़त थी, तो बेटे की शादी क्यों की? 💔",
   "art_style": "indian_storybook",
-  "voice_style": "धीमी, भावुक और सच्ची आवाज़, जैसे कोई क़रीबी दोस्त दिल की बात कह रहा हो",
+  "voice_style": "धीमी, भावुक पर दमदार आवाज़, जैसे कोई बहू दिल की बात खुलकर कह रही हो",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "जब आपके पास सब कुछ था, तो फ़ोन बजता ही रहता था। हर दिन मिलने वाले, हर दिन हाल पूछने वाले। पर जिस दिन आप टूटे, उस दिन फ़ोन चुप हो गया।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a lonely young Indian man sitting on his bed at night staring at a silent phone, empty room, warm dim lamp light, sad emotional mood, vivid colors"
+      "narration": "बहू जब घर आती है, तो हर बात में कमी निकाली जाती है। खाना बना, तो नमक कम है। चुप रही, तो घमंडी है। बोल पड़ी, तो ज़बान चलाती है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a young Indian bride in a saree standing in a home kitchen with her head low while an angry mother-in-law points a finger at her, tense emotional mood, warm light, vivid colors"
     },
     {
-      "narration": "वो दोस्त जो कहते थे, तू बस एक आवाज़ देना, वो बुरे वक़्त में सबसे पहले ग़ायब हुए। किसी के पास काम था, किसी के पास बहाना। और आप सब समझते हुए भी चुप रहे।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a group of Indian friends laughing together at a tea stall in the background while one sad young man stands alone in the foreground looking at them, emotional mood, warm evening light, vivid colors"
+      "narration": "और जब सब्र का बाँध टूटा, तो बहू ने पूछ ही लिया। अगर आपको बहू से और अपने बेटे से इतनी ही दिक़्क़त है, तो बेटों को कुंवारा ही रखतीं। शादी ही क्यों की?",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an Indian daughter-in-law with teary eyes standing firmly in a living room and speaking bravely to her mother-in-law, husband standing silently in the background, dramatic emotional mood, vivid colors"
     },
     {
-      "narration": "पर उसी अँधेरे में एक इंसान ऐसा भी था। जिसने कुछ पूछा नहीं, कुछ जताया नहीं, बस चुपचाप आपके पास आकर बैठ गया। उसने कहा, मैं हूँ ना।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an Indian friend quietly sitting beside a crying young man on a rooftop at dusk, hand gently on his shoulder, glowing city lights, heartwarming emotional mood, vivid colors"
+      "narration": "बेटे की शादी की थी, तो बड़े अरमान थे। बहू लाएँगे, घर भरेगा। पर बहू आई, तो उसे अपनापन नहीं, हिसाब मिला। उसकी हर साँस पर पहरा बैठा दिया गया।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a joyful Indian wedding scene fading into a lonely bride sitting alone in a corner of a big house, contrast between celebration and loneliness, emotional mood, vivid colors"
     },
     {
-      "narration": "बुरा वक़्त आपको तोड़ने नहीं आता, वो बस नक़ाब उतारने आता है। जो ग़ायब हुए, उनसे शिकायत मत कीजिए, उनका शुक्रिया कीजिए। उन्होंने आपका वक़्त और भरोसा बचा लिया।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a young Indian man calmly watching several masks falling off and fading away behind him, while he stands strong in soft golden light, symbolic emotional mood, vivid colors"
+      "narration": "सासू माँ, बहू भी किसी की बेटी है। उसने भी अपना घर छोड़ा है, अपनी माँ का आँगन छोड़ा है। जिस बेटे को आप दिन रात गिनती हैं, वो उसी बहू के भरोसे अपनी ज़िंदगी जीता है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a bride leaving her parents' home in a decorated doli with her crying mother waving goodbye at the doorway, emotional farewell, golden evening light, vivid colors"
     },
     {
-      "narration": "आज उस एक इंसान को फ़ोन कीजिए, जो बुरे वक़्त में आपके साथ खड़ा रहा, और कहिए, शुक्रिया। अगर बात दिल को छू गई, तो इस रील को उसे भेजिए, ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए, और हमें फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of two Indian friends hugging tightly in a sunlit courtyard, one with happy tears, floating red hearts, soft warm light, hopeful emotional mood, vivid colors"
+      "narration": "बहू को बहू नहीं, बेटी मानकर देखिए, तो घर ख़ुद जन्नत बन जाएगा। अगर बात दिल को छू गई, तो इस रील को ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए, और हमें फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a smiling Indian mother-in-law hugging her daughter-in-law lovingly in a bright decorated home courtyard, happy family around them, floating red hearts, warm light, vivid colors"
     }
   ]
 }
