@@ -1,31 +1,31 @@
 {
-  "title": "पापा कभी कहते नहीं, पर सब सहते हैं! पिता का त्याग कौन देखता है",
-  "description": "पापा ने अपने सपने दबा दिए, अपनी ज़रूरतें टाल दीं, और हमारी हर ख़्वाहिश पूरी की। वो कभी जताते नहीं, कभी रोते नहीं, बस चुपचाप निभाते हैं। आज उन्हें बस इतना कह दीजिए, कि पापा, आपने बहुत किया। अगर बात दिल को छू गई, तो इसे अपने पापा को भेजिए, ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["पापा", "पिता", "पापाकाप्यार", "त्याग", "परिवार", "भावुक", "रिश्ते", "ज़िंदगी", "Reels"],
-  "hook": "जो पापा कभी कुछ नहीं माँगते, उन्हें हमने क्या दिया? 💔",
+  "title": "जब बुरा वक़्त आया, तब पता चला कौन अपना है! वो दोस्त जो सबसे पहले ग़ायब हुए",
+  "description": "अच्छे दिनों में सब साथ होते हैं, पर बुरे दिनों में गिनती के लोग बचते हैं। जो उस वक़्त आपके साथ खड़ा रहा, वही आपका असली अपना है। आज उस इंसान को याद कीजिए और उसे शुक्रिया कह दीजिए। अगर आपको भी ऐसा कोई याद आया, तो इस रील को उसे भेजिए, ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["दोस्ती", "सच्चादोस्त", "बुराबक़्त", "अपनेपराए", "रिश्ते", "भावुक", "ज़िंदगी", "सच्चाई", "Reels"],
+  "hook": "बुरे वक़्त में सबसे पहले कौन ग़ायब हुआ? 💔",
   "art_style": "indian_storybook",
   "voice_style": "धीमी, भावुक और सच्ची आवाज़, जैसे कोई क़रीबी दोस्त दिल की बात कह रहा हो",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "पापा कभी नहीं कहते, कि वो थक गए हैं। सुबह सबसे पहले उठते हैं, और रात को सबके बाद घर लौटते हैं। चेहरे पर थकान होती है, पर आपको देखते ही मुस्कुरा देते हैं।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a tired Indian father in a simple shirt returning home at night with a bag on his shoulder, his small child running to hug him at the doorway, warm lamp light from inside the house, emotional heartwarming mood, vivid colors"
+      "narration": "जब आपके पास सब कुछ था, तो फ़ोन बजता ही रहता था। हर दिन मिलने वाले, हर दिन हाल पूछने वाले। पर जिस दिन आप टूटे, उस दिन फ़ोन चुप हो गया।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a lonely young Indian man sitting on his bed at night staring at a silent phone, empty room, warm dim lamp light, sad emotional mood, vivid colors"
     },
     {
-      "narration": "पापा ने सालों तक एक ही चप्पल पहनी, एक ही पुरानी घड़ी चलाई, पर आपकी फ़ीस कभी नहीं रुकने दी। आपके नए जूते आए, तो उन्होंने कहा, मेरा तो अभी चल रहा है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an Indian father looking at his worn-out torn sandals while buying brand new shoes for his smiling child in a small village shop, quiet sacrifice, emotional mood, warm light, vivid colors"
+      "narration": "वो दोस्त जो कहते थे, तू बस एक आवाज़ देना, वो बुरे वक़्त में सबसे पहले ग़ायब हुए। किसी के पास काम था, किसी के पास बहाना। और आप सब समझते हुए भी चुप रहे।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a group of Indian friends laughing together at a tea stall in the background while one sad young man stands alone in the foreground looking at them, emotional mood, warm evening light, vivid colors"
     },
     {
-      "narration": "पापा रोते नहीं, क्योंकि उन्हें लगता है, कि अगर वो टूट गए, तो घर कौन सँभालेगा। उनका प्यार शब्दों में नहीं, उनकी मेहनत में छुपा होता है। हम बस उसे देख नहीं पाते।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an Indian father sitting alone on a rooftop at dusk, wiping a tear secretly with his gamchha, city lights glowing in the distance, lonely yet strong emotional mood, vivid colors"
+      "narration": "पर उसी अँधेरे में एक इंसान ऐसा भी था। जिसने कुछ पूछा नहीं, कुछ जताया नहीं, बस चुपचाप आपके पास आकर बैठ गया। उसने कहा, मैं हूँ ना।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an Indian friend quietly sitting beside a crying young man on a rooftop at dusk, hand gently on his shoulder, glowing city lights, heartwarming emotional mood, vivid colors"
     },
     {
-      "narration": "आज जब पापा के बाल सफ़ेद हो गए, तो हमारे पास उनसे बात करने का वक़्त नहीं है। उन्हें आपके पैसे नहीं चाहिए, बस इतना सुनना है, कि पापा, आपकी वजह से मैं आज यहाँ हूँ।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a grown son sitting beside his elderly white-haired father on a charpai in a courtyard, holding his hand lovingly, father smiling with moist eyes, golden evening light, heartwarming emotional mood, vivid colors"
+      "narration": "बुरा वक़्त आपको तोड़ने नहीं आता, वो बस नक़ाब उतारने आता है। जो ग़ायब हुए, उनसे शिकायत मत कीजिए, उनका शुक्रिया कीजिए। उन्होंने आपका वक़्त और भरोसा बचा लिया।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a young Indian man calmly watching several masks falling off and fading away behind him, while he stands strong in soft golden light, symbolic emotional mood, vivid colors"
     },
     {
-      "narration": "आज अपने पापा को फ़ोन कीजिए, और कहिए, कि आपने बहुत किया। अगर बात दिल को छू गई, तो इस रील को अपने पापा तक पहुँचाइए, ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए, और हमें फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a young daughter hugging her father tightly from behind in a decorated Indian living room, father smiling with happy tears, floating red hearts, soft warm light, hopeful emotional mood, vivid colors"
+      "narration": "आज उस एक इंसान को फ़ोन कीजिए, जो बुरे वक़्त में आपके साथ खड़ा रहा, और कहिए, शुक्रिया। अगर बात दिल को छू गई, तो इस रील को उसे भेजिए, ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए, और हमें फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of two Indian friends hugging tightly in a sunlit courtyard, one with happy tears, floating red hearts, soft warm light, hopeful emotional mood, vivid colors"
     }
   ]
 }
