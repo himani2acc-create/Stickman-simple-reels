@@ -1,31 +1,31 @@
 {
-  "title": "एक ही घर में, एक ही कमरे में, फिर भी कोई किसी से बात नहीं करता! मोबाइल ने क्या छीन लिया",
-  "description": "पूरा परिवार एक कमरे में बैठा है, पर सबकी नज़र अपने फ़ोन पर है। बच्चा माँ को कुछ बताना चाहता है, दादी किसी से दो बातें करना चाहती हैं, और किसी के पास वक़्त नहीं। आज एक घंटा फ़ोन बंद कीजिए और परिवार के साथ बैठिए। इस रील को अपने घर वालों को भेजिए, कमेंट में अपनी बात लिखिए और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["मोबाइल", "परिवार", "रिश्ते", "वक़्त", "बच्चे", "दादीमाँ", "सच्चाई", "भावुक", "Reels"],
-  "hook": "एक ही कमरे में सब हैं, फिर भी सब अकेले हैं 💔",
+  "title": "बचपन के वो दोस्त, वो टॉफ़ियाँ, वो रातें, काश वो दिन लौट आते!",
+  "description": "वो गली में दौड़ना, वो टॉफ़ी बाँटकर खाना, वो छत पर चाँद-सितारों के नीचे कहानियाँ सुनना। बचपन के दोस्त कहाँ खो गए? आज अपने बचपन के उस दोस्त को फ़ोन कीजिए। इस रील को अपने पुराने दोस्त को भेजिए, कमेंट में उसका नाम लिखिए और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["बचपन", "बचपनकेदोस्त", "पुरानीयादें", "दोस्ती", "यादें", "टॉफ़ी", "काशवोदिनलौटआते", "भावुक", "Reels"],
+  "hook": "काश वो बचपन के दिन फिर लौट आते 🍬🌙",
   "art_style": "indian_storybook",
-  "voice_style": "धीमी, भावुक और दिल को चुभने वाली आवाज़, जैसे कोई अपने ही घर की सच्चाई दर्द के साथ बता रहा हो",
+  "voice_style": "धीमी, भावुक और मीठी यादों में खोई हुई आवाज़, जैसे कोई अपने बचपन को याद करके मुस्कुराते हुए और भीगी आँखों से बता रहा हो",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "एक ही घर, एक ही कमरा, और पूरा परिवार साथ बैठा है। पापा फ़ोन में, माँ फ़ोन में, बच्चे भी फ़ोन में। साथ बैठे हैं, पर कोई किसी के साथ नहीं है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an Indian family of father, mother and two children sitting together in a living room, every person staring silently at their own mobile phone, glowing screens lighting their faces, lonely emotional mood, vivid colors"
+      "narration": "याद है वो बचपन का दोस्त? हाथ में रंग-बिरंगी टॉफ़ियाँ, जेब में चॉकलेट, और गली में बेफ़िक्र दौड़ना। एक टॉफ़ी भी आधी-आधी बाँटकर खाते थे।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of two small Indian best friends, a boy and a girl, running happily down a village lane holding colorful toffees and chocolates, laughing joyfully, bright sunny day, nostalgic childhood mood, vivid colors"
     },
     {
-      "narration": "छोटा बच्चा माँ का पल्लू खींचकर कुछ बताना चाहता है। माँ की नज़र फ़ोन पर है, और बस इतना कहती है, हाँ हाँ, बाद में बताना। वो बाद कभी नहीं आता।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a small Indian child tugging at his mother's saree with a hopeful face while the mother looks down at her phone ignoring him, sad emotional mood, warm home light, vivid colors"
+      "narration": "मेले की मिठाई की दुकान याद है? जलेबी, लड्डू और गुलाब जामुन देखकर आँखें चमक जाती थीं। जेब में दो रुपए होते थे, पर ख़ुशी बहुत बड़ी होती थी।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of excited Indian children standing in front of a traditional sweet shop full of jalebi, laddoo and gulab jamun, eyes sparkling with joy, festive lights, warm nostalgic mood, vivid colors"
     },
     {
-      "narration": "दादी एक कोने में चुपचाप बैठी हैं। उनके पास कहानियाँ हैं, दुआएँ हैं, बहुत सारी बातें हैं। पर किसी के पास उन्हें सुनने का दो पल का भी वक़्त नहीं है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an elderly Indian grandmother sitting quietly alone in the corner of a room on a cot while the rest of the family is busy with phones in the background, lonely emotional mood, soft light, vivid colors"
+      "narration": "और वो छत की रातें। ऊपर चाँद-सितारे, नीचे चटाई, और दोस्तों के साथ कहानियाँ। तारे गिनते-गिनते कब नींद आ जाती थी, पता ही नहीं चलता था।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of Indian children lying on a mat on a rooftop at night, looking up at a bright moon and twinkling stars, sharing stories and eating sweets together, dreamy nostalgic mood, vivid colors"
     },
     {
-      "narration": "और वही बच्चा जब बड़ा हुआ, तो अकेला बैठा रहा। उसे अपने माँ-बाप से बात करना ही नहीं आया। क्योंकि बचपन में उसे बात सुनने वाला कोई मिला ही नहीं।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a grown Indian young man sitting alone on a staircase of his home staring at his phone with a lonely sad face, faded memory of his mother ignoring him as a child behind him, emotional mood, vivid colors"
+      "narration": "आज वही दोस्त अलग-अलग शहरों में हैं। फ़ोन में पुरानी फ़ोटो देखते हैं, मुस्कुराते हैं, और आँखें भर आती हैं। बात करने का वक़्त है ही नहीं, या हिम्मत नहीं।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a grown Indian man sitting alone by a window in a city apartment at night, looking at an old childhood photo on his phone with a gentle sad smile and teary eyes, faded memory of friends playing behind him, emotional mood, vivid colors"
     },
     {
-      "narration": "इसलिए आज एक घंटा फ़ोन बंद कीजिए। साथ बैठकर खाना खाइए, हँसिए, बातें कीजिए। यही पल लौटकर नहीं आएँगे। अगर बात दिल को छू गई, तो इस रील को शेयर कीजिए, कमेंट में अपनी बात लिखिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a happy Indian family sitting together on the floor around a meal in a bright home, phones kept aside, laughing and talking warmly, grandmother smiling, golden warm light, vivid colors"
+      "narration": "इसलिए आज अपने बचपन के उस दोस्त को फ़ोन कीजिए। बस इतना कह दीजिए, याद आई तेरी। वो दिन लौटकर नहीं आएँगे, पर दोस्ती आज भी लौट सकती है। अगर दिल को छू गई, तो शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of two grown Indian friends hugging each other happily after many years, colorful toffees and a childhood photo in their hands, golden evening light, emotional joyful reunion, vivid colors"
     }
   ]
 }
