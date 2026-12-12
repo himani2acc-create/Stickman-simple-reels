@@ -1,31 +1,31 @@
 {
-  "title": "नानी का घर, वो गर्मी की छुट्टियाँ, काश वो दिन लौट आते!",
-  "description": "स्टेशन से नानी के घर की तरफ़ दौड़ना, आँगन के आम, नानी के हाथ के लड्डू, और छत पर नानी की गोद में कहानियाँ। आज वो घर सूना है और दरवाज़े पर ताला है। अगर आपकी नानी आज भी हैं, तो आज उन्हें फ़ोन कीजिए। इस रील को अपने भाई-बहनों को भेजिए, कमेंट में नानी का नाम लिखिए और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["नानी", "नानीकाघर", "गर्मीकीछुट्टियाँ", "बचपन", "पुरानीयादें", "ननिहाल", "काशवोदिनलौटआते", "भावुक", "Reels"],
-  "hook": "नानी का घर, काश वो दिन फिर लौट आते 🥭🌙",
+  "title": "उसने एक बच्चे को चप्पल पहनाई, बीस साल बाद जो हुआ उसने सबको रुला दिया!",
+  "description": "एक गरीब मोची ने एक नंगे पाँव बच्चे को बिना पैसे लिए चप्पल पहनाई। बीस साल बाद वही बच्चा एक बड़ी गाड़ी में लौटा। एक छोटी सी भलाई कभी बेकार नहीं जाती, वो लौटकर ज़रूर आती है। इस कहानी को अपने अपनों को भेजिए, कमेंट में लिखिए कि आपको कैसी लगी, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["कहानी", "प्रेरककहानी", "मोची", "भलाई", "इंसानियत", "दिलकोछूनेवाली", "सच्चाई", "भावुक", "Reels"],
+  "hook": "एक चप्पल ने बीस साल बाद क्या कर दिखाया 😢",
   "art_style": "indian_storybook",
-  "voice_style": "धीमी, भावुक और मीठी यादों में खोई हुई आवाज़, जैसे कोई अपनी नानी के घर को याद करके मुस्कुराते हुए और भीगी आँखों से बता रहा हो",
+  "voice_style": "धीमी, भावुक और कहानी सुनाने वाली आवाज़, जैसे कोई दादी या दादा बच्चों को दिल छू लेने वाली कहानी सुना रहे हों",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "गर्मी की छुट्टियाँ लगते ही दिल नानी के घर की तरफ़ भागता था। स्टेशन पर उतरते ही हम दौड़ पड़ते थे, और नानी दरवाज़े पर बाँहें खोले खड़ी मिलती थीं।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of Indian children with small bags running happily from a railway station toward a village house while an elderly grandmother in a saree stands at the doorway with open arms, bright summer day, nostalgic joyful mood, vivid colors"
+      "narration": "एक गाँव में रामू नाम का एक गरीब मोची था। वो रोज़ सड़क किनारे बैठकर जूते सिलता था। एक दिन एक छोटा बच्चा नंगे पाँव उसके पास आया, और बोला, काका, मेरे पास पैसे नहीं हैं, पर मेरे पैर जल रहे हैं।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a poor elderly Indian cobbler sitting by a village roadside stitching shoes with simple tools, a small barefoot boy in torn clothes standing before him with a sad pleading face, hot sun and dusty road, emotional mood, vivid colors"
     },
     {
-      "narration": "आँगन में आम का पेड़, और हम सब उस पर चढ़े हुए। नानी के हाथ के लड्डू, आम का अचार, और वो ठंडा शरबत। जेब ख़ाली थी, पर दिल पूरा भरा हुआ था।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of Indian children plucking mangoes from a big mango tree in a village courtyard while a smiling grandmother offers homemade laddoos and pickle jars and cool drinks, golden sunlight, warm nostalgic mood, vivid colors"
+      "narration": "रामू ने बिना कुछ कहे एक छोटी सी चप्पल सिल दी, और बच्चे को पहना दी। बच्चा मुस्कुराकर भाग गया। रामू ने उससे एक रुपया भी नहीं माँगा।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a kind Indian cobbler gently putting a small new sandal on the foot of a barefoot boy, the boy smiling happily, warm golden light, tender emotional mood, vivid colors"
     },
     {
-      "narration": "और रात को छत पर, नानी की गोद में सिर रखकर कहानियाँ सुनना। ऊपर चाँद-सितारे, और नानी का हाथ सिर पर। वो नींद दुनिया की सबसे मीठी नींद थी।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of Indian children lying on a rooftop mat at night with their heads in an elderly grandmother's lap listening to stories, bright moon and twinkling stars above, dreamy loving nostalgic mood, vivid colors"
+      "narration": "बीस साल बीत गए। रामू अब बूढ़ा हो चुका था। आँखें कमज़ोर, हाथ काँपते थे, और दुकान बंद होने की नौबत आ गई थी। घर में खाने को भी कुछ नहीं बचा था।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a very old frail Indian cobbler with trembling hands and weak eyes sitting in front of his tiny broken shop, empty tools and a worried sad face, dim evening light, emotional mood, vivid colors"
     },
     {
-      "narration": "आज हम बड़े हो गए, और नानी का घर सूना है। आँगन में पेड़ वैसा ही खड़ा है, पर दरवाज़े पर ताला लगा है। अब कोई बाँहें खोले इंतज़ार नहीं करता।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a grown Indian man standing alone in front of an old village house with a locked wooden door and an empty courtyard with the same mango tree, evening light, faded memory of his grandmother waving behind him, emotional sad mood, vivid colors"
+      "narration": "तभी एक दिन एक बड़ी गाड़ी रुकी, और एक अफ़सर उतरा। उसने रामू के पैर छुए और कहा, काका, पहचाना? मैं वही नंगे पाँव वाला बच्चा हूँ। उसने रामू के लिए नई दुकान खुलवाई।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a well-dressed Indian officer stepping out of a big car and touching the feet of an old cobbler with respect, the old man surprised with teary eyes, village crowd watching, emotional joyful mood, vivid colors"
     },
     {
-      "narration": "इसलिए अगर आपकी नानी आज भी हैं, तो आज उन्हें फ़ोन कीजिए। उनके पास जाइए, उनके हाथ का खाना खाइए। वक़्त निकल जाता है, यादें रह जाती हैं। अगर दिल को छू गई, तो शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a grown Indian woman hugging her smiling elderly grandmother tightly in a warm village courtyard, sweets and mangoes nearby, golden evening light, emotional happy reunion, vivid colors"
+      "narration": "अफ़सर ने कहा, काका, उस दिन आपने सिर्फ़ चप्पल नहीं दी थी, आपने मुझे चलना सिखाया था। इसलिए एक छोटी सी भलाई भी कभी बेकार नहीं जाती, वो लौटकर ज़रूर आती है। अगर कहानी दिल को छू गई, तो शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an Indian officer and an old cobbler standing together in front of a brand new shoe shop with a bright signboard, the old man smiling through tears, villagers clapping, golden warm light, emotional happy mood, vivid colors"
     }
   ]
 }
