@@ -1,31 +1,31 @@
 {
-  "title": "बेटे की शादी क्यों की? बहू से इतनी ही दिक़्क़त है, तो बेटों को कुंवारा ही रखिए!",
-  "description": "बहू घर आती है तो ताने, हर बात पर शिकायत, और बेटे से भी नाराज़गी। तो फिर शादी क्यों की थी? बहू भी किसी की बेटी है, उसे भी इज़्ज़त और अपनापन चाहिए। अगर आपको भी लगता है कि घर में बहू को बेटी जैसा प्यार मिलना चाहिए, तो इस रील को ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["बहू", "सासबहू", "ससुराल", "शादी", "बेटीजैसीबहू", "रिश्ते", "सच्चाई", "परिवार", "Reels"],
-  "hook": "बहू से इतनी ही दिक़्क़त थी, तो बेटे की शादी क्यों की? 💔",
+  "title": "बूढ़े माँ-बाप को पैसे नहीं, आपका थोड़ा सा वक़्त चाहिए! बाद में सिर्फ़ पछतावा रह जाएगा",
+  "description": "जिन माँ-बाप ने हमें चलना सिखाया, आज वो हमारे दो मिनट के लिए तरसते हैं। पैसे भेजना काफ़ी नहीं, उनके पास बैठिए, उनकी बातें सुनिए। वक़्त निकल गया, तो सिर्फ़ पछतावा बचेगा। इस रील को उस इंसान को भेजिए जो अपने माँ-बाप को भूल गया है, कमेंट में अपनी बात लिखिए और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["माँबाप", "माँ", "पापा", "परिवार", "पछतावा", "वक़्त", "रिश्ते", "भावुक", "Reels"],
+  "hook": "माँ-बाप को पैसे नहीं, आपका वक़्त चाहिए 💔",
   "art_style": "indian_storybook",
-  "voice_style": "धीमी, भावुक पर दमदार आवाज़, जैसे कोई बहू दिल की बात खुलकर कह रही हो",
+  "voice_style": "धीमी, भावुक और दिल छू लेने वाली आवाज़, जैसे कोई बेटा अपने दिल का पछतावा बयान कर रहा हो",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "बहू जब घर आती है, तो हर बात में कमी निकाली जाती है। खाना बना, तो नमक कम है। चुप रही, तो घमंडी है। बोल पड़ी, तो ज़बान चलाती है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a young Indian bride in a saree standing in a home kitchen with her head low while an angry mother-in-law points a finger at her, tense emotional mood, warm light, vivid colors"
+      "narration": "वो माँ-बाप, जिन्होंने हमें उँगली पकड़कर चलना सिखाया। आज वही हमारे दो मिनट के लिए तरसते हैं। फ़ोन हाथ में है, पर उनके लिए वक़्त नहीं है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an elderly Indian father and mother sitting alone on a charpai in a village courtyard looking at an old phone with hopeful eyes, soft evening light, emotional mood, vivid colors"
     },
     {
-      "narration": "और जब सब्र का बाँध टूटा, तो बहू ने पूछ ही लिया। अगर आपको बहू से और अपने बेटे से इतनी ही दिक़्क़त है, तो बेटों को कुंवारा ही रखतीं। शादी ही क्यों की?",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an Indian daughter-in-law with teary eyes standing firmly in a living room and speaking bravely to her mother-in-law, husband standing silently in the background, dramatic emotional mood, vivid colors"
+      "narration": "हर महीने पैसे भेज देते हैं, और सोचते हैं कि फ़र्ज़ पूरा हुआ। पर माँ को पैसे नहीं चाहिए। उसे बस इतना सुनना है, माँ, खाना खाया? तबीयत कैसी है?",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a young Indian man in a city apartment sending money on his phone while far away his old mother in a village home waits quietly by the doorway, split scene, emotional mood, vivid colors"
     },
     {
-      "narration": "बेटे की शादी की थी, तो बड़े अरमान थे। बहू लाएँगे, घर भरेगा। पर बहू आई, तो उसे अपनापन नहीं, हिसाब मिला। उसकी हर साँस पर पहरा बैठा दिया गया।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a joyful Indian wedding scene fading into a lonely bride sitting alone in a corner of a big house, contrast between celebration and loneliness, emotional mood, vivid colors"
+      "narration": "बचपन में आपकी एक आवाज़ पर वो दौड़ पड़ते थे। रात भर जागकर आपको सुलाया था। और आज आपके पास उनके लिए दो घड़ी बैठने का भी वक़्त नहीं है?",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a young Indian mother lovingly holding a feverish child awake at night by a small lamp, warm golden glow, tender emotional mood, vivid colors"
     },
     {
-      "narration": "सासू माँ, बहू भी किसी की बेटी है। उसने भी अपना घर छोड़ा है, अपनी माँ का आँगन छोड़ा है। जिस बेटे को आप दिन रात गिनती हैं, वो उसी बहू के भरोसे अपनी ज़िंदगी जीता है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a bride leaving her parents' home in a decorated doli with her crying mother waving goodbye at the doorway, emotional farewell, golden evening light, vivid colors"
+      "narration": "एक दिन ऐसा आएगा, जब आप वक़्त निकालेंगे, पर वो कुर्सी ख़ाली होगी। तब कोई बैंक बैलेंस, कोई बड़ी गाड़ी, उनकी एक आवाज़ वापस नहीं ला पाएगी।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a grown Indian man sitting alone crying beside an empty wooden chair with a garlanded photo of his parents on the wall, dim sad light, emotional mood, vivid colors"
     },
     {
-      "narration": "बहू को बहू नहीं, बेटी मानकर देखिए, तो घर ख़ुद जन्नत बन जाएगा। अगर बात दिल को छू गई, तो इस रील को ज़्यादा से ज़्यादा शेयर कीजिए, कमेंट में अपनी बात लिखिए, और हमें फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a smiling Indian mother-in-law hugging her daughter-in-law lovingly in a bright decorated home courtyard, happy family around them, floating red hearts, warm light, vivid colors"
+      "narration": "इसलिए आज ही फ़ोन उठाइए, उनके पास जाइए, उनके साथ बैठकर चाय पीजिए। उनके लिए आप ही उनकी पूरी दुनिया हैं। अगर बात दिल को छू गई, तो इस रील को शेयर कीजिए, कमेंट में अपनी बात लिखिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a smiling Indian son sitting between his elderly parents sharing tea and laughing together in a bright home courtyard, happy tears, warm sunlight, vivid colors"
     }
   ]
 }
