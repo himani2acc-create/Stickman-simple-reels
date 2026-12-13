@@ -1,31 +1,31 @@
 {
-  "title": "मम्मी की एक आवाज़ और पूरा घर लाइन में! बस आवाज़ ही काफ़ी है",
-  "description": "जब मम्मी पूरा नाम लेकर पुकारती हैं, तो घर में सबकी हालत देखने लायक होती है। बच्चा सोचता है मैंने क्या किया, पापा अख़बार के पीछे छुप जाते हैं, और आख़िर में पता चलता है कि बुलाया सिर्फ़ खाने के लिए था। इसे अपनी मम्मी को टैग कीजिए, शेयर कीजिए, कमेंट में बताइए कि आपके घर में क्या होता है, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["कॉमेडी", "मम्मी", "घरकीकहानी", "मज़ेदार", "हँसीमज़ाक", "मम्मीकीडाँट", "परिवार", "फनी", "Reels"],
-  "hook": "मम्मी ने पूरा नाम लिया, अब क्या होगा 😂",
+  "title": "शादी में खाना खाने का असली मुक़ाबला! बफ़े में सबकी हालत देखिए",
+  "description": "शादी के पंडाल में सब शरीफ़ बनकर आते हैं, लेकिन बफ़े खुलते ही चाचाजी ओलंपिक की तरह दौड़ पड़ते हैं, प्लेट में पहाड़ बन जाता है, और आख़िरी रसगुल्ले पर चार हाथ एक साथ पहुँचते हैं। इसे अपने उस दोस्त को टैग कीजिए जो शादी में सबसे ज़्यादा खाता है, शेयर कीजिए, कमेंट में बताइए कि आपका बफ़े वाला किस्सा क्या है, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["कॉमेडी", "शादी", "बफ़े", "खानेकेशौक़ीन", "मज़ेदार", "हँसीमज़ाक", "शादीकामाहौल", "फनी", "Reels"],
+  "hook": "शादी में बफ़े खुला, और सबकी शराफ़त ग़ायब 😂",
   "art_style": "indian_storybook",
-  "voice_style": "मज़ेदार, चुलबुली और हँसाने वाली आवाज़, जैसे कोई दोस्त घर का मज़ेदार किस्सा सुना रहा हो",
+  "voice_style": "मज़ेदार, चुलबुली और हँसाने वाली आवाज़, जैसे कोई दोस्त शादी का मज़ेदार किस्सा सुना रहा हो",
   "mood": "comedy",
   "scenes": [
     {
-      "narration": "राहुल सोफ़े पर उल्टा लेटकर मोबाइल चला रहा था। तभी रसोई से मम्मी की आवाज़ आई, राहुल शर्मा! और राहुल ऐसे उछला, जैसे उसे बिजली का झटका लगा हो।",
-      "image_prompt": "Colorful full-frame vertical 9:16 comedy illustration of a funny Indian boy lying upside down on a sofa with a phone, jumping up in shock with wide eyes and hair standing up, a cozy Indian living room, exaggerated cartoon expression, bright vivid colors"
+      "narration": "शादी के पंडाल में सब सूट-बूट पहनकर शरीफ़ बने खड़े थे। हर कोई बोल रहा था, अरे हम तो बस थोड़ा सा ही खाएँगे। लेकिन सबकी आँखें सीधी बफ़े की तरफ़ थीं।",
+      "image_prompt": "Colorful full-frame vertical 9:16 comedy illustration of an Indian wedding hall with guests in fancy suits and sarees standing politely, all of them secretly staring at the buffet table with greedy funny eyes, decorated mandap and lights, exaggerated cartoon expressions, bright vivid colors"
     },
     {
-      "narration": "राहुल सोचने लगा, मैंने क्या किया? फिर याद आया, कल की टूटी हुई प्लेट तो अभी तक छुपाई हुई है। वो एकदम सीधा खड़ा हो गया।",
-      "image_prompt": "Colorful full-frame vertical 9:16 comedy illustration of a worried Indian boy standing stiff and straight with a sweating forehead, a thought bubble showing a broken plate hidden behind a flower pot, funny nervous face, Indian home, bright vivid colors"
+      "narration": "जैसे ही बफ़े खुला, सबकी रफ़्तार बदल गई। चाचाजी प्लेट लेकर ऐसे दौड़े, जैसे ओलंपिक चल रहा हो। और एक आंटी तो पहले से पनीर पर क़ब्ज़ा कर चुकी थीं।",
+      "image_prompt": "Colorful full-frame vertical 9:16 comedy illustration of an Indian uncle running fast with an empty plate like a race, motion lines, an aunty already guarding a big bowl of paneer with a proud funny face, wedding buffet counters in the background, bright vivid colors"
     },
     {
-      "narration": "पापा अख़बार के पीछे छुप गए। राहुल ने धीरे से पूछा, पापा, बचाओगे ना? पापा फुसफुसाए, बेटा, कहीं मेरा नाम भी ना पुकार दिया जाए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 comedy illustration of an Indian father hiding behind a newspaper with only his scared eyes visible, his young son whispering to him beside him, funny scared expressions, cozy Indian living room, bright vivid colors"
+      "narration": "एक भाईसाहब ने प्लेट में पहाड़ बना लिया। पूरी, पनीर, नान, गुलाब जामुन, सब एक ही प्लेट में। पास खड़ा बच्चा बोला, अंकल, प्लेट में तो जगह ही नहीं है, आप खाओगे कहाँ?",
+      "image_prompt": "Colorful full-frame vertical 9:16 comedy illustration of an Indian man holding a plate piled high like a mountain with puri, paneer, naan and gulab jamun, a small cheeky boy beside him looking up with a funny questioning face, wedding buffet background, bright vivid colors"
     },
     {
-      "narration": "मम्मी हाथ में बेलन लिए बाहर आईं। सब डर के मारे काँप रहे थे। फिर मम्मी बोलीं, कब से बुला रही हूँ, खाना ठंडा हो रहा है, चलो आकर खा लो! दोनों हँस पड़े।",
-      "image_prompt": "Colorful full-frame vertical 9:16 comedy illustration of an Indian mother holding a rolling pin and a plate of hot food, a boy and his father trembling then bursting into laughter with relief, warm kitchen doorway, funny exaggerated expressions, bright vivid colors"
+      "narration": "रसगुल्ले के काउंटर पर आख़िरी रसगुल्ला बचा था। चार लोगों ने एक साथ हाथ बढ़ाया, सब रुक गए, और मुस्कुराकर बोले, पहले आप। फिर एक झटके में रसगुल्ला ग़ायब!",
+      "image_prompt": "Colorful full-frame vertical 9:16 comedy illustration of four different Indian wedding guests reaching with spoons toward the last rasgulla in a bowl at the same time, all freezing with fake polite smiles and sweating, funny tense faces, sweet counter with lights, bright vivid colors"
     },
     {
-      "narration": "मम्मी मुस्कुराकर बोलीं, प्यार भी हम ही करते हैं, और डाँट भी हम ही! आपके घर में मम्मी की आवाज़ पर क्या होता है? अपनी मम्मी को टैग कीजिए, शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 comedy illustration of a happy Indian family of mother, father and son sitting together at a dining table eating food and laughing, the mother smiling lovingly, warm golden light, joyful funny mood, bright vivid colors"
+      "narration": "आख़िर में सब पेट पकड़कर कुर्सियों पर पड़े थे। फिर भी कोई बोला, मैंने तो बस थोड़ा सा ही खाया है। अपने उस दोस्त को टैग कीजिए जो शादी में सबसे ज़्यादा खाता है, शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 comedy illustration of many full and stuffed Indian wedding guests slumped on chairs holding their round bellies, one man smiling innocently with a speech bubble, empty plates everywhere, funny happy mood, bright vivid colors"
     }
   ]
 }
