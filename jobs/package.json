@@ -1,31 +1,31 @@
 {
-  "title": "उसने एक बच्चे को चप्पल पहनाई, बीस साल बाद जो हुआ उसने सबको रुला दिया!",
-  "description": "एक गरीब मोची ने एक नंगे पाँव बच्चे को बिना पैसे लिए चप्पल पहनाई। बीस साल बाद वही बच्चा एक बड़ी गाड़ी में लौटा। एक छोटी सी भलाई कभी बेकार नहीं जाती, वो लौटकर ज़रूर आती है। इस कहानी को अपने अपनों को भेजिए, कमेंट में लिखिए कि आपको कैसी लगी, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["कहानी", "प्रेरककहानी", "मोची", "भलाई", "इंसानियत", "दिलकोछूनेवाली", "सच्चाई", "भावुक", "Reels"],
-  "hook": "एक चप्पल ने बीस साल बाद क्या कर दिखाया 😢",
+  "title": "मम्मी की एक आवाज़ और पूरा घर लाइन में! बस आवाज़ ही काफ़ी है",
+  "description": "जब मम्मी पूरा नाम लेकर पुकारती हैं, तो घर में सबकी हालत देखने लायक होती है। बच्चा सोचता है मैंने क्या किया, पापा अख़बार के पीछे छुप जाते हैं, और आख़िर में पता चलता है कि बुलाया सिर्फ़ खाने के लिए था। इसे अपनी मम्मी को टैग कीजिए, शेयर कीजिए, कमेंट में बताइए कि आपके घर में क्या होता है, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["कॉमेडी", "मम्मी", "घरकीकहानी", "मज़ेदार", "हँसीमज़ाक", "मम्मीकीडाँट", "परिवार", "फनी", "Reels"],
+  "hook": "मम्मी ने पूरा नाम लिया, अब क्या होगा 😂",
   "art_style": "indian_storybook",
-  "voice_style": "धीमी, भावुक और कहानी सुनाने वाली आवाज़, जैसे कोई दादी या दादा बच्चों को दिल छू लेने वाली कहानी सुना रहे हों",
-  "mood": "emotional",
+  "voice_style": "मज़ेदार, चुलबुली और हँसाने वाली आवाज़, जैसे कोई दोस्त घर का मज़ेदार किस्सा सुना रहा हो",
+  "mood": "comedy",
   "scenes": [
     {
-      "narration": "एक गाँव में रामू नाम का एक गरीब मोची था। वो रोज़ सड़क किनारे बैठकर जूते सिलता था। एक दिन एक छोटा बच्चा नंगे पाँव उसके पास आया, और बोला, काका, मेरे पास पैसे नहीं हैं, पर मेरे पैर जल रहे हैं।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a poor elderly Indian cobbler sitting by a village roadside stitching shoes with simple tools, a small barefoot boy in torn clothes standing before him with a sad pleading face, hot sun and dusty road, emotional mood, vivid colors"
+      "narration": "राहुल सोफ़े पर उल्टा लेटकर मोबाइल चला रहा था। तभी रसोई से मम्मी की आवाज़ आई, राहुल शर्मा! और राहुल ऐसे उछला, जैसे उसे बिजली का झटका लगा हो।",
+      "image_prompt": "Colorful full-frame vertical 9:16 comedy illustration of a funny Indian boy lying upside down on a sofa with a phone, jumping up in shock with wide eyes and hair standing up, a cozy Indian living room, exaggerated cartoon expression, bright vivid colors"
     },
     {
-      "narration": "रामू ने बिना कुछ कहे एक छोटी सी चप्पल सिल दी, और बच्चे को पहना दी। बच्चा मुस्कुराकर भाग गया। रामू ने उससे एक रुपया भी नहीं माँगा।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a kind Indian cobbler gently putting a small new sandal on the foot of a barefoot boy, the boy smiling happily, warm golden light, tender emotional mood, vivid colors"
+      "narration": "राहुल सोचने लगा, मैंने क्या किया? फिर याद आया, कल की टूटी हुई प्लेट तो अभी तक छुपाई हुई है। वो एकदम सीधा खड़ा हो गया।",
+      "image_prompt": "Colorful full-frame vertical 9:16 comedy illustration of a worried Indian boy standing stiff and straight with a sweating forehead, a thought bubble showing a broken plate hidden behind a flower pot, funny nervous face, Indian home, bright vivid colors"
     },
     {
-      "narration": "बीस साल बीत गए। रामू अब बूढ़ा हो चुका था। आँखें कमज़ोर, हाथ काँपते थे, और दुकान बंद होने की नौबत आ गई थी। घर में खाने को भी कुछ नहीं बचा था।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a very old frail Indian cobbler with trembling hands and weak eyes sitting in front of his tiny broken shop, empty tools and a worried sad face, dim evening light, emotional mood, vivid colors"
+      "narration": "पापा अख़बार के पीछे छुप गए। राहुल ने धीरे से पूछा, पापा, बचाओगे ना? पापा फुसफुसाए, बेटा, कहीं मेरा नाम भी ना पुकार दिया जाए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 comedy illustration of an Indian father hiding behind a newspaper with only his scared eyes visible, his young son whispering to him beside him, funny scared expressions, cozy Indian living room, bright vivid colors"
     },
     {
-      "narration": "तभी एक दिन एक बड़ी गाड़ी रुकी, और एक अफ़सर उतरा। उसने रामू के पैर छुए और कहा, काका, पहचाना? मैं वही नंगे पाँव वाला बच्चा हूँ। उसने रामू के लिए नई दुकान खुलवाई।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of a well-dressed Indian officer stepping out of a big car and touching the feet of an old cobbler with respect, the old man surprised with teary eyes, village crowd watching, emotional joyful mood, vivid colors"
+      "narration": "मम्मी हाथ में बेलन लिए बाहर आईं। सब डर के मारे काँप रहे थे। फिर मम्मी बोलीं, कब से बुला रही हूँ, खाना ठंडा हो रहा है, चलो आकर खा लो! दोनों हँस पड़े।",
+      "image_prompt": "Colorful full-frame vertical 9:16 comedy illustration of an Indian mother holding a rolling pin and a plate of hot food, a boy and his father trembling then bursting into laughter with relief, warm kitchen doorway, funny exaggerated expressions, bright vivid colors"
     },
     {
-      "narration": "अफ़सर ने कहा, काका, उस दिन आपने सिर्फ़ चप्पल नहीं दी थी, आपने मुझे चलना सिखाया था। इसलिए एक छोटी सी भलाई भी कभी बेकार नहीं जाती, वो लौटकर ज़रूर आती है। अगर कहानी दिल को छू गई, तो शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration of an Indian officer and an old cobbler standing together in front of a brand new shoe shop with a bright signboard, the old man smiling through tears, villagers clapping, golden warm light, emotional happy mood, vivid colors"
+      "narration": "मम्मी मुस्कुराकर बोलीं, प्यार भी हम ही करते हैं, और डाँट भी हम ही! आपके घर में मम्मी की आवाज़ पर क्या होता है? अपनी मम्मी को टैग कीजिए, शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 comedy illustration of a happy Indian family of mother, father and son sitting together at a dining table eating food and laughing, the mother smiling lovingly, warm golden light, joyful funny mood, bright vivid colors"
     }
   ]
 }
