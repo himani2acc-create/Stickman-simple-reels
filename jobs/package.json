@@ -1,31 +1,31 @@
 {
-  "title": "बुढ़ापे में कर्मों का हिसाब ज़रूर आता है! जो बोया है, वही काटना पड़ता है",
-  "description": "जवानी के घमंड में जो माँ-बाप का दिल दुखाते हैं, बुढ़ापे में वही दर्द लौटकर उनके पास आता है। कर्मों का हिसाब यहीं होता है, और बिल्कुल सही होता है। इसे उस इंसान को भेजिए जिसे ये बात समझनी चाहिए, शेयर कीजिए, कमेंट में बताइए कि आप क्या मानते हैं, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["कर्म", "कर्मोंकाहिसाब", "बुढ़ापा", "जैसीकरनीवैसीभरनी", "जीवनकासच", "माँबाप", "सीख", "भावुक", "Reels"],
-  "hook": "जो आज बो रहे हो, कल वही काटोगे",
+  "title": "जिस बहू को रुलाया, बुढ़ापे में वही बहू याद आई! कर्मों का हिसाब यहीं चुकता है",
+  "description": "जो सासू माँ बहू को रोज़ ताने देती है, बुढ़ापे में जब कोई नहीं आता, तब वही बहू सबसे पहले सेवा के लिए खड़ी मिलती है। कर्मों का हिसाब यहीं चुकता है, और सबक़ भी यहीं मिलता है। इसे उस इंसान को भेजिए जिसे ये बात समझनी चाहिए, शेयर कीजिए, कमेंट में अपनी राय बताइए, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["कर्म", "कर्मोंकाहिसाब", "सासबहू", "बुढ़ापा", "जैसीकरनीवैसीभरनी", "जीवनकासच", "रिश्ते", "भावुक", "Reels"],
+  "hook": "जिसे आज रुला रही हो, कल वही तुम्हारा सहारा बनेगी",
   "art_style": "indian_storybook",
   "voice_style": "धीमी, गंभीर और भावुक आवाज़, जैसे कोई बुज़ुर्ग ज़िंदगी का सच समझा रहा हो",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "जवानी में एक आदमी को अपनी ताक़त पर बड़ा घमंड था। वो अपने बूढ़े माँ-बाप को रोज़ डाँटता था, और उनकी बात सुनना भी उसे बोझ लगता था। पीछे खड़ा उसका छोटा बेटा चुपचाप सब देख रहा था।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of a proud young Indian man scolding his elderly parents inside a village home, the old mother and father sitting with sad lowered eyes, a small boy standing quietly in the doorway watching, warm colors, emotional mood"
+      "narration": "एक घर में सासू माँ अपनी बहू को रोज़ ताने देती थी। कभी खाने में कमी निकालती, कभी काम में। और बहू चुपचाप रसोई में खड़ी होकर आँसू पोंछ लेती थी।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of a stern Indian mother-in-law pointing and scolding inside a village home kitchen, a young daughter-in-law in a saree standing with lowered head wiping her tears, warm colors, emotional mood"
     },
     {
-      "narration": "वो किसी ग़रीब का हक़ मार लेता था, किसी को ताने देता था, किसी का दिल तोड़ देता था। और सोचता था, कौन देख रहा है। लेकिन कर्म चुपचाप सब लिखता जाता है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of a arrogant Indian man pushing away a poor villager asking for his due, people around looking hurt, a glowing diary-like book of deeds faintly floating in the sky above, vivid colors, emotional mood"
+      "narration": "वही सास अपनी बेटी के घर जाकर शिकायत करती, मेरी बहू तो कुछ करती ही नहीं। जबकि सच ये था कि बहू सुबह से रात तक सबकी सेवा में लगी रहती थी।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of an Indian mother-in-law complaining to her married daughter on a veranda, while in the background the daughter-in-law is busy cooking, cleaning and serving the whole family, vivid colors, emotional mood"
     },
     {
-      "narration": "फिर बीस-तीस साल बीत गए। वही आदमी अब बूढ़ा हो चुका था। वो अकेला चारपाई पर बैठा था, और कोई उसे पानी तक नहीं पूछता था।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of a lonely old Indian man with white beard sitting on a rope cot in a dim courtyard, an empty glass beside him, nobody around, evening light, sad and quiet mood, vivid colors"
+      "narration": "फिर सालों बीत गए। सासू माँ बीमार पड़ गई और बिस्तर पर अकेली रह गई। बेटी फ़ोन पर हाल पूछकर रख देती थी, पर कोई आकर उसके पास बैठता नहीं था।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of a frail old Indian woman lying alone on a bed in a dim room, a phone lying beside her pillow, medicine bottles on a table, nobody around, evening light, sad and quiet mood, vivid colors"
     },
     {
-      "narration": "उसका अपना बेटा, वही जो बचपन में सब देखता था, आज उसे वही बातें सुना रहा था। उस आदमी की आँखों से आँसू बह निकले। तब उसे याद आया, यही तो मैंने अपने माँ-बाप को दिया था।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of a grown Indian son scolding his old father who sits with tears rolling down his face, a faded flashback bubble showing the old man once scolding his own parents, emotional dramatic mood, vivid colors"
+      "narration": "तभी दरवाज़ा खुला। वही बहू, जिसे उसने इतना रुलाया था, हाथ में दवा और गर्म खाना लेकर आई। सास की आँखों से आँसू बह निकले, और वो बोली, बहू, मुझे माफ़ कर दे।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of a kind Indian daughter-in-law entering the room with a plate of warm food and medicine, the old mother-in-law on the bed crying with folded hands asking forgiveness, emotional dramatic mood, vivid colors"
     },
     {
-      "narration": "इसीलिए कहते हैं, जैसा बोओगे, वैसा ही काटोगे। आज अपने माँ-बाप की सेवा कीजिए, क्योंकि आपके बच्चे आपको देख रहे हैं। इसे शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of a loving Indian family at home, a young man gently touching the feet of his elderly parents while his small child watches with a smile, warm golden light, peaceful emotional mood, vivid colors"
+      "narration": "इसीलिए कहते हैं, बहू को बेटी की तरह रखिए, क्योंकि बुढ़ापे में वही काम आती है। जो आज बोओगे, वही कल काटोगे। इसे शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of a happy Indian family at home, an old mother-in-law hugging her daughter-in-law like her own daughter, warm golden light, peaceful emotional mood, vivid colors"
     }
   ]
 }
