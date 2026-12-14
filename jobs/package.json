@@ -1,31 +1,31 @@
 {
-  "title": "शादी में खाना खाने का असली मुक़ाबला! बफ़े में सबकी हालत देखिए",
-  "description": "शादी के पंडाल में सब शरीफ़ बनकर आते हैं, लेकिन बफ़े खुलते ही चाचाजी ओलंपिक की तरह दौड़ पड़ते हैं, प्लेट में पहाड़ बन जाता है, और आख़िरी रसगुल्ले पर चार हाथ एक साथ पहुँचते हैं। इसे अपने उस दोस्त को टैग कीजिए जो शादी में सबसे ज़्यादा खाता है, शेयर कीजिए, कमेंट में बताइए कि आपका बफ़े वाला किस्सा क्या है, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["कॉमेडी", "शादी", "बफ़े", "खानेकेशौक़ीन", "मज़ेदार", "हँसीमज़ाक", "शादीकामाहौल", "फनी", "Reels"],
-  "hook": "शादी में बफ़े खुला, और सबकी शराफ़त ग़ायब 😂",
+  "title": "बुढ़ापे में कर्मों का हिसाब ज़रूर आता है! जो बोया है, वही काटना पड़ता है",
+  "description": "जवानी के घमंड में जो माँ-बाप का दिल दुखाते हैं, बुढ़ापे में वही दर्द लौटकर उनके पास आता है। कर्मों का हिसाब यहीं होता है, और बिल्कुल सही होता है। इसे उस इंसान को भेजिए जिसे ये बात समझनी चाहिए, शेयर कीजिए, कमेंट में बताइए कि आप क्या मानते हैं, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["कर्म", "कर्मोंकाहिसाब", "बुढ़ापा", "जैसीकरनीवैसीभरनी", "जीवनकासच", "माँबाप", "सीख", "भावुक", "Reels"],
+  "hook": "जो आज बो रहे हो, कल वही काटोगे",
   "art_style": "indian_storybook",
-  "voice_style": "मज़ेदार, चुलबुली और हँसाने वाली आवाज़, जैसे कोई दोस्त शादी का मज़ेदार किस्सा सुना रहा हो",
-  "mood": "comedy",
+  "voice_style": "धीमी, गंभीर और भावुक आवाज़, जैसे कोई बुज़ुर्ग ज़िंदगी का सच समझा रहा हो",
+  "mood": "emotional",
   "scenes": [
     {
-      "narration": "शादी के पंडाल में सब सूट-बूट पहनकर शरीफ़ बने खड़े थे। हर कोई बोल रहा था, अरे हम तो बस थोड़ा सा ही खाएँगे। लेकिन सबकी आँखें सीधी बफ़े की तरफ़ थीं।",
-      "image_prompt": "Colorful full-frame vertical 9:16 comedy illustration of an Indian wedding hall with guests in fancy suits and sarees standing politely, all of them secretly staring at the buffet table with greedy funny eyes, decorated mandap and lights, exaggerated cartoon expressions, bright vivid colors"
+      "narration": "जवानी में एक आदमी को अपनी ताक़त पर बड़ा घमंड था। वो अपने बूढ़े माँ-बाप को रोज़ डाँटता था, और उनकी बात सुनना भी उसे बोझ लगता था। पीछे खड़ा उसका छोटा बेटा चुपचाप सब देख रहा था।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of a proud young Indian man scolding his elderly parents inside a village home, the old mother and father sitting with sad lowered eyes, a small boy standing quietly in the doorway watching, warm colors, emotional mood"
     },
     {
-      "narration": "जैसे ही बफ़े खुला, सबकी रफ़्तार बदल गई। चाचाजी प्लेट लेकर ऐसे दौड़े, जैसे ओलंपिक चल रहा हो। और एक आंटी तो पहले से पनीर पर क़ब्ज़ा कर चुकी थीं।",
-      "image_prompt": "Colorful full-frame vertical 9:16 comedy illustration of an Indian uncle running fast with an empty plate like a race, motion lines, an aunty already guarding a big bowl of paneer with a proud funny face, wedding buffet counters in the background, bright vivid colors"
+      "narration": "वो किसी ग़रीब का हक़ मार लेता था, किसी को ताने देता था, किसी का दिल तोड़ देता था। और सोचता था, कौन देख रहा है। लेकिन कर्म चुपचाप सब लिखता जाता है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of a arrogant Indian man pushing away a poor villager asking for his due, people around looking hurt, a glowing diary-like book of deeds faintly floating in the sky above, vivid colors, emotional mood"
     },
     {
-      "narration": "एक भाईसाहब ने प्लेट में पहाड़ बना लिया। पूरी, पनीर, नान, गुलाब जामुन, सब एक ही प्लेट में। पास खड़ा बच्चा बोला, अंकल, प्लेट में तो जगह ही नहीं है, आप खाओगे कहाँ?",
-      "image_prompt": "Colorful full-frame vertical 9:16 comedy illustration of an Indian man holding a plate piled high like a mountain with puri, paneer, naan and gulab jamun, a small cheeky boy beside him looking up with a funny questioning face, wedding buffet background, bright vivid colors"
+      "narration": "फिर बीस-तीस साल बीत गए। वही आदमी अब बूढ़ा हो चुका था। वो अकेला चारपाई पर बैठा था, और कोई उसे पानी तक नहीं पूछता था।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of a lonely old Indian man with white beard sitting on a rope cot in a dim courtyard, an empty glass beside him, nobody around, evening light, sad and quiet mood, vivid colors"
     },
     {
-      "narration": "रसगुल्ले के काउंटर पर आख़िरी रसगुल्ला बचा था। चार लोगों ने एक साथ हाथ बढ़ाया, सब रुक गए, और मुस्कुराकर बोले, पहले आप। फिर एक झटके में रसगुल्ला ग़ायब!",
-      "image_prompt": "Colorful full-frame vertical 9:16 comedy illustration of four different Indian wedding guests reaching with spoons toward the last rasgulla in a bowl at the same time, all freezing with fake polite smiles and sweating, funny tense faces, sweet counter with lights, bright vivid colors"
+      "narration": "उसका अपना बेटा, वही जो बचपन में सब देखता था, आज उसे वही बातें सुना रहा था। उस आदमी की आँखों से आँसू बह निकले। तब उसे याद आया, यही तो मैंने अपने माँ-बाप को दिया था।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of a grown Indian son scolding his old father who sits with tears rolling down his face, a faded flashback bubble showing the old man once scolding his own parents, emotional dramatic mood, vivid colors"
     },
     {
-      "narration": "आख़िर में सब पेट पकड़कर कुर्सियों पर पड़े थे। फिर भी कोई बोला, मैंने तो बस थोड़ा सा ही खाया है। अपने उस दोस्त को टैग कीजिए जो शादी में सबसे ज़्यादा खाता है, शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 comedy illustration of many full and stuffed Indian wedding guests slumped on chairs holding their round bellies, one man smiling innocently with a speech bubble, empty plates everywhere, funny happy mood, bright vivid colors"
+      "narration": "इसीलिए कहते हैं, जैसा बोओगे, वैसा ही काटोगे। आज अपने माँ-बाप की सेवा कीजिए, क्योंकि आपके बच्चे आपको देख रहे हैं। इसे शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of a loving Indian family at home, a young man gently touching the feet of his elderly parents while his small child watches with a smile, warm golden light, peaceful emotional mood, vivid colors"
     }
   ]
 }
