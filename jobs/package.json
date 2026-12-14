@@ -1,31 +1,31 @@
 {
-  "title": "जिस बहू को रुलाया, बुढ़ापे में वही बहू याद आई! कर्मों का हिसाब यहीं चुकता है",
-  "description": "जो सासू माँ बहू को रोज़ ताने देती है, बुढ़ापे में जब कोई नहीं आता, तब वही बहू सबसे पहले सेवा के लिए खड़ी मिलती है। कर्मों का हिसाब यहीं चुकता है, और सबक़ भी यहीं मिलता है। इसे उस इंसान को भेजिए जिसे ये बात समझनी चाहिए, शेयर कीजिए, कमेंट में अपनी राय बताइए, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["कर्म", "कर्मोंकाहिसाब", "सासबहू", "बुढ़ापा", "जैसीकरनीवैसीभरनी", "जीवनकासच", "रिश्ते", "भावुक", "Reels"],
-  "hook": "जिसे आज रुला रही हो, कल वही तुम्हारा सहारा बनेगी",
+  "title": "तीन बेटियाँ हुईं तो दादी बोली, मुझे तो बेटा चाहिए! फिर उन्हीं बेटियों ने दादी को रुला दिया",
+  "description": "एक माँ की तीन बेटियाँ हुईं और दादी हर दिन बेटे की रट लगाती रही। पर जब दादी बीमार पड़ी, तो उसके पास बैठने वाली वही तीनों पोतियाँ थीं। बेटियाँ बोझ नहीं, घर की रौनक होती हैं। इसे उस इंसान को भेजिए जिसे ये बात समझनी चाहिए, शेयर कीजिए, कमेंट में अपनी राय बताइए, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["बेटियाँ", "बेटीहैतोकलहै", "दादी", "माँ", "बेटाबेटीएकसमान", "भावुक", "रिश्ते", "परिवार", "Reels"],
+  "hook": "बेटा नहीं चाहिए था, दादी को तो बेटियाँ ही चाहिए थीं",
   "art_style": "indian_storybook",
-  "voice_style": "धीमी, गंभीर और भावुक आवाज़, जैसे कोई बुज़ुर्ग ज़िंदगी का सच समझा रहा हो",
+  "voice_style": "धीमी, भावुक और दिल को छू लेने वाली आवाज़, जैसे कोई अपनी माँ की कहानी सुना रहा हो",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "एक घर में सासू माँ अपनी बहू को रोज़ ताने देती थी। कभी खाने में कमी निकालती, कभी काम में। और बहू चुपचाप रसोई में खड़ी होकर आँसू पोंछ लेती थी।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of a stern Indian mother-in-law pointing and scolding inside a village home kitchen, a young daughter-in-law in a saree standing with lowered head wiping her tears, warm colors, emotional mood"
+      "narration": "एक घर में माँ ने तीसरी बेटी को जन्म दिया। दादी ने मुँह फेरकर कहा, फिर बेटी? मुझे तो बेटा चाहिए था। माँ ने चुपचाप बच्ची को सीने से लगा लिया।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of a tired young Indian mother in a saree holding her newborn baby girl close, while an elderly grandmother in a white saree turns her face away with a stern look, two small girls standing beside the bed, village home interior, warm colors, emotional mood"
     },
     {
-      "narration": "वही सास अपनी बेटी के घर जाकर शिकायत करती, मेरी बहू तो कुछ करती ही नहीं। जबकि सच ये था कि बहू सुबह से रात तक सबकी सेवा में लगी रहती थी।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of an Indian mother-in-law complaining to her married daughter on a veranda, while in the background the daughter-in-law is busy cooking, cleaning and serving the whole family, vivid colors, emotional mood"
+      "narration": "तीनों बेटियाँ बड़ी होने लगीं। दादी रोज़ ताने देती, पर बेटियाँ फिर भी रोज़ दादी के पैर दबातीं और चाय लाकर देतीं। माँ रात को अकेले आँसू पोंछ लेती थी।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of three young Indian sisters in frocks, one massaging the feet of a grumpy grandmother sitting on a cot, another bringing a cup of tea, the mother watching from the doorway wiping her tears, courtyard of an Indian village home, vivid colors, emotional mood"
     },
     {
-      "narration": "फिर सालों बीत गए। सासू माँ बीमार पड़ गई और बिस्तर पर अकेली रह गई। बेटी फ़ोन पर हाल पूछकर रख देती थी, पर कोई आकर उसके पास बैठता नहीं था।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of a frail old Indian woman lying alone on a bed in a dim room, a phone lying beside her pillow, medicine bottles on a table, nobody around, evening light, sad and quiet mood, vivid colors"
+      "narration": "फिर एक रात दादी बहुत बीमार पड़ गई। घर में कोई बेटा नहीं था। बड़ी बेटी दवा लाई, दूसरी ने सिर दबाया, और तीसरी रात भर दादी के पास बैठी रही।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of a night scene in an Indian home, a sick old grandmother lying on a bed, three young granddaughters caring for her, one giving medicine, one pressing her forehead, one sitting beside her holding her hand, soft lamp light, emotional caring mood, vivid colors"
     },
     {
-      "narration": "तभी दरवाज़ा खुला। वही बहू, जिसे उसने इतना रुलाया था, हाथ में दवा और गर्म खाना लेकर आई। सास की आँखों से आँसू बह निकले, और वो बोली, बहू, मुझे माफ़ कर दे।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of a kind Indian daughter-in-law entering the room with a plate of warm food and medicine, the old mother-in-law on the bed crying with folded hands asking forgiveness, emotional dramatic mood, vivid colors"
+      "narration": "सुबह दादी की आँख खुली तो तीनों पोतियाँ थककर उसके पास ही सो गई थीं। दादी की आँखों से आँसू बहने लगे। उसे समझ आ गया कि असली सहारा कौन है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of early morning golden sunlight in an Indian bedroom, an old grandmother waking up with tears in her eyes, three young granddaughters sleeping tiredly beside her bed, touching emotional mood, warm vivid colors"
     },
     {
-      "narration": "इसीलिए कहते हैं, बहू को बेटी की तरह रखिए, क्योंकि बुढ़ापे में वही काम आती है। जो आज बोओगे, वही कल काटोगे। इसे शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of a happy Indian family at home, an old mother-in-law hugging her daughter-in-law like her own daughter, warm golden light, peaceful emotional mood, vivid colors"
+      "narration": "दादी ने तीनों को सीने से लगाकर कहा, मुझे बेटा नहीं चाहिए था, मुझे तो तुम चाहिए थीं। बेटियाँ बोझ नहीं, घर की रौनक होती हैं। इसे शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of a happy Indian family, an old grandmother hugging her three granddaughters tightly with tears of joy, the mother smiling beside them, warm golden light, joyful emotional mood, vivid colors"
     }
   ]
 }
