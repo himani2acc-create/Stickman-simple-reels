@@ -1,35 +1,31 @@
 {
-  "title": "सास vs बहू: रिमोट की जंग! घर में असली बॉस कौन?",
-  "description": "शाम का सीरियल और एक ही रिमोट, और दो शक्तिशाली प्राणी, सास और बहू! देखिए इस घर में रिमोट की जंग कौन जीता। इसे उस सास या बहू को भेजिए जो रिमोट छोड़ती ही नहीं, शेयर कीजिए, कमेंट में बताइए आपके घर में रिमोट किसके पास रहता है, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["सासबहू", "सासबहूकॉमेडी", "रिमोटकीजंग", "घरघरकीकहानी", "मज़ेदार", "कॉमेडी", "सीरियल", "पकौड़े", "Reels"],
-  "hook": "सास vs बहू: रिमोट की जंग, घर में असली बॉस कौन?",
+  "title": "दादी का मूंग दाल का हलवा, और घी का डिब्बा कहाँ गया!",
+  "description": "दादी रोज़ शाम को मूंग दाल का हलवा बनाती है, पोता हर बार कहता है और घी डालो, और घी का डिब्बा देखते ही देखते ख़ाली हो जाता है! आख़िर में पोते ने ऐसी बात कही कि सब हँस भी पड़े और दिल भी भर आया। इसे अपनी दादी या नानी को भेजिए, शेयर कीजिए, कमेंट में बताइए आपकी दादी का सबसे स्वादिष्ट पकवान कौन सा था, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["दादी", "मूंगदालकाहलवा", "दादीकाप्यार", "हलवा", "घरकाखाना", "कॉमेडी", "भावुक", "परिवार", "Reels"],
+  "hook": "दादी का हलवा और ग़ायब होता घी का डिब्बा",
   "art_style": "indian_storybook",
-  "voice_style": "तीन अंदाज़ में एक ही आवाज़। नैरेटर के हिस्से में डॉक्यूमेंट्री वाला गंभीर, धीमा और भारी अंदाज़, जैसे जंगल के जानवरों का शो चल रहा हो। सास के संवाद में ऐंठी हुई, अकड़ वाली, ड्रामेबाज़ और ऊँचे सुर वाली आवाज़। बहू के संवाद में मीठी, धीमी, मुस्कुराती हुई आवाज़ जिसमें हल्का तंज हो। पूरी रील मज़ेदार और कॉमेडी अंदाज़ में",
+  "voice_style": "हँसी-मज़ाक वाला, गर्मजोशी भरा और थोड़ा भावुक अंदाज़, जैसे कोई घर की मज़ेदार कहानी सुना रहा हो। दादी के संवाद में प्यारी, धीमी और लाड़ भरी आवाज़। पोते के संवाद में शरारती और मासूम आवाज़। मम्मी के संवाद में हँसती हुई आवाज़। आख़िर के सीन में थोड़ी भावुक नरमी",
   "mood": "comedy",
   "scenes": [
     {
-      "narration": "ये है भारतीय घर। यहाँ दो शक्तिशाली प्राणी रहते हैं। सास और बहू। आज देखिए, एक रिमोट के लिए इनकी जंग। शाम के सीरियल का समय हो चुका है, और सास सोफ़े पर रिमोट पकड़े बैठी है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, an Indian mother-in-law in a bright saree sitting proudly on a sofa tightly holding a TV remote like a trophy, a young daughter-in-law in a salwar suit watching from the kitchen doorway, cozy Indian living room with an old TV, vivid colors"
+      "narration": "हर शाम दादी रसोई में मूंग दाल का हलवा बनाती है। पूरा घर उसकी ख़ुशबू से महक उठता है। दादी आवाज़ लगाती है, बेटा, आज मूंग दाल का हलवा बनाया है, चख के बता।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny warm comedy mood, a loving elderly Indian grandmother in a cotton saree stirring a big brass kadhai of golden moong dal halwa in a traditional Indian kitchen, steam rising, a small boy peeking in from the doorway with a happy face, vivid colors"
     },
     {
-      "narration": "बहू बोली, मम्मी जी, आज मेरा कुकिंग शो आएगा। सास अकड़कर बोली, अरे बहू, मेरा सीरियल है! आज उसमें बहू को घर से निकाला जाएगा! बहू मुस्कुराकर बोली, आप सीरियल में बड़ी सख़्त हैं मम्मी जी, पर असल में दिल की बहुत अच्छी हैं। नैरेटर बोला, ध्यान दीजिए। बहू ने तारीफ़ का जाल फेंक दिया है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a sweet smiling young Indian daughter-in-law folding hands and praising her proud stern mother-in-law who sits with arms crossed and chin up, a TV and a remote on the sofa between them, comic exaggerated expressions, vivid colors"
+      "narration": "पोता चम्मच भर के चखता है और गंभीर चेहरा बनाकर कहता है, दादी, हलवा तो बढ़िया है, पर इसमें थोड़ा और घी डालो। दादी मुस्कुराकर एक चम्मच घी और डाल देती है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a cheeky little Indian boy tasting halwa from a spoon with an exaggerated serious expert face, the grandmother smiling and pouring a spoon of ghee into the kadhai, a ghee tin on the kitchen shelf, vivid colors"
     },
     {
-      "narration": "अब सास ने चाल चली। माथा पकड़कर बोली, हाय, मेरा सिर! रिमोट मेरे पास ही रहने दे, इसी से आराम मिलता है। बहू बोली, अच्छा? मैं डॉक्टर बुला लेती हूँ, इंजेक्शन भी लगवा देती हूँ। सास झट से सीधी बैठ गई, अरे नहीं नहीं, अब ठीक हूँ! नैरेटर बोला, सास का नाटक पकड़ा गया।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, an Indian mother-in-law dramatically holding her head pretending to be sick, then suddenly sitting straight up in panic, a smiling daughter-in-law holding a toy stethoscope and a phone, comic exaggerated expressions, Indian living room, vivid colors"
+      "narration": "अगले दिन फिर वही बात। दादी, थोड़ा और घी। दादी फिर डालती है। तीसरे दिन फिर। और देखते ही देखते घी का डिब्बा ऐसे ख़ाली होने लगा, जैसे उसमें छेद हो गया हो।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a big steel ghee tin tilted upside down with only a last drop falling, the grandmother looking at it with wide surprised eyes, the little boy innocently whistling and looking away, Indian kitchen, comic exaggerated expressions, vivid colors"
     },
     {
-      "narration": "सास ने चुपके से रिमोट तकिये के नीचे छुपा लिया और ऐसे बैठ गई जैसे कुछ हुआ ही नहीं। पर बहू चुपके से दूसरे कमरे से दूसरा रिमोट ले आई। नैरेटर बोला, बहू के पास पहले से बैकअप तैयार था।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, an Indian mother-in-law sitting innocently on a sofa with a remote hidden under a cushion behind her, while the daughter-in-law tiptoes into the room holding a second remote behind her back with a sneaky smile, comic suspense, vivid colors"
+      "narration": "मम्मी ने ख़ाली डिब्बा देखा और माथे पर हाथ मारा। इतने में पोता चुपके से आकर बोला, मम्मी, दादी के हलवे में घी मैंने नहीं माँगा था, घी तो दादी की मोहब्बत ने डाला है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny touching comedy mood, a young Indian mother holding an empty ghee tin with a hand on her forehead, a sweet little boy whispering to her with a cute innocent smile, the grandmother humming in the background, Indian kitchen, vivid colors"
     },
     {
-      "narration": "बहू ने चैनल लगाया, और ये तो सास का ही सीरियल था! सास हैरान होकर बोली, तू मेरा सीरियल क्यों लगा रही है? बहू मीठे से बोली, क्योंकि मम्मी जी, आपके बिना मेरा कुकिंग शो भी अधूरा है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a shocked Indian mother-in-law with wide eyes and open mouth looking at a TV showing a dramatic family serial, the daughter-in-law smiling sweetly holding the second remote, comic surprise, Indian living room, vivid colors"
-    },
-    {
-      "narration": "फिर दोनों साथ बैठकर सीरियल देखने लगीं, एक ही प्लेट से पकौड़े खाते हुए। नैरेटर बोला, इस घर का राज़ यही है। लड़ाई रिमोट की होती है, पर बॉस हमेशा पकौड़ों की प्लेट होती है। मज़ा आया हो तो शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny happy comedy mood, an Indian mother-in-law and daughter-in-law sitting together on a sofa laughing and sharing one plate of golden pakoras, watching TV together, cups of chai on the table, warm cozy Indian living room, vivid colors"
+      "narration": "मम्मी हँस पड़ी, और दादी की आँखें भर आईं। फिर तीनों एक ही कटोरी से हलवा खाने बैठ गए। घी भले ही ख़त्म हो गया, पर प्यार का डिब्बा हमेशा भरा रहा। मज़ा आया हो तो शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, happy warm emotional mood, a grandmother, a young mother and a little boy sitting together on the floor of an Indian home sharing one bowl of golden moong dal halwa, laughing, grandmother with happy tears, warm golden light, vivid colors"
     }
   ]
 }
