@@ -1,31 +1,31 @@
 {
-  "title": "पापा का चश्मा माथे पर, और पूरा घर ढूँढने में लगा!",
-  "description": "हर सुबह पापा का चश्मा खो जाता है और पूरा घर उसे ढूँढने में लग जाता है! मम्मी, दादी और बच्चे सब परेशान, और चश्मा रहता है पापा के माथे पर। अगले दिन पापा ने ख़ुद को होशियार समझकर चश्मा छुपाया, और फिर जो हुआ वो देखकर हँसी रुकेगी नहीं। इसे उस इंसान को भेजिए जो रोज़ अपना चश्मा या फ़ोन ढूँढता है, शेयर कीजिए, कमेंट में बताइए आपके घर में रोज़ क्या खोता है, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["पापा", "पापाकाचश्मा", "घरघरकीकहानी", "मज़ेदार", "कॉमेडी", "परिवार", "भूलक्कड़", "हँसी", "Reels"],
-  "hook": "पापा का चश्मा माथे पर, और पूरा घर ढूँढने में लगा",
+  "title": "हमारे ज़माने में शर्म थी! तो ये आठ-दस बच्चे कैसे हुए?",
+  "description": "गाँव की चौपाल पर बुज़ुर्ग बोले, आजकल के बच्चों में शर्म नहीं बची, हमारे ज़माने में तो हम एक-दूसरे को देखते भी नहीं थे! तभी एक नन्हे बच्चे ने ऐसा सवाल पूछा कि पूरी चौपाल में ठहाके गूँज उठे। इसे उस इंसान को भेजिए जो हर बात पर कहता है हमारे ज़माने में ऐसा नहीं होता था, शेयर कीजिए, कमेंट में बताइए आपके घर के बुज़ुर्ग क्या कहते हैं, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["हमारेज़मानेमें", "गाँवकीचौपाल", "दादाजी", "पुरानाज़माना", "मज़ेदार", "कॉमेडी", "देसीकॉमेडी", "परिवार", "Reels"],
+  "hook": "हमारे ज़माने में शर्म थी! तो ये आठ-दस बच्चे कैसे हुए?",
   "art_style": "indian_storybook",
-  "voice_style": "हँसी-मज़ाक वाला, शरारती और मज़ेदार अंदाज़, जैसे कोई घर की मज़ेदार कहानी सुना रहा हो। पापा के संवाद में थोड़ी घबराई हुई, झुंझलाई हुई और ऊँचे सुर वाली आवाज़। बच्चे के संवाद में शरारती, खिलखिलाती और मासूम आवाज़। मम्मी और दादी के संवाद में हँसती हुई, प्यार भरी आवाज़। आख़िर के सीन में पापा की झेंप भरी और मीठी आवाज़",
+  "voice_style": "हँसी-मज़ाक वाला, देसी और चुटीला अंदाज़। बीच-बीच में नैरेटर के हिस्से में डॉक्यूमेंट्री वाला गंभीर, धीमा अंदाज़, जैसे जंगल के जानवरों का शो चल रहा हो, ताकि चुटकी और मज़ेदार लगे। बुज़ुर्ग के संवाद में अकड़ वाली, भारी और गर्व भरी आवाज़। बच्चे के संवाद में मासूम, शरारती और भोली आवाज़। दादी की हँसी में खिलखिलाती हुई आवाज़। पूरी रील साफ़-सुथरी और सबके देखने लायक",
   "mood": "comedy",
   "scenes": [
     {
-      "narration": "हर सुबह इस घर में एक ही शोर मचता है। पापा अख़बार हाथ में लिए चिल्लाते हैं, अरे मेरा चश्मा किसने देखा? चश्मा कहाँ गया? पूरा घर काम छोड़कर चश्मा ढूँढने में लग जाता है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a middle-aged Indian father in a kurta holding a newspaper and shouting in panic while looking around, spectacles pushed up on his forehead unnoticed, an Indian living room with a sofa and a tea cup, comic exaggerated expressions, vivid colors"
+      "narration": "ये है भारत का एक गाँव। यहाँ शाम को चौपाल लगती है, और बुज़ुर्गों का एक ही पसंदीदा विषय है। आजकल के बच्चे। नैरेटर बोला, देखिए, ये प्राणी अपने ज़माने की बड़ाई करने के लिए जाने जाते हैं।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a village chaupal under a big banyan tree in the evening, several proud elderly Indian men in white kurtas and turbans sitting on a charpai, one raising his finger while lecturing, village kids playing in the background, vivid colors"
     },
     {
-      "narration": "मम्मी सोफ़े के नीचे ढूँढती है। दादी तकिये उठा-उठाकर देखती है। छोटी बहन अलमारी खोल देती है। सब परेशान हैं, और पापा बीच में खड़े होकर कह रहे हैं, कल रात तक तो यहीं था!",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, an Indian mother searching under the sofa, a grandmother lifting cushions, a little girl opening a cupboard, the father standing in the middle with hands on his waist, messy comic search scene in an Indian home, vivid colors"
+      "narration": "एक बुज़ुर्ग अकड़कर बोले, आजकल के बच्चों में शर्म नहीं बची। हमारे ज़माने में तो हम एक-दूसरे की तरफ़ देखते भी नहीं थे! बाक़ी बुज़ुर्गों ने भी सिर हिलाया, सही बात है, सही बात है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a proud elderly Indian man with a big moustache and turban speaking dramatically with chest out, other old men nodding seriously around him, village chaupal, comic exaggerated expressions, vivid colors"
     },
     {
-      "narration": "तभी छोटा बेटा खिलखिलाकर हँसा और बोला, पापा, चश्मा तो आपके माथे पर है! पापा ने हाथ लगाया, और झेंपकर बोले, अरे हाँ, ये तो यहीं था। पूरा घर हँस पड़ा।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a little Indian boy laughing and pointing at his embarrassed father who is touching the spectacles on his forehead, mother and grandmother laughing, comic surprise, Indian living room, vivid colors"
+      "narration": "तभी एक छोटा बच्चा मासूम चेहरा बनाकर आगे आया और बोला, दादाजी, अगर आप देखते भी नहीं थे, तो आपके आठ-दस बच्चे कैसे हो गए? पूरी चौपाल एकदम शांत हो गई।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a cute innocent little Indian village boy in shorts stepping forward with a curious face and raised hand, the old men freezing in shock with wide eyes, village chaupal, comic suspense, vivid colors"
     },
     {
-      "narration": "अगले दिन पापा ने ख़ुद को होशियार समझा। उन्होंने चश्मा चुपके से तकिये के नीचे रख दिया, ताकि आज कोई शोर ना मचे। पर सुबह उठते ही वो फिर चिल्लाए, मेरा चश्मा कहाँ गया!",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, an Indian father proudly hiding his spectacles under a pillow on a bed at night with a clever smile, then the next scene bubble of him waking up and shouting in confusion, Indian bedroom, comic exaggerated expressions, vivid colors"
+      "narration": "बच्चा बोला, और दादाजी, सास और बहू एक ही साल में माँ बन जाती थीं, और चाचा और भतीजा एक ही कक्षा में पढ़ते थे! नैरेटर धीरे से बोला, इस सवाल का जवाब बुज़ुर्गों के पास नहीं है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a little boy counting on his fingers while the old men look embarrassed and scratch their heads, in the background a young uncle and his nephew sitting side by side in a village school classroom as classmates, comic exaggerated expressions, vivid colors"
     },
     {
-      "narration": "पूरा घर फिर से चश्मा ढूँढने लगा। आख़िर में पापा हँसकर बोले, चश्मा कभी नहीं खोता, मैं ही खो जाता हूँ। सब हँस पड़े, और मम्मी ने चाय का कप पापा को थमा दिया। मज़ा आया हो तो शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, happy funny warm mood, an Indian family with father, mother, grandmother and two kids laughing together in a living room, the father with spectacles finally on his nose holding a tea cup, warm golden light, vivid colors"
+      "narration": "बुज़ुर्ग झेंपकर इधर-उधर देखने लगे। एक दादी पल्लू में मुँह छुपाकर हँस पड़ी, और पूरी चौपाल में ठहाके गूँज उठे। नैरेटर बोला, शर्म तब भी थी, बस हिसाब थोड़ा गड़बड़ था। मज़ा आया हो तो शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, happy funny mood, the whole village chaupal bursting into laughter, embarrassed old men looking away, an elderly grandmother covering her smiling face with the end of her saree, the little boy grinning proudly, warm golden evening light, vivid colors"
     }
   ]
 }
