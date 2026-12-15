@@ -1,31 +1,31 @@
 {
-  "title": "दादी का मूंग दाल का हलवा, और घी का डिब्बा कहाँ गया!",
-  "description": "दादी रोज़ शाम को मूंग दाल का हलवा बनाती है, पोता हर बार कहता है और घी डालो, और घी का डिब्बा देखते ही देखते ख़ाली हो जाता है! आख़िर में पोते ने ऐसी बात कही कि सब हँस भी पड़े और दिल भी भर आया। इसे अपनी दादी या नानी को भेजिए, शेयर कीजिए, कमेंट में बताइए आपकी दादी का सबसे स्वादिष्ट पकवान कौन सा था, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["दादी", "मूंगदालकाहलवा", "दादीकाप्यार", "हलवा", "घरकाखाना", "कॉमेडी", "भावुक", "परिवार", "Reels"],
-  "hook": "दादी का हलवा और ग़ायब होता घी का डिब्बा",
+  "title": "पापा का चश्मा माथे पर, और पूरा घर ढूँढने में लगा!",
+  "description": "हर सुबह पापा का चश्मा खो जाता है और पूरा घर उसे ढूँढने में लग जाता है! मम्मी, दादी और बच्चे सब परेशान, और चश्मा रहता है पापा के माथे पर। अगले दिन पापा ने ख़ुद को होशियार समझकर चश्मा छुपाया, और फिर जो हुआ वो देखकर हँसी रुकेगी नहीं। इसे उस इंसान को भेजिए जो रोज़ अपना चश्मा या फ़ोन ढूँढता है, शेयर कीजिए, कमेंट में बताइए आपके घर में रोज़ क्या खोता है, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["पापा", "पापाकाचश्मा", "घरघरकीकहानी", "मज़ेदार", "कॉमेडी", "परिवार", "भूलक्कड़", "हँसी", "Reels"],
+  "hook": "पापा का चश्मा माथे पर, और पूरा घर ढूँढने में लगा",
   "art_style": "indian_storybook",
-  "voice_style": "हँसी-मज़ाक वाला, गर्मजोशी भरा और थोड़ा भावुक अंदाज़, जैसे कोई घर की मज़ेदार कहानी सुना रहा हो। दादी के संवाद में प्यारी, धीमी और लाड़ भरी आवाज़। पोते के संवाद में शरारती और मासूम आवाज़। मम्मी के संवाद में हँसती हुई आवाज़। आख़िर के सीन में थोड़ी भावुक नरमी",
+  "voice_style": "हँसी-मज़ाक वाला, शरारती और मज़ेदार अंदाज़, जैसे कोई घर की मज़ेदार कहानी सुना रहा हो। पापा के संवाद में थोड़ी घबराई हुई, झुंझलाई हुई और ऊँचे सुर वाली आवाज़। बच्चे के संवाद में शरारती, खिलखिलाती और मासूम आवाज़। मम्मी और दादी के संवाद में हँसती हुई, प्यार भरी आवाज़। आख़िर के सीन में पापा की झेंप भरी और मीठी आवाज़",
   "mood": "comedy",
   "scenes": [
     {
-      "narration": "हर शाम दादी रसोई में मूंग दाल का हलवा बनाती है। पूरा घर उसकी ख़ुशबू से महक उठता है। दादी आवाज़ लगाती है, बेटा, आज मूंग दाल का हलवा बनाया है, चख के बता।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny warm comedy mood, a loving elderly Indian grandmother in a cotton saree stirring a big brass kadhai of golden moong dal halwa in a traditional Indian kitchen, steam rising, a small boy peeking in from the doorway with a happy face, vivid colors"
+      "narration": "हर सुबह इस घर में एक ही शोर मचता है। पापा अख़बार हाथ में लिए चिल्लाते हैं, अरे मेरा चश्मा किसने देखा? चश्मा कहाँ गया? पूरा घर काम छोड़कर चश्मा ढूँढने में लग जाता है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a middle-aged Indian father in a kurta holding a newspaper and shouting in panic while looking around, spectacles pushed up on his forehead unnoticed, an Indian living room with a sofa and a tea cup, comic exaggerated expressions, vivid colors"
     },
     {
-      "narration": "पोता चम्मच भर के चखता है और गंभीर चेहरा बनाकर कहता है, दादी, हलवा तो बढ़िया है, पर इसमें थोड़ा और घी डालो। दादी मुस्कुराकर एक चम्मच घी और डाल देती है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a cheeky little Indian boy tasting halwa from a spoon with an exaggerated serious expert face, the grandmother smiling and pouring a spoon of ghee into the kadhai, a ghee tin on the kitchen shelf, vivid colors"
+      "narration": "मम्मी सोफ़े के नीचे ढूँढती है। दादी तकिये उठा-उठाकर देखती है। छोटी बहन अलमारी खोल देती है। सब परेशान हैं, और पापा बीच में खड़े होकर कह रहे हैं, कल रात तक तो यहीं था!",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, an Indian mother searching under the sofa, a grandmother lifting cushions, a little girl opening a cupboard, the father standing in the middle with hands on his waist, messy comic search scene in an Indian home, vivid colors"
     },
     {
-      "narration": "अगले दिन फिर वही बात। दादी, थोड़ा और घी। दादी फिर डालती है। तीसरे दिन फिर। और देखते ही देखते घी का डिब्बा ऐसे ख़ाली होने लगा, जैसे उसमें छेद हो गया हो।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a big steel ghee tin tilted upside down with only a last drop falling, the grandmother looking at it with wide surprised eyes, the little boy innocently whistling and looking away, Indian kitchen, comic exaggerated expressions, vivid colors"
+      "narration": "तभी छोटा बेटा खिलखिलाकर हँसा और बोला, पापा, चश्मा तो आपके माथे पर है! पापा ने हाथ लगाया, और झेंपकर बोले, अरे हाँ, ये तो यहीं था। पूरा घर हँस पड़ा।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a little Indian boy laughing and pointing at his embarrassed father who is touching the spectacles on his forehead, mother and grandmother laughing, comic surprise, Indian living room, vivid colors"
     },
     {
-      "narration": "मम्मी ने ख़ाली डिब्बा देखा और माथे पर हाथ मारा। इतने में पोता चुपके से आकर बोला, मम्मी, दादी के हलवे में घी मैंने नहीं माँगा था, घी तो दादी की मोहब्बत ने डाला है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny touching comedy mood, a young Indian mother holding an empty ghee tin with a hand on her forehead, a sweet little boy whispering to her with a cute innocent smile, the grandmother humming in the background, Indian kitchen, vivid colors"
+      "narration": "अगले दिन पापा ने ख़ुद को होशियार समझा। उन्होंने चश्मा चुपके से तकिये के नीचे रख दिया, ताकि आज कोई शोर ना मचे। पर सुबह उठते ही वो फिर चिल्लाए, मेरा चश्मा कहाँ गया!",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, an Indian father proudly hiding his spectacles under a pillow on a bed at night with a clever smile, then the next scene bubble of him waking up and shouting in confusion, Indian bedroom, comic exaggerated expressions, vivid colors"
     },
     {
-      "narration": "मम्मी हँस पड़ी, और दादी की आँखें भर आईं। फिर तीनों एक ही कटोरी से हलवा खाने बैठ गए। घी भले ही ख़त्म हो गया, पर प्यार का डिब्बा हमेशा भरा रहा। मज़ा आया हो तो शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, happy warm emotional mood, a grandmother, a young mother and a little boy sitting together on the floor of an Indian home sharing one bowl of golden moong dal halwa, laughing, grandmother with happy tears, warm golden light, vivid colors"
+      "narration": "पूरा घर फिर से चश्मा ढूँढने लगा। आख़िर में पापा हँसकर बोले, चश्मा कभी नहीं खोता, मैं ही खो जाता हूँ। सब हँस पड़े, और मम्मी ने चाय का कप पापा को थमा दिया। मज़ा आया हो तो शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, happy funny warm mood, an Indian family with father, mother, grandmother and two kids laughing together in a living room, the father with spectacles finally on his nose holding a tea cup, warm golden light, vivid colors"
     }
   ]
 }
