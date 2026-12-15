@@ -1,31 +1,35 @@
 {
-  "title": "तीन बेटियाँ हुईं तो दादी बोली, मुझे तो बेटा चाहिए! फिर उन्हीं बेटियों ने दादी को रुला दिया",
-  "description": "एक माँ की तीन बेटियाँ हुईं और दादी हर दिन बेटे की रट लगाती रही। पर जब दादी बीमार पड़ी, तो उसके पास बैठने वाली वही तीनों पोतियाँ थीं। बेटियाँ बोझ नहीं, घर की रौनक होती हैं। इसे उस इंसान को भेजिए जिसे ये बात समझनी चाहिए, शेयर कीजिए, कमेंट में अपनी राय बताइए, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["बेटियाँ", "बेटीहैतोकलहै", "दादी", "माँ", "बेटाबेटीएकसमान", "भावुक", "रिश्ते", "परिवार", "Reels"],
-  "hook": "बेटा नहीं चाहिए था, दादी को तो बेटियाँ ही चाहिए थीं",
+  "title": "सास vs बहू: रिमोट की जंग! घर में असली बॉस कौन?",
+  "description": "शाम का सीरियल और एक ही रिमोट, और दो शक्तिशाली प्राणी, सास और बहू! देखिए इस घर में रिमोट की जंग कौन जीता। इसे उस सास या बहू को भेजिए जो रिमोट छोड़ती ही नहीं, शेयर कीजिए, कमेंट में बताइए आपके घर में रिमोट किसके पास रहता है, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["सासबहू", "सासबहूकॉमेडी", "रिमोटकीजंग", "घरघरकीकहानी", "मज़ेदार", "कॉमेडी", "सीरियल", "पकौड़े", "Reels"],
+  "hook": "सास vs बहू: रिमोट की जंग, घर में असली बॉस कौन?",
   "art_style": "indian_storybook",
-  "voice_style": "धीमी, भावुक और दिल को छू लेने वाली आवाज़, जैसे कोई अपनी माँ की कहानी सुना रहा हो",
-  "mood": "emotional",
+  "voice_style": "तीन अंदाज़ में एक ही आवाज़। नैरेटर के हिस्से में डॉक्यूमेंट्री वाला गंभीर, धीमा और भारी अंदाज़, जैसे जंगल के जानवरों का शो चल रहा हो। सास के संवाद में ऐंठी हुई, अकड़ वाली, ड्रामेबाज़ और ऊँचे सुर वाली आवाज़। बहू के संवाद में मीठी, धीमी, मुस्कुराती हुई आवाज़ जिसमें हल्का तंज हो। पूरी रील मज़ेदार और कॉमेडी अंदाज़ में",
+  "mood": "comedy",
   "scenes": [
     {
-      "narration": "एक घर में माँ ने तीसरी बेटी को जन्म दिया। दादी ने मुँह फेरकर कहा, फिर बेटी? मुझे तो बेटा चाहिए था। माँ ने चुपचाप बच्ची को सीने से लगा लिया।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of a tired young Indian mother in a saree holding her newborn baby girl close, while an elderly grandmother in a white saree turns her face away with a stern look, two small girls standing beside the bed, village home interior, warm colors, emotional mood"
+      "narration": "ये है भारतीय घर। यहाँ दो शक्तिशाली प्राणी रहते हैं। सास और बहू। आज देखिए, एक रिमोट के लिए इनकी जंग। शाम के सीरियल का समय हो चुका है, और सास सोफ़े पर रिमोट पकड़े बैठी है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, an Indian mother-in-law in a bright saree sitting proudly on a sofa tightly holding a TV remote like a trophy, a young daughter-in-law in a salwar suit watching from the kitchen doorway, cozy Indian living room with an old TV, vivid colors"
     },
     {
-      "narration": "तीनों बेटियाँ बड़ी होने लगीं। दादी रोज़ ताने देती, पर बेटियाँ फिर भी रोज़ दादी के पैर दबातीं और चाय लाकर देतीं। माँ रात को अकेले आँसू पोंछ लेती थी।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of three young Indian sisters in frocks, one massaging the feet of a grumpy grandmother sitting on a cot, another bringing a cup of tea, the mother watching from the doorway wiping her tears, courtyard of an Indian village home, vivid colors, emotional mood"
+      "narration": "बहू बोली, मम्मी जी, आज मेरा कुकिंग शो आएगा। सास अकड़कर बोली, अरे बहू, मेरा सीरियल है! आज उसमें बहू को घर से निकाला जाएगा! बहू मुस्कुराकर बोली, आप सीरियल में बड़ी सख़्त हैं मम्मी जी, पर असल में दिल की बहुत अच्छी हैं। नैरेटर बोला, ध्यान दीजिए। बहू ने तारीफ़ का जाल फेंक दिया है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a sweet smiling young Indian daughter-in-law folding hands and praising her proud stern mother-in-law who sits with arms crossed and chin up, a TV and a remote on the sofa between them, comic exaggerated expressions, vivid colors"
     },
     {
-      "narration": "फिर एक रात दादी बहुत बीमार पड़ गई। घर में कोई बेटा नहीं था। बड़ी बेटी दवा लाई, दूसरी ने सिर दबाया, और तीसरी रात भर दादी के पास बैठी रही।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of a night scene in an Indian home, a sick old grandmother lying on a bed, three young granddaughters caring for her, one giving medicine, one pressing her forehead, one sitting beside her holding her hand, soft lamp light, emotional caring mood, vivid colors"
+      "narration": "अब सास ने चाल चली। माथा पकड़कर बोली, हाय, मेरा सिर! रिमोट मेरे पास ही रहने दे, इसी से आराम मिलता है। बहू बोली, अच्छा? मैं डॉक्टर बुला लेती हूँ, इंजेक्शन भी लगवा देती हूँ। सास झट से सीधी बैठ गई, अरे नहीं नहीं, अब ठीक हूँ! नैरेटर बोला, सास का नाटक पकड़ा गया।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, an Indian mother-in-law dramatically holding her head pretending to be sick, then suddenly sitting straight up in panic, a smiling daughter-in-law holding a toy stethoscope and a phone, comic exaggerated expressions, Indian living room, vivid colors"
     },
     {
-      "narration": "सुबह दादी की आँख खुली तो तीनों पोतियाँ थककर उसके पास ही सो गई थीं। दादी की आँखों से आँसू बहने लगे। उसे समझ आ गया कि असली सहारा कौन है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of early morning golden sunlight in an Indian bedroom, an old grandmother waking up with tears in her eyes, three young granddaughters sleeping tiredly beside her bed, touching emotional mood, warm vivid colors"
+      "narration": "सास ने चुपके से रिमोट तकिये के नीचे छुपा लिया और ऐसे बैठ गई जैसे कुछ हुआ ही नहीं। पर बहू चुपके से दूसरे कमरे से दूसरा रिमोट ले आई। नैरेटर बोला, बहू के पास पहले से बैकअप तैयार था।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, an Indian mother-in-law sitting innocently on a sofa with a remote hidden under a cushion behind her, while the daughter-in-law tiptoes into the room holding a second remote behind her back with a sneaky smile, comic suspense, vivid colors"
     },
     {
-      "narration": "दादी ने तीनों को सीने से लगाकर कहा, मुझे बेटा नहीं चाहिए था, मुझे तो तुम चाहिए थीं। बेटियाँ बोझ नहीं, घर की रौनक होती हैं। इसे शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style of a happy Indian family, an old grandmother hugging her three granddaughters tightly with tears of joy, the mother smiling beside them, warm golden light, joyful emotional mood, vivid colors"
+      "narration": "बहू ने चैनल लगाया, और ये तो सास का ही सीरियल था! सास हैरान होकर बोली, तू मेरा सीरियल क्यों लगा रही है? बहू मीठे से बोली, क्योंकि मम्मी जी, आपके बिना मेरा कुकिंग शो भी अधूरा है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a shocked Indian mother-in-law with wide eyes and open mouth looking at a TV showing a dramatic family serial, the daughter-in-law smiling sweetly holding the second remote, comic surprise, Indian living room, vivid colors"
+    },
+    {
+      "narration": "फिर दोनों साथ बैठकर सीरियल देखने लगीं, एक ही प्लेट से पकौड़े खाते हुए। नैरेटर बोला, इस घर का राज़ यही है। लड़ाई रिमोट की होती है, पर बॉस हमेशा पकौड़ों की प्लेट होती है। मज़ा आया हो तो शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny happy comedy mood, an Indian mother-in-law and daughter-in-law sitting together on a sofa laughing and sharing one plate of golden pakoras, watching TV together, cups of chai on the table, warm cozy Indian living room, vivid colors"
     }
   ]
 }
