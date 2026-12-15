@@ -1,31 +1,31 @@
 {
-  "title": "हमारे ज़माने में शर्म थी! तो ये आठ-दस बच्चे कैसे हुए?",
-  "description": "गाँव की चौपाल पर बुज़ुर्ग बोले, आजकल के बच्चों में शर्म नहीं बची, हमारे ज़माने में तो हम एक-दूसरे को देखते भी नहीं थे! तभी एक नन्हे बच्चे ने ऐसा सवाल पूछा कि पूरी चौपाल में ठहाके गूँज उठे। इसे उस इंसान को भेजिए जो हर बात पर कहता है हमारे ज़माने में ऐसा नहीं होता था, शेयर कीजिए, कमेंट में बताइए आपके घर के बुज़ुर्ग क्या कहते हैं, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["हमारेज़मानेमें", "गाँवकीचौपाल", "दादाजी", "पुरानाज़माना", "मज़ेदार", "कॉमेडी", "देसीकॉमेडी", "परिवार", "Reels"],
-  "hook": "हमारे ज़माने में शर्म थी! तो ये आठ-दस बच्चे कैसे हुए?",
+  "title": "मुझे किसी से कुछ लेना-देना नहीं! पर पूरे गाँव की ख़बर इन्हीं के पास है",
+  "description": "उसकी बहू आठ बजे उठती है, उसकी बहू देर रात तक जागती है, उसकी बहू आज घूमने गई थी, और फिर आख़िर में वही बात, हमें तो किसी से कोई लेना-देना नहीं! गाँव की ख़बरी चाची की ये कहानी देखकर हँसी रुकेगी नहीं। इसे उस इंसान को भेजिए जो दिन भर दूसरों की बातें करता है और कहता है मुझे किसी से मतलब नहीं, शेयर कीजिए, कमेंट में बताइए आपके मोहल्ले की ख़बरी चाची कौन है, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["ख़बरीचाची", "गाँवकीचौपाल", "सासबहू", "देसीकॉमेडी", "मज़ेदार", "कॉमेडी", "मोहल्लेकीबातें", "परिवार", "Reels"],
+  "hook": "मुझे किसी से कुछ लेना-देना नहीं! पर पूरे गाँव की ख़बर इन्हीं के पास है",
   "art_style": "indian_storybook",
-  "voice_style": "हँसी-मज़ाक वाला, देसी और चुटीला अंदाज़। बीच-बीच में नैरेटर के हिस्से में डॉक्यूमेंट्री वाला गंभीर, धीमा अंदाज़, जैसे जंगल के जानवरों का शो चल रहा हो, ताकि चुटकी और मज़ेदार लगे। बुज़ुर्ग के संवाद में अकड़ वाली, भारी और गर्व भरी आवाज़। बच्चे के संवाद में मासूम, शरारती और भोली आवाज़। दादी की हँसी में खिलखिलाती हुई आवाज़। पूरी रील साफ़-सुथरी और सबके देखने लायक",
+  "voice_style": "हँसी-मज़ाक वाला, देसी और चुटीला अंदाज़। नैरेटर के हिस्से में डॉक्यूमेंट्री वाला गंभीर, धीमा और भारी अंदाज़, जैसे जंगल के जानवरों का शो चल रहा हो, ताकि चुटकी और मज़ेदार लगे। चाची के संवाद में चटखारे लेती, तेज़, ऊँचे सुर वाली और ड्रामेबाज़ आवाज़। दूसरी चाची के संवाद में हाँ में हाँ मिलाती, चहकती हुई आवाज़। बहू के संवाद में मीठी, धीमी और मुस्कुराती हुई आवाज़ जिसमें हल्का तंज हो। पूरी रील साफ़-सुथरी और सबके देखने लायक",
   "mood": "comedy",
   "scenes": [
     {
-      "narration": "ये है भारत का एक गाँव। यहाँ शाम को चौपाल लगती है, और बुज़ुर्गों का एक ही पसंदीदा विषय है। आजकल के बच्चे। नैरेटर बोला, देखिए, ये प्राणी अपने ज़माने की बड़ाई करने के लिए जाने जाते हैं।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a village chaupal under a big banyan tree in the evening, several proud elderly Indian men in white kurtas and turbans sitting on a charpai, one raising his finger while lecturing, village kids playing in the background, vivid colors"
+      "narration": "ये है गाँव का चबूतरा। यहाँ रोज़ दोपहर को औरतों की मंडली जमती है। नैरेटर बोला, ये हैं गाँव की ख़बरी चाची। इनका दावा है कि इन्हें किसी से कोई मतलब नहीं है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a group of Indian village women in colorful sarees sitting together on a village platform under a neem tree in the afternoon, one older aunty in the center with a big expressive face leaning forward to gossip, vivid colors"
     },
     {
-      "narration": "एक बुज़ुर्ग अकड़कर बोले, आजकल के बच्चों में शर्म नहीं बची। हमारे ज़माने में तो हम एक-दूसरे की तरफ़ देखते भी नहीं थे! बाक़ी बुज़ुर्गों ने भी सिर हिलाया, सही बात है, सही बात है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a proud elderly Indian man with a big moustache and turban speaking dramatically with chest out, other old men nodding seriously around him, village chaupal, comic exaggerated expressions, vivid colors"
+      "narration": "चाची शुरू हो गई। अरे सुना तुमने? उसकी बहू आठ बजे उठती है! और रात को देर तक जागती रहती है! दूसरी चाची आँखें फैलाकर बोली, हाय राम, सच में?",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, an older village aunty whispering excitedly with wide eyes and hand gestures while another aunty gasps with her hand on her cheek, other women leaning in curiously, village platform, comic exaggerated expressions, vivid colors"
     },
     {
-      "narration": "तभी एक छोटा बच्चा मासूम चेहरा बनाकर आगे आया और बोला, दादाजी, अगर आप देखते भी नहीं थे, तो आपके आठ-दस बच्चे कैसे हो गए? पूरी चौपाल एकदम शांत हो गई।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a cute innocent little Indian village boy in shorts stepping forward with a curious face and raised hand, the old men freezing in shock with wide eyes, village chaupal, comic suspense, vivid colors"
+      "narration": "चाची ने आगे बताया, आज तो वो लोअर और टी-शर्ट पहनकर घूमने भी गई थी! फिर दोनों ने एक साथ सिर हिलाकर कहा, हमें क्या लेना-देना, हम तो किसी से बात ही नहीं करते! नैरेटर बोला, ध्यान दीजिए, ये बात आज चौथी बार कही गई है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, two Indian village aunties sitting side by side nodding their heads together with a very innocent face and hands raised as if saying we have nothing to do with anyone, behind them a young modern daughter-in-law in a track pant and t-shirt walking past in the distance, comic irony, vivid colors"
     },
     {
-      "narration": "बच्चा बोला, और दादाजी, सास और बहू एक ही साल में माँ बन जाती थीं, और चाचा और भतीजा एक ही कक्षा में पढ़ते थे! नैरेटर धीरे से बोला, इस सवाल का जवाब बुज़ुर्गों के पास नहीं है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a little boy counting on his fingers while the old men look embarrassed and scratch their heads, in the background a young uncle and his nephew sitting side by side in a village school classroom as classmates, comic exaggerated expressions, vivid colors"
+      "narration": "तभी पीछे से चाची की अपनी बहू आई और मीठी आवाज़ में बोली, माँजी, खाना तैयार है। और जिनकी बातें आप कर रही थीं, वो अभी पीछे खड़ी सब सुन रही हैं। चाची के चेहरे का रंग उड़ गया।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a sweet smiling young Indian daughter-in-law in a saree standing behind the gossiping aunty with a tiffin in hand, the aunty turning back in shock with wide eyes and open mouth, another young woman standing in the background with folded arms, comic surprise, vivid colors"
     },
     {
-      "narration": "बुज़ुर्ग झेंपकर इधर-उधर देखने लगे। एक दादी पल्लू में मुँह छुपाकर हँस पड़ी, और पूरी चौपाल में ठहाके गूँज उठे। नैरेटर बोला, शर्म तब भी थी, बस हिसाब थोड़ा गड़बड़ था। मज़ा आया हो तो शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, happy funny mood, the whole village chaupal bursting into laughter, embarrassed old men looking away, an elderly grandmother covering her smiling face with the end of her saree, the little boy grinning proudly, warm golden evening light, vivid colors"
+      "narration": "चाची झेंपकर बोली, अरे हम तो बस ऐसे ही... चबूतरे पर सब औरतें हँस पड़ीं। नैरेटर बोला, मतलब किसी से नहीं, पर ख़बर सबकी। मज़ा आया हो तो शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, happy funny mood, all the village women on the platform laughing together, the embarrassed gossiping aunty scratching her head with a sheepish smile, the daughter-in-law smiling sweetly, warm golden afternoon light, vivid colors"
     }
   ]
 }
