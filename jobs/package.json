@@ -1,31 +1,31 @@
 {
-  "title": "दुनिया चाँद पर पहुँच गई, पर इनकी सुई अब भी बहू के पल्लू पर अटकी है!",
-  "description": "दुनिया कहाँ से कहाँ पहुँच गई, पर गाँव की कुछ चाचियाँ आज भी इसी में अटकी हैं कि इसकी बहू ने पल्लू नहीं किया, उसकी बहू पैंट-शर्ट पहनती है, वो सुबह आठ बजे उठती है। हँसिए, और बताइए कि आपके गाँव में भी ऐसी कोई चाची है क्या। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["सासबहू", "गाँवकीचाची", "कॉमेडी", "मज़ेदार", "बहू", "पल्लू", "गाँव", "परिवार", "Reels"],
-  "hook": "दुनिया चाँद पर पहुँच गई, पर इनकी सुई अब भी बहू के पल्लू पर अटकी है!",
+  "title": "पहले कहते थे मूल से ज़्यादा ब्याज प्यारा! अब दादा-दादी को न बेटा प्यारा, न पोता, बस अपनी आज़ादी प्यारी!",
+  "description": "पुराने ज़माने में कहते थे कि मूल से ज़्यादा ब्याज प्यारा होता है, यानी बेटे से ज़्यादा पोता। पर आज के कुछ दादा-दादी को न बेटे से मतलब है, न पोते से, उन्हें बस अपनी आज़ादी प्यारी है। हँसिए, और बताइए कि आपके घर में भी ऐसे कोई दादा-दादी हैं क्या। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["मूलऔरब्याज", "दादादादी", "पोता", "कॉमेडी", "मज़ेदार", "आज़ादी", "परिवार", "ज़मानाबदल गया", "Reels"],
+  "hook": "पहले मूल से ज़्यादा ब्याज प्यारा था! अब दादा-दादी को बस अपनी आज़ादी प्यारी है!",
   "art_style": "indian_storybook",
-  "voice_style": "तीन अंदाज़ में: गंभीर डॉक्यूमेंट्री नैरेटर जो बीच-बीच में चुटीले इशारे देता है, चटकारे लेकर बोलने वाली गाँव की चाची, और मासूम सवाल पूछती छोटी बच्ची। पूरी रील हल्की-फुल्की और हँसाने वाली",
+  "voice_style": "दो अंदाज़ में: व्यंग्य करने वाला चुटीला डॉक्यूमेंट्री नैरेटर, और दादा-दादी के संवाद में मस्तमौला, बेफ़िक्र अंदाज़। पूरी रील हल्की-फुल्की, हँसाने वाली और मीठा व्यंग्य लिए हुए",
   "mood": "comedy",
   "scenes": [
     {
-      "narration": "नैरेटर: ये है इक्कीसवीं सदी का भारत। जहाँ दुनिया चाँद पर पहुँच चुकी है, और गाँव के चबूतरे पर टीवी में यही ख़बर चल रही है। लेकिन ज़रा ग़ौर से देखिए, चबूतरे पर बैठी इन चाचियों का ध्यान ख़बर पर है ही नहीं।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, comedy mood, a village platform under a neem tree where a group of Indian village aunties in colorful sarees sit with tea, a small TV showing the moon landing news, the aunties looking sideways with curious eyes, vivid colors"
+      "narration": "नैरेटर: पुराने ज़माने में एक कहावत चलती थी, कि मूल से ज़्यादा ब्याज प्यारा होता है। यानी बेटे से ज़्यादा पोता। उस ज़माने की दादी पोते को गोद में लिए बैठी है, और पूरा घर उसी के पीछे दौड़ रहा है। दादी: अरे, मूल से ज़्यादा तो ब्याज प्यारा होता है!",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, comedy heartwarming mood, an old-fashioned Indian grandmother in a cotton saree holding a smiling toddler grandson in her lap, grandfather carrying a toy, the whole family in a village courtyard running around the child with joy, vivid colors"
     },
     {
-      "narration": "चाची: अरे सुनो, उस शर्मा की बहू ने आज भी पल्लू नहीं किया! और वो वर्मा की बहू तो पैंट-शर्ट पहनती है! और तीसरी वाली तो सुबह आठ बजे उठती है, आठ बजे! नैरेटर: दुनिया आगे निकल गई, पर इनकी सुई यहीं अटकी है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, comedy mood, village aunties leaning close whispering and gossiping dramatically with wide eyes and hand gestures, one aunty counting on her fingers, exaggerated funny expressions, vivid colors"
+      "narration": "नैरेटर: अब आते हैं आज के ज़माने में। ये हैं आज के दादा-दादी। रंगीन कपड़े, आँखों पर चश्मा, हाथ में बैग। सुबह की सैर, फिर किटी पार्टी, फिर दोस्तों के साथ चाय। कैलेंडर इतना भरा है कि साँस लेने की फ़ुर्सत नहीं।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, comedy mood, stylish modern Indian grandparents in bright colorful clothes with sunglasses and handbags, grandmother checking a packed schedule on a mobile phone, grandfather in sports shoes ready for a morning walk, cheerful and carefree, vivid colors"
     },
     {
-      "narration": "नैरेटर: उधर वही बहुएँ अपने-अपने काम में लगी हैं। कोई बच्चों को पढ़ा रही है, कोई दफ़्तर जा रही है, कोई खेत सँभाल रही है। उन्हें इस पूरी चर्चा की ख़बर तक नहीं है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, comedy mood, three young Indian daughters-in-law busy with their lives, one teaching children, one in pant-shirt with a bag heading to office, one working in a green field, all smiling and confident, vivid colors"
+      "narration": "तभी छोटा पोता दौड़ता हुआ आया, दादी, मेरे साथ खेलो ना! दादी बोली, बेटा, अभी टाइम नहीं है, ये मेरी आज़ादी का टाइम है। बेटे ने कुछ कहना चाहा, तो दादा बोले, हमने अपनी ज़िंदगी जी ली, अब हम अपनी जिएँगे। नैरेटर: न बेटे से मतलब, न पोते से मतलब।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, comedy mood, a cute small Indian boy running with a toy car calling his grandmother, grandmother in a colorful saree waving her hand and heading out with a handbag, grandfather with a funny proud expression, the father standing puzzled, vivid colors"
     },
     {
-      "narration": "तभी एक छोटी बच्ची आई और बोली, दादी, ये पल्लू से होता क्या है? चाचियाँ एक-दूसरे का मुँह देखने लगीं। एक बोली, वो... बस... रिवाज़ है। बच्ची बोली, तो रिवाज़ से रोटी भी बनती है क्या?",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, comedy mood, a cute small Indian girl in a frock asking a question with a finger raised, village aunties looking at each other speechless with funny embarrassed faces, vivid colors"
+      "narration": "नैरेटर: और इधर, पोता अपने खिलौनों के साथ अकेला बैठा है। खिड़की से देखता है कि बाहर दादा-दादी दोस्तों के साथ ठहाके लगा रहे हैं। मासूम सा मुँह बनाकर सोचता है, क्या मैं ब्याज नहीं हूँ?",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, comedy mood, a little Indian boy sitting alone among his toys looking out of a window with a funny sad face, outside the window grandparents laughing with their friends in a garden, exaggerated cute expression, vivid colors"
     },
     {
-      "narration": "पूरा चबूतरा हँस पड़ा, और चाचियाँ भी। नैरेटर: बात छोटी सी है। कपड़े नहीं, नीयत देखिए। बहू जैसी भी हो, किसी की बेटी है। अगर आपके गाँव में भी ऐसी कोई चाची है, तो उसे ये रील भेजिए। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, comedy heartwarming mood, the whole village platform laughing together, aunties and young daughters-in-law sitting side by side sharing tea and snacks, the little girl in the middle, golden evening light, vivid colors"
+      "narration": "नैरेटर: तो पहले मूल से ज़्यादा ब्याज प्यारा था, और अब न मूल प्यारा है, न ब्याज, बस अपनी आज़ादी प्यारी है। हँसिए, पर थोड़ा सोचिए भी, बच्चे को दादा-दादी की गोद भी चाहिए। अगर आपके घर में भी ऐसे कोई दादा-दादी हैं, तो उन्हें ये रील भेजिए। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, comedy heartwarming mood, grandparents laughing and hugging their grandson in the living room after coming home, the father and mother smiling beside them, warm golden evening light, vivid colors"
     }
   ]
 }
