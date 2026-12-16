@@ -1,31 +1,31 @@
 {
-  "title": "माँ की दी हुई आख़िरी रोटी, जो आज तक याद है",
-  "description": "घर में बस एक ही रोटी बची थी, और माँ ने कहा, मुझे भूख नहीं है। बड़े होकर समझ आया कि उस दिन माँ का पेट खाली था। इसे अपनी माँ को भेजिए, उन्हें फ़ोन कीजिए, शेयर कीजिए, कमेंट में बताइए माँ की कौन सी बात आपको सबसे ज़्यादा याद आती है, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["माँ", "माँकाप्यार", "माँकीरोटी", "भावुक", "दिलछूनेवाली", "कहानी", "परिवार", "ज़िंदगीकीसीख", "Reels"],
-  "hook": "माँ की दी हुई आख़िरी रोटी, जो आज तक याद है",
+  "title": "दुनिया चाँद पर पहुँच गई, पर इनकी सुई अब भी बहू के पल्लू पर अटकी है!",
+  "description": "दुनिया कहाँ से कहाँ पहुँच गई, पर गाँव की कुछ चाचियाँ आज भी इसी में अटकी हैं कि इसकी बहू ने पल्लू नहीं किया, उसकी बहू पैंट-शर्ट पहनती है, वो सुबह आठ बजे उठती है। हँसिए, और बताइए कि आपके गाँव में भी ऐसी कोई चाची है क्या। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["सासबहू", "गाँवकीचाची", "कॉमेडी", "मज़ेदार", "बहू", "पल्लू", "गाँव", "परिवार", "Reels"],
+  "hook": "दुनिया चाँद पर पहुँच गई, पर इनकी सुई अब भी बहू के पल्लू पर अटकी है!",
   "art_style": "indian_storybook",
-  "voice_style": "धीमा, भावुक और अपनापन भरा अंदाज़, जैसे कोई अपनी माँ की पुरानी याद सुना रहा हो। आख़िरी हिस्से में आवाज़ थोड़ी भर्राई हुई और गहरी",
-  "mood": "emotional",
+  "voice_style": "तीन अंदाज़ में: गंभीर डॉक्यूमेंट्री नैरेटर जो बीच-बीच में चुटीले इशारे देता है, चटकारे लेकर बोलने वाली गाँव की चाची, और मासूम सवाल पूछती छोटी बच्ची। पूरी रील हल्की-फुल्की और हँसाने वाली",
+  "mood": "comedy",
   "scenes": [
     {
-      "narration": "एक छोटा बच्चा स्कूल से भूखा लौटा। माँ चूल्हे पर रोटी सेंक रही थी। बच्चा बोला, माँ, बहुत भूख लगी है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional warm mood, a small Indian schoolboy with a school bag running into a humble village kitchen, his mother in a simple saree sitting by a clay chulha making roti, soft warm light from the fire, vivid colors"
+      "narration": "नैरेटर: ये है इक्कीसवीं सदी का भारत। जहाँ दुनिया चाँद पर पहुँच चुकी है, और गाँव के चबूतरे पर टीवी में यही ख़बर चल रही है। लेकिन ज़रा ग़ौर से देखिए, चबूतरे पर बैठी इन चाचियों का ध्यान ख़बर पर है ही नहीं।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, comedy mood, a village platform under a neem tree where a group of Indian village aunties in colorful sarees sit with tea, a small TV showing the moon landing news, the aunties looking sideways with curious eyes, vivid colors"
     },
     {
-      "narration": "घर में बस एक ही रोटी बची थी। माँ ने वो रोटी बच्चे की थाली में रख दी और बोली, तू खा ले बेटा, मुझे तो भूख ही नहीं है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, an Indian mother gently placing the last single roti on a steel plate in front of her little son in a humble kitchen, an almost empty dough container beside her, her face tender and smiling, vivid colors"
+      "narration": "चाची: अरे सुनो, उस शर्मा की बहू ने आज भी पल्लू नहीं किया! और वो वर्मा की बहू तो पैंट-शर्ट पहनती है! और तीसरी वाली तो सुबह आठ बजे उठती है, आठ बजे! नैरेटर: दुनिया आगे निकल गई, पर इनकी सुई यहीं अटकी है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, comedy mood, village aunties leaning close whispering and gossiping dramatically with wide eyes and hand gestures, one aunty counting on her fingers, exaggerated funny expressions, vivid colors"
     },
     {
-      "narration": "बच्चे ने मज़े से रोटी खाई। माँ दूर बैठकर मुस्कुराती रही, और उसका अपना पेट खाली था। बच्चे को तब ये बात समझ ही नहीं आई।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a happy little boy eating roti from a steel plate, his mother sitting a little away smiling lovingly while holding her own empty stomach slightly, warm golden light, vivid colors"
+      "narration": "नैरेटर: उधर वही बहुएँ अपने-अपने काम में लगी हैं। कोई बच्चों को पढ़ा रही है, कोई दफ़्तर जा रही है, कोई खेत सँभाल रही है। उन्हें इस पूरी चर्चा की ख़बर तक नहीं है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, comedy mood, three young Indian daughters-in-law busy with their lives, one teaching children, one in pant-shirt with a bag heading to office, one working in a green field, all smiling and confident, vivid colors"
     },
     {
-      "narration": "सालों बाद वही बच्चा बड़ा अफ़सर बन गया। सामने महँगी थाली सजी थी, पर उसे बस वही एक रोटी याद आई। उसकी आँखें भर आईं।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a grown Indian man in a smart shirt and tie sitting alone at a fancy restaurant table with an expensive plate of food, tears in his eyes, a faint memory bubble of a single roti above him, vivid colors"
+      "narration": "तभी एक छोटी बच्ची आई और बोली, दादी, ये पल्लू से होता क्या है? चाचियाँ एक-दूसरे का मुँह देखने लगीं। एक बोली, वो... बस... रिवाज़ है। बच्ची बोली, तो रिवाज़ से रोटी भी बनती है क्या?",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, comedy mood, a cute small Indian girl in a frock asking a question with a finger raised, village aunties looking at each other speechless with funny embarrassed faces, vivid colors"
     },
     {
-      "narration": "उसने उसी वक़्त माँ को फ़ोन लगाया और बोला, माँ, आज मुझे भूख लगी है, पर तेरे हाथ की रोटी की। अगर आपकी माँ आपके पास हैं, तो आज उन्हें फ़ोन ज़रूर कीजिए। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heartwarming mood, a grown Indian man holding a phone to his ear with tearful smile, on the other side an elderly Indian mother in a simple saree smiling in her village home doorway holding a phone, soft golden evening light, vivid colors"
+      "narration": "पूरा चबूतरा हँस पड़ा, और चाचियाँ भी। नैरेटर: बात छोटी सी है। कपड़े नहीं, नीयत देखिए। बहू जैसी भी हो, किसी की बेटी है। अगर आपके गाँव में भी ऐसी कोई चाची है, तो उसे ये रील भेजिए। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, comedy heartwarming mood, the whole village platform laughing together, aunties and young daughters-in-law sitting side by side sharing tea and snacks, the little girl in the middle, golden evening light, vivid colors"
     }
   ]
 }
