@@ -1,27 +1,31 @@
 {
-  "title": "पाँच बजे उठो तो बुराई, दस बजे उठो तो बुराई! तो फिर आराम से ही उठो!",
-  "description": "गाँव में पाँच बजे उठने वाली बहू की भी बुराई होती है और दस बजे उठने वाली बहू की भी! दोनों बहुएँ जब आमने-सामने मिलीं, तो जो बात निकली, उसे सुनकर हँसी रुकेगी नहीं। इसे उस बहू को भेजिए जो रोज़ सबकी बातें सुनती है, शेयर कीजिए, कमेंट में बताइए आप कितने बजे उठती हैं, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["बहू", "सासबहू", "गाँवकीबातें", "देसीकॉमेडी", "मज़ेदार", "कॉमेडी", "लोगकहेंगे", "परिवार", "Reels"],
-  "hook": "पाँच बजे उठो तो बुराई, दस बजे उठो तो बुराई! तो फिर आराम से ही उठो!",
+  "title": "माँ की दी हुई आख़िरी रोटी, जो आज तक याद है",
+  "description": "घर में बस एक ही रोटी बची थी, और माँ ने कहा, मुझे भूख नहीं है। बड़े होकर समझ आया कि उस दिन माँ का पेट खाली था। इसे अपनी माँ को भेजिए, उन्हें फ़ोन कीजिए, शेयर कीजिए, कमेंट में बताइए माँ की कौन सी बात आपको सबसे ज़्यादा याद आती है, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["माँ", "माँकाप्यार", "माँकीरोटी", "भावुक", "दिलछूनेवाली", "कहानी", "परिवार", "ज़िंदगीकीसीख", "Reels"],
+  "hook": "माँ की दी हुई आख़िरी रोटी, जो आज तक याद है",
   "art_style": "indian_storybook",
-  "voice_style": "हँसी-मज़ाक वाला, देसी और चुटीला अंदाज़। नैरेटर के हिस्से में डॉक्यूमेंट्री वाला गंभीर, धीमा और भारी अंदाज़, जैसे जंगल के जानवरों का शो चल रहा हो, ताकि चुटकी और मज़ेदार लगे। चाची के संवाद में चटखारे लेती, तेज़ और ऊँचे सुर वाली आवाज़। पाँच बजे उठने वाली बहू के संवाद में थकी हुई पर मुस्कुराती आवाज़। दस बजे उठने वाली बहू के संवाद में आराम वाली, मीठी और शरारती आवाज़। पूरी रील साफ़-सुथरी और सबके देखने लायक",
-  "mood": "comedy",
+  "voice_style": "धीमा, भावुक और अपनापन भरा अंदाज़, जैसे कोई अपनी माँ की पुरानी याद सुना रहा हो। आख़िरी हिस्से में आवाज़ थोड़ी भर्राई हुई और गहरी",
+  "mood": "emotional",
   "scenes": [
     {
-      "narration": "ये हैं दो बहुएँ। एक सुबह पाँच बजे उठती है, दूसरी दस बजे। नैरेटर बोला, आज देखते हैं कि गाँव किसकी बुराई ज़्यादा करता है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a split scene of two Indian village houses side by side, in the left one a young daughter-in-law in a saree waking up at dawn with an alarm clock showing five and the sky still dark, in the right one another young daughter-in-law sleeping peacefully with a clock showing ten and bright sunlight, vivid colors"
+      "narration": "एक छोटा बच्चा स्कूल से भूखा लौटा। माँ चूल्हे पर रोटी सेंक रही थी। बच्चा बोला, माँ, बहुत भूख लगी है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional warm mood, a small Indian schoolboy with a school bag running into a humble village kitchen, his mother in a simple saree sitting by a clay chulha making roti, soft warm light from the fire, vivid colors"
     },
     {
-      "narration": "पाँच बजे वाली बहू उठकर आँगन में झाड़ू लगाने लगी। खटर-पटर की आवाज़ सुनकर पड़ोस की चाची बोली, हाय राम, इतनी सुबह दिखावा कर रही है, सबको जताना चाहती है कि वो कितना काम करती है!",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a young Indian daughter-in-law sweeping a village courtyard at early dawn with a broom, a neighbour aunty peeking over the wall with a disapproving face and pointing finger, comic exaggerated expressions, vivid colors"
+      "narration": "घर में बस एक ही रोटी बची थी। माँ ने वो रोटी बच्चे की थाली में रख दी और बोली, तू खा ले बेटा, मुझे तो भूख ही नहीं है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, an Indian mother gently placing the last single roti on a steel plate in front of her little son in a humble kitchen, an almost empty dough container beside her, her face tender and smiling, vivid colors"
     },
     {
-      "narration": "दस बजे वाली बहू जब आँखें मलती हुई उठी, तो वही चाची फिर बोली, हाय, दस बज गए और अभी तक सो रही थी, कितनी आलसी है! नैरेटर बोला, ध्यान दीजिए, चाची का काम सुबह से रात तक एक ही है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a sleepy young Indian daughter-in-law rubbing her eyes and stretching at a courtyard door in bright morning sun, the same neighbour aunty peeking over the wall with a shocked face and hand on her cheek, comic exaggerated expressions, vivid colors"
+      "narration": "बच्चे ने मज़े से रोटी खाई। माँ दूर बैठकर मुस्कुराती रही, और उसका अपना पेट खाली था। बच्चे को तब ये बात समझ ही नहीं आई।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a happy little boy eating roti from a steel plate, his mother sitting a little away smiling lovingly while holding her own empty stomach slightly, warm golden light, vivid colors"
     },
     {
-      "narration": "दोनों बहुएँ आमने-सामने मिलीं। पाँच वाली बोली, मैं जल्दी उठी, तब भी बुराई। दस वाली बोली, मैं देर से उठी, तब भी बुराई। फिर दोनों हँसकर बोलीं, तो फिर आराम से ही उठो! नैरेटर बोला, लोगों का काम है कहना, इसलिए अपनी नींद पूरी कीजिए। मज़ा आया हो तो शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, happy funny mood, two young Indian daughters-in-law in colorful sarees meeting in a village lane, laughing together and holding cups of chai, the gossiping aunty in the background looking confused, warm golden morning light, vivid colors"
+      "narration": "सालों बाद वही बच्चा बड़ा अफ़सर बन गया। सामने महँगी थाली सजी थी, पर उसे बस वही एक रोटी याद आई। उसकी आँखें भर आईं।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a grown Indian man in a smart shirt and tie sitting alone at a fancy restaurant table with an expensive plate of food, tears in his eyes, a faint memory bubble of a single roti above him, vivid colors"
+    },
+    {
+      "narration": "उसने उसी वक़्त माँ को फ़ोन लगाया और बोला, माँ, आज मुझे भूख लगी है, पर तेरे हाथ की रोटी की। अगर आपकी माँ आपके पास हैं, तो आज उन्हें फ़ोन ज़रूर कीजिए। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heartwarming mood, a grown Indian man holding a phone to his ear with tearful smile, on the other side an elderly Indian mother in a simple saree smiling in her village home doorway holding a phone, soft golden evening light, vivid colors"
     }
   ]
 }
