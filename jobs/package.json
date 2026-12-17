@@ -1,31 +1,32 @@
 {
-  "title": "नौ महीने हर दर्द सहा, फिर भी रोटी, झाड़ू, पोंछा उसी के हिस्से! बहू को भी बेटी मानिए",
-  "description": "नौ महीने तक पैर, कमर और पेट का दर्द सहकर भी बहू रोज़ रोटी, झाड़ू, पोंछा करती रही, और डिलीवरी के बाद कुछ ही दिनों में सब अकेला छोड़ गए। माँ बनने वाली को आराम और अपनापन चाहिए, ताने और काम नहीं। बहू को भी बेटी मानिए, वरना बुढ़ापा बहुत कष्ट में कटेगा। ये रील उस हर माँ को भेजिए जिसने चुपचाप सब सहा। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["बहू", "माँ", "डिलीवरी", "नौमहीने", "बहूभीबेटीहै", "ससुराल", "दिलछूनेवाली", "इमोशनल", "परिवार", "Reels"],
-  "hook": "नौ महीने हर दर्द सहा, फिर भी रोटी, झाड़ू, पोंछा उसी के हिस्से!",
+  "title": "बेटा-बहू खाना दें या ना दें, मैं उन्हें कभी कोसूँगी नहीं! एक माँ की सच्ची बात",
+  "description": "लोग ताना मारते हैं कि तुम्हारा बेटा बड़ा होकर ऐसा ही करेगा, तुम्हारी बहू तुम्हें खाना नहीं देगी, सेवा नहीं करेगी। पर एक माँ का जवाब सुनिए: खाना दे या ना दे, मैं अपने बच्चों को कभी कोसूँगी नहीं, उनसे कभी आशा नहीं रखूँगी, और उन्हें हमेशा ख़ुश रखूँगी। ये रील उस हर माँ को भेजिए जो अपने बच्चों की ख़ुशी चाहती है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["माँ", "बेटाबहू", "बुढ़ापा", "ममता", "सासबहू", "दुआ", "दिलछूनेवाली", "इमोशनल", "परिवार", "Reels"],
+  "hook": "बेटा-बहू खाना दें या ना दें, मैं उन्हें कभी कोसूँगी नहीं!",
   "art_style": "indian_storybook",
-  "voice_style": "सिर्फ़ एक बहू की अपनी आवाज़ में, कोई नैरेटर नहीं। धीमी, भीगी हुई, दिल को छू लेने वाली, अपने मन की बात कहती हुई, जैसे कोई थकी हुई माँ खुद से बात कर रही हो",
+  "voice_style": "सिर्फ़ एक माँ की अपनी आवाज़ में, कोई नैरेटर नहीं। सास के ताने वाली लाइनें थोड़े कड़वे, चुभते अंदाज़ में, और माँ के मन की बात शांत, ममता भरी, भीगी हुई आवाज़ में, जैसे कोई समझदार माँ दिल से बोल रही हो",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "मैं पेट से थी, पर सुबह उठते ही रसोई मेरी थी। कमर में दर्द था, पैरों में दर्द था, फिर भी मैंने दोनों वक़्त की रोटी बनाई। घर के सब लोग बैठे रहे, और किसी ने एक बार भी नहीं कहा, आज रोटी हम बना देते हैं।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a pregnant young Indian bahu in a simple saree standing in a village kitchen rolling rotis on a chulha with one hand on her aching back and tired eyes, other family members relaxing in the background, warm soft colors"
+      "narration": "सास ने ताना मारा, देखना, तुम्हारा बेटा बड़ा होकर तुम्हारे साथ ऐसा ही करेगा। तुम्हारी बहू तुम्हें खाना भी नहीं देगी, सेवा भी नहीं करेगी। मैं गोद में अपने बेटे को लिए चुपचाप सुनती रही, और मैंने मन में एक बात ठान ली।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, an elderly Indian mother-in-law in a saree pointing a finger and taunting with a stern face in a village courtyard, a young Indian mother in a simple saree holding her small baby son close and listening silently with a calm thoughtful face, vivid colors"
     },
     {
-      "narration": "फिर झाड़ू, फिर पोंछा। पैर सूज गए थे, पेट भारी था, हर साँस में दर्द था। मैं किसी से कुछ नहीं बोली, बस मन ही मन सोचती रही, काश कोई एक दिन कह दे, तुम बैठ जाओ, आज मैं कर देती हूँ।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a pregnant Indian bahu slowly sweeping and mopping the courtyard floor, holding her belly and lower back in pain with a silent sad face, nobody helping her, soft evening light, vivid colors"
+      "narration": "मैंने अपने बेटे का माथा सहलाया और कहा, बेटा, तू खाना दे या ना दे, मैं तुझे कभी कोसूँगी नहीं। मैं तुझसे कभी कोई आशा भी नहीं रखूँगी। मुझे बस तेरी ख़ुशी चाहिए, क्योंकि अपने बच्चों को दुख में देखना किसी माँ को पसंद नहीं।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian mother gently stroking her baby son's forehead with a soft loving smile and misty eyes, warm lamp light in a cozy room, vivid colors"
     },
     {
-      "narration": "नौ महीने बाद मेरी गोद में मेरा बच्चा आया। उसे देखते ही सारा दर्द भूल गई। छह सात दिन घर वालों ने रोटी बनाकर खिलाई, और मुझे लगा, शायद अब सब मेरे साथ हैं।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heartwarming mood, a young Indian mother lying on a bed holding her newborn baby close to her chest with tears of joy and a gentle smile, a plate of food kept beside her, warm golden light, vivid colors"
+      "narration": "वक़्त बीता, बेटा बड़ा हुआ, उसकी शादी हुई। मैंने बहू के सिर पर हाथ रखा और कहा, तुम दोनों जहाँ ख़ुश रहो, वही मेरी ख़ुशी है। अगर तुम अलग रहना चाहो, तो अलग रह लो, मैं नहीं रोकूँगी। मैं हमेशा तुम्हें ख़ुश देखना चाहती हूँ।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heartwarming mood, a middle-aged Indian mother in a saree placing her hand blessingly on the head of her newly married daughter-in-law, the son standing beside them smiling, decorated home with marigold garlands, warm golden light, vivid colors"
     },
     {
-      "narration": "पर कुछ ही दिन बाद सब बोले, चल, अब अपना काम खुद कर। कोई मेरे पास नहीं बैठा, किसी ने मेरे बच्चे को गोद नहीं लिया। एक हाथ में रोता बच्चा, दूसरे हाथ में बेलन। रात को अकेली बैठकर उसे थपकाती रही, और मेरी आँखों से आँसू गिरते रहे।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional sad mood, a tired young Indian mother holding a crying baby in one arm and rolling a roti with the other hand in the kitchen, later sitting alone at night patting the baby with tears rolling down her cheeks, family members turning away in the background, soft dim warm light, vivid colors"
+      "narission": "",
+      "narration": "फिर बुढ़ापा आया। मैं अपने हाथ से रसोई में बैठकर रोटी बनाती रही, और मुझे इसमें भी सुकून था। मैंने मन में कहा, मैं अपनी रोटी ख़ुद बना लूँगी, पर अपने बच्चों को दुख में नहीं देख सकती। मेरे कर्म अच्छे होंगे, तो रोटी भी मिलेगी।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional peaceful mood, an elderly Indian grandmother with white hair sitting in a simple kitchen making rotis on a chulha with a calm peaceful smile, soft evening light, vivid colors"
     },
     {
-      "narration": "मैंने अपने बच्चे का माथा चूमा और मन में कहा, मुझे कुछ नहीं चाहिए, बस कोई एक बार पूछ ले, तुम थक तो नहीं गई? माँ बनने वाली को आराम और अपनापन चाहिए, ताने और काम नहीं। बहू को भी बेटी मानिए, वरना आपका बुढ़ापा बहुत कष्ट में कटेगा। ये रील उस हर माँ को भेजिए जिसने चुपचाप सब सहा। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian mother kissing her baby's forehead with misty eyes, an elderly mother-in-law standing at the doorway with a softened regretful face stretching a hand toward her like toward a daughter, warm golden light, vivid colors"
+      "narration": "तभी बहू थाली लेकर आई और मेरे पैर छू लिए। मैंने उसके सिर पर हाथ रखकर कहा, जिसके हर काम में साथ दिया हो, वो रोटी भी देती है और दुआएँ भी लेती है। माँ अगर दिल से दुआ दे, तो बच्चे कभी ख़ाली हाथ नहीं रहते। ये रील उस हर माँ को भेजिए जो अपने बच्चों की ख़ुशी चाहती है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian daughter-in-law bringing a plate of food and touching the feet of her elderly mother-in-law, the old mother blessing her with a hand on her head and tears of joy, the son smiling behind them, warm golden light, vivid colors"
     }
   ]
 }
