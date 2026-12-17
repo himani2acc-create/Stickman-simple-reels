@@ -1,31 +1,31 @@
 {
-  "title": "बेटा-बहू खाना दें या ना दें, मैं उन्हें कभी कोसूँगी नहीं! एक माँ की सच्ची बात",
-  "description": "लोग ताना मारते हैं कि तुम्हारा बेटा बड़ा होकर ऐसा ही करेगा, तुम्हारी बहू तुम्हें खाना नहीं देगी, सेवा नहीं करेगी। पर एक माँ का जवाब सुनिए: खाना दे या ना दे, मैं अपने बच्चों को कभी कोसूँगी नहीं, उनसे कभी आशा नहीं रखूँगी, और उन्हें हमेशा ख़ुश रखूँगी। ये रील उस हर माँ को भेजिए जो अपने बच्चों की ख़ुशी चाहती है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["माँ", "बेटाबहू", "बुढ़ापा", "ममता", "सासबहू", "दुआ", "दिलछूनेवाली", "इमोशनल", "परिवार", "Reels"],
-  "hook": "बेटा-बहू खाना दें या ना दें, मैं उन्हें कभी कोसूँगी नहीं!",
+  "title": "मुझे यूँ ही किसी से नफ़रत नहीं होती! पर एक बार हो गई, तो मोहब्बत लौटाना किसी के बस में नहीं",
+  "description": "जो रिश्तेदार घर आकर मीठा बोलते हैं और पीठ पीछे बहू की बुराई करके सास के कान भरते हैं, उनके लिए एक बहू का दिल से निकला जवाब। मुझे यूँ ही किसी से नफ़रत नहीं होती, लेकिन अगर नफ़रत हो गई, तो दोबारा मोहब्बत करवाना किसी के बस में नहीं। ये रील उस हर बहू को भेजिए जिसने सबकी बातें चुपचाप सही हैं। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["रिश्तेदार", "सासबहू", "बहू", "नफ़रत", "मोहब्बत", "दिलछूनेवाली", "इमोशनल", "परिवार", "रिश्ते", "Reels"],
+  "hook": "मुझे यूँ ही किसी से नफ़रत नहीं होती!",
   "art_style": "indian_storybook",
-  "voice_style": "सिर्फ़ एक माँ की अपनी आवाज़ में, कोई नैरेटर नहीं। सास के ताने वाली लाइनें थोड़े कड़वे, चुभते अंदाज़ में, और माँ के मन की बात शांत, ममता भरी, भीगी हुई आवाज़ में, जैसे कोई समझदार माँ दिल से बोल रही हो",
+  "voice_style": "सिर्फ़ एक बहू की अपनी आवाज़ में, कोई नैरेटर नहीं। रिश्तेदारों के ताने वाली लाइनें थोड़े कड़वे, चुभते अंदाज़ में, और बहू के मन की बात शांत, भीगी हुई, दिल से निकली आवाज़ में, जैसे कोई सब कुछ सहकर आख़िर में ठहरकर बोल रही हो",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "सास ने ताना मारा, देखना, तुम्हारा बेटा बड़ा होकर तुम्हारे साथ ऐसा ही करेगा। तुम्हारी बहू तुम्हें खाना भी नहीं देगी, सेवा भी नहीं करेगी। मैं गोद में अपने बेटे को लिए चुपचाप सुनती रही, और मैंने मन में एक बात ठान ली।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, an elderly Indian mother-in-law in a saree pointing a finger and taunting with a stern face in a village courtyard, a young Indian mother in a simple saree holding her small baby son close and listening silently with a calm thoughtful face, vivid colors"
+      "narration": "घर में रिश्तेदार आए थे, और मैं सुबह से रसोई में थी। चाय बनाई, नाश्ता बनाया, खाना बनाया। वो बैठकर बोले, बहू को तो कुछ आता ही नहीं। मैं चुप रही, और मन में बस इतना कहा, मुझे यूँ ही किसी से नफ़रत नहीं होती।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian daughter-in-law in a simple saree working hard in a kitchen with tea and plates of food, while Indian relatives sit in the next room pointing and taunting with smug faces, her face calm and quietly hurt, vivid colors"
     },
     {
-      "narration": "मैंने अपने बेटे का माथा सहलाया और कहा, बेटा, तू खाना दे या ना दे, मैं तुझे कभी कोसूँगी नहीं। मैं तुझसे कभी कोई आशा भी नहीं रखूँगी। मुझे बस तेरी ख़ुशी चाहिए, क्योंकि अपने बच्चों को दुख में देखना किसी माँ को पसंद नहीं।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian mother gently stroking her baby son's forehead with a soft loving smile and misty eyes, warm lamp light in a cozy room, vivid colors"
+      "narration": "फिर वही रिश्तेदार सासू माँ के कान भरने लगे। कभी खाने में कमी, कभी कपड़ों पर बात, कभी मायके पर ताना। सासू माँ भी उनकी बातों में आ गईं। मैंने हर बार माफ़ किया, एक बार, दो बार, तीन बार।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, Indian relatives whispering into the ear of an elderly mother-in-law in a saree who listens with a troubled face, the young daughter-in-law standing quietly at the doorway with a gentle forgiving expression, warm home interior, vivid colors"
     },
     {
-      "narration": "वक़्त बीता, बेटा बड़ा हुआ, उसकी शादी हुई। मैंने बहू के सिर पर हाथ रखा और कहा, तुम दोनों जहाँ ख़ुश रहो, वही मेरी ख़ुशी है। अगर तुम अलग रहना चाहो, तो अलग रह लो, मैं नहीं रोकूँगी। मैं हमेशा तुम्हें ख़ुश देखना चाहती हूँ।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heartwarming mood, a middle-aged Indian mother in a saree placing her hand blessingly on the head of her newly married daughter-in-law, the son standing beside them smiling, decorated home with marigold garlands, warm golden light, vivid colors"
+      "narration": "फिर एक दिन मैं बीमार पड़ गई। किसी रिश्तेदार ने हाल तक नहीं पूछा। सासू माँ ने अकेले सब सँभाला, और उस दिन उन्हें समझ आया कि जो मीठा बोल रहे थे, वो बस तमाशा देखने आए थे।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian daughter-in-law lying sick on a bed, her elderly mother-in-law sitting beside her with a worried face holding a glass of water and medicine, an empty doorway behind them, soft lamp light, vivid colors"
     },
     {
-      "narration": "फिर बुढ़ापा आया। मैं अपने हाथ से रसोई में बैठकर रोटी बनाती रही, और मुझे इसमें भी सुकून था। मैंने मन में कहा, मैं अपनी रोटी ख़ुद बना लूँगी, पर अपने बच्चों को दुख में नहीं देख सकती। मेरे कर्म अच्छे होंगे, तो रोटी भी मिलेगी।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional peaceful mood, an elderly Indian grandmother with white hair sitting in a simple kitchen making rotis on a chulha with a calm peaceful smile, soft evening light, vivid colors"
+      "narration": "ठीक होकर मैंने उन रिश्तेदारों से शांति से कहा, मुझे यूँ ही किसी से नफ़रत नहीं होती। लेकिन अगर एक बार नफ़रत हो गई, तो दोबारा मोहब्बत करवाना किसी के बस में नहीं है। वो सब चुप हो गए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian daughter-in-law standing calm and dignified in the living room speaking quietly to a group of Indian relatives who look down in silence, the mother-in-law standing behind her, warm evening light, vivid colors"
     },
     {
-      "narration": "तभी बहू थाली लेकर आई और मेरे पैर छू लिए। मैंने उसके सिर पर हाथ रखकर कहा, जिसके हर काम में साथ दिया हो, वो रोटी भी देती है और दुआएँ भी लेती है। माँ अगर दिल से दुआ दे, तो बच्चे कभी ख़ाली हाथ नहीं रहते। ये रील उस हर माँ को भेजिए जो अपने बच्चों की ख़ुशी चाहती है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian daughter-in-law bringing a plate of food and touching the feet of her elderly mother-in-law, the old mother blessing her with a hand on her head and tears of joy, the son smiling behind them, warm golden light, vivid colors"
+      "narration": "सासू माँ ने मेरा हाथ थामा। मेरी आँखों में आँसू थे, पर चेहरे पर सुकून। दोस्तो, जो आपकी क़दर नहीं करते, उनके लिए अपना दिल मत जलाइए। ये रील उस हर बहू को भेजिए जिसने सब कुछ चुपचाप सहा है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, an elderly Indian mother-in-law holding the hand of her young daughter-in-law, tears in the young woman's eyes but a peaceful relieved smile, warm golden light through a window, vivid colors"
     }
   ]
 }
