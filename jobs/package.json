@@ -1,31 +1,31 @@
 {
-  "title": "पहले कहते थे मूल से ज़्यादा ब्याज प्यारा! अब दादा-दादी को न बेटा प्यारा, न पोता, बस अपनी आज़ादी प्यारी!",
-  "description": "पुराने ज़माने में कहते थे कि मूल से ज़्यादा ब्याज प्यारा होता है, यानी बेटे से ज़्यादा पोता। पर आज के कुछ दादा-दादी को न बेटे से मतलब है, न पोते से, उन्हें बस अपनी आज़ादी प्यारी है। हँसिए, और बताइए कि आपके घर में भी ऐसे कोई दादा-दादी हैं क्या। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["मूलऔरब्याज", "दादादादी", "पोता", "कॉमेडी", "मज़ेदार", "आज़ादी", "परिवार", "ज़मानाबदलगया", "Reels"],
-  "hook": "पहले मूल से ज़्यादा ब्याज प्यारा था! अब दादा-दादी को बस अपनी आज़ादी प्यारी है!",
+  "title": "नौ महीने हर दर्द सहा, फिर भी रोटी, झाड़ू, पोंछा उसी के हिस्से! बहू को भी बेटी मानिए",
+  "description": "नौ महीने तक पैर, कमर और पेट का दर्द सहकर भी बहू रोज़ रोटी, झाड़ू, पोंछा करती रही, और डिलीवरी के बाद कुछ ही दिनों में सब अकेला छोड़ गए। माँ बनने वाली को आराम और अपनापन चाहिए, ताने और काम नहीं। बहू को भी बेटी मानिए, वरना बुढ़ापा बहुत कष्ट में कटेगा। ये रील उस हर माँ को भेजिए जिसने चुपचाप सब सहा। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["बहू", "माँ", "डिलीवरी", "नौमहीने", "बहूभीबेटीहै", "ससुराल", "दिलछूनेवाली", "इमोशनल", "परिवार", "Reels"],
+  "hook": "नौ महीने हर दर्द सहा, फिर भी रोटी, झाड़ू, पोंछा उसी के हिस्से!",
   "art_style": "indian_storybook",
-  "voice_style": "दो अंदाज़ में: व्यंग्य करने वाला चुटीला डॉक्यूमेंट्री नैरेटर, और दादा-दादी के संवाद में मस्तमौला, बेफ़िक्र अंदाज़। पूरी रील हल्की-फुल्की, हँसाने वाली और मीठा व्यंग्य लिए हुए",
-  "mood": "comedy",
+  "voice_style": "सिर्फ़ एक बहू की अपनी आवाज़ में, कोई नैरेटर नहीं। धीमी, भीगी हुई, दिल को छू लेने वाली, अपने मन की बात कहती हुई, जैसे कोई थकी हुई माँ खुद से बात कर रही हो",
+  "mood": "emotional",
   "scenes": [
     {
-      "narration": "नैरेटर: पुराने ज़माने में एक कहावत चलती थी, कि मूल से ज़्यादा ब्याज प्यारा होता है। यानी बेटे से ज़्यादा पोता। उस ज़माने की दादी पोते को गोद में लिए बैठी है, और पूरा घर उसी के पीछे दौड़ रहा है। दादी: अरे, मूल से ज़्यादा तो ब्याज प्यारा होता है!",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, comedy heartwarming mood, an old-fashioned Indian grandmother in a cotton saree holding a smiling toddler grandson in her lap, grandfather carrying a toy, the whole family in a village courtyard running around the child with joy, vivid colors"
+      "narration": "मैं पेट से थी, पर सुबह उठते ही रसोई मेरी थी। कमर में दर्द था, पैरों में दर्द था, फिर भी मैंने दोनों वक़्त की रोटी बनाई। घर के सब लोग बैठे रहे, और किसी ने एक बार भी नहीं कहा, आज रोटी हम बना देते हैं।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a pregnant young Indian bahu in a simple saree standing in a village kitchen rolling rotis on a chulha with one hand on her aching back and tired eyes, other family members relaxing in the background, warm soft colors"
     },
     {
-      "narration": "नैरेटर: अब आते हैं आज के ज़माने में। ये हैं आज के दादा-दादी। रंगीन कपड़े, आँखों पर चश्मा, हाथ में बैग। सुबह की सैर, फिर किटी पार्टी, फिर दोस्तों के साथ चाय। कैलेंडर इतना भरा है कि साँस लेने की फ़ुर्सत नहीं।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, comedy mood, stylish modern Indian grandparents in bright colorful clothes with sunglasses and handbags, grandmother checking a packed schedule on a mobile phone, grandfather in sports shoes ready for a morning walk, cheerful and carefree, vivid colors"
+      "narration": "फिर झाड़ू, फिर पोंछा। पैर सूज गए थे, पेट भारी था, हर साँस में दर्द था। मैं किसी से कुछ नहीं बोली, बस मन ही मन सोचती रही, काश कोई एक दिन कह दे, तुम बैठ जाओ, आज मैं कर देती हूँ।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a pregnant Indian bahu slowly sweeping and mopping the courtyard floor, holding her belly and lower back in pain with a silent sad face, nobody helping her, soft evening light, vivid colors"
     },
     {
-      "narration": "तभी छोटा पोता दौड़ता हुआ आया, दादी, मेरे साथ खेलो ना! दादी बोली, बेटा, अभी टाइम नहीं है, ये मेरी आज़ादी का टाइम है। बेटे ने कुछ कहना चाहा, तो दादा बोले, हमने अपनी ज़िंदगी जी ली, अब हम अपनी जिएँगे। नैरेटर: न बेटे से मतलब, न पोते से मतलब।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, comedy mood, a cute small Indian boy running with a toy car calling his grandmother, grandmother in a colorful saree waving her hand and heading out with a handbag, grandfather with a funny proud expression, the father standing puzzled, vivid colors"
+      "narration": "नौ महीने बाद मेरी गोद में मेरा बच्चा आया। उसे देखते ही सारा दर्द भूल गई। छह सात दिन घर वालों ने रोटी बनाकर खिलाई, और मुझे लगा, शायद अब सब मेरे साथ हैं।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heartwarming mood, a young Indian mother lying on a bed holding her newborn baby close to her chest with tears of joy and a gentle smile, a plate of food kept beside her, warm golden light, vivid colors"
     },
     {
-      "narration": "नैरेटर: और इधर, पोता अपने खिलौनों के साथ अकेला बैठा है। खिड़की से देखता है कि बाहर दादा-दादी दोस्तों के साथ ठहाके लगा रहे हैं। मासूम सा मुँह बनाकर सोचता है, क्या मैं ब्याज नहीं हूँ?",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, comedy mood, a little Indian boy sitting alone among his toys looking out of a window with a funny sad face, outside the window grandparents laughing with their friends in a garden, exaggerated cute expression, vivid colors"
+      "narration": "पर कुछ ही दिन बाद सब बोले, चल, अब अपना काम खुद कर। कोई मेरे पास नहीं बैठा, किसी ने मेरे बच्चे को गोद नहीं लिया। एक हाथ में रोता बच्चा, दूसरे हाथ में बेलन। रात को अकेली बैठकर उसे थपकाती रही, और मेरी आँखों से आँसू गिरते रहे।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional sad mood, a tired young Indian mother holding a crying baby in one arm and rolling a roti with the other hand in the kitchen, later sitting alone at night patting the baby with tears rolling down her cheeks, family members turning away in the background, soft dim warm light, vivid colors"
     },
     {
-      "narration": "नैरेटर: तो पहले मूल से ज़्यादा ब्याज प्यारा था, और अब न मूल प्यारा है, न ब्याज, बस अपनी आज़ादी प्यारी है। हँसिए, पर थोड़ा सोचिए भी, बच्चे को दादा-दादी की गोद भी चाहिए। अगर आपके घर में भी ऐसे कोई दादा-दादी हैं, तो उन्हें ये रील भेजिए। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, comedy heartwarming mood, grandparents laughing and hugging their grandson in the living room after coming home, the father and mother smiling beside them, warm golden evening light, vivid colors"
+      "narration": "मैंने अपने बच्चे का माथा चूमा और मन में कहा, मुझे कुछ नहीं चाहिए, बस कोई एक बार पूछ ले, तुम थक तो नहीं गई? माँ बनने वाली को आराम और अपनापन चाहिए, ताने और काम नहीं। बहू को भी बेटी मानिए, वरना आपका बुढ़ापा बहुत कष्ट में कटेगा। ये रील उस हर माँ को भेजिए जिसने चुपचाप सब सहा। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian mother kissing her baby's forehead with misty eyes, an elderly mother-in-law standing at the doorway with a softened regretful face stretching a hand toward her like toward a daughter, warm golden light, vivid colors"
     }
   ]
 }
