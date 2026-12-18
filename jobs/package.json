@@ -1,31 +1,31 @@
 {
-  "title": "डिलीवरी रूम के बाहर पापा की वो रात, जो किसी ने नहीं देखी",
-  "description": "डिलीवरी का दर्द माँ सहती है, ये सब जानते हैं। पर उस रात अस्पताल के बाहर बेंच पर बैठा पापा भी अंदर से टूट रहा होता है, और ये किसी को नहीं दिखता। माँ को भी सहारा दीजिए, और पापा के उस डर को भी समझिए। ये रील हर उस पापा को भेजिए जिसने चुपचाप वो रात काटी है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["डिलीवरी", "पापा", "माँ", "नयाबच्चा", "पिताकाप्यार", "दिलछूनेवाली", "इमोशनल", "परिवार", "अस्पताल", "Reels"],
-  "hook": "डिलीवरी रूम के बाहर पापा की वो रात!",
+  "title": "मम्मी की गोद, जहाँ हर थकान उतर जाती थी, काश फिर लौट आती",
+  "description": "बचपन में स्कूल से थककर आते ही मम्मी की गोद में सिर रख देते थे, और सारी थकान उतर जाती थी। आज हम बड़े हो गए, पर वो गोद कहीं पीछे छूट गई। आज रात अपनी मम्मी को फ़ोन ज़रूर कीजिए। ये रील उस इंसान को भेजिए जिसे अपनी मम्मी की बहुत याद आती है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["मम्मी", "माँ", "माँकीगोद", "बचपन", "माँकाप्यार", "दिलछूनेवाली", "इमोशनल", "परिवार", "यादें", "Reels"],
+  "hook": "मम्मी की गोद, काश फिर लौट आती!",
   "art_style": "indian_storybook",
-  "voice_style": "धीमी, भीगी हुई, दिल को छू लेने वाली आवाज़ में, जैसे कोई किसी पापा की चुपचाप काटी हुई रात की कहानी सुना रहा हो। आख़िर में थोड़ा ठहरकर, गर्मजोशी के साथ",
+  "voice_style": "धीमी, भीगी हुई, दिल को छू लेने वाली आवाज़ में, जैसे कोई अपने बचपन की सबसे प्यारी याद सुना रहा हो। आख़िर में थोड़ा ठहरकर, गर्मजोशी के साथ",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "आधी रात थी। अस्पताल के बाहर एक पापा बेंच पर बैठे थे। अंदर से माँ के दर्द की आवाज़ आ रही थी, और बाहर पापा हाथ जोड़कर बस भगवान को याद कर रहे थे।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a worried young Indian father sitting alone on a bench outside a hospital delivery room at midnight with folded hands and a prayerful face, closed door with a soft light behind him, quiet corridor, vivid colors"
+      "narration": "याद है, स्कूल से थककर घर आते थे। बैग फेंकते और सीधा मम्मी की गोद में सिर रख देते थे। बस उतना ही काफ़ी होता था।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a small Indian schoolboy in uniform tossing his school bag and resting his head on his smiling mother's lap in a warm Indian home, soft afternoon light, vivid colors"
     },
     {
-      "narration": "वो बार-बार दरवाज़े तक जाते, नर्स से पूछते, सब ठीक है ना। जेब में पैसों का हिसाब लगाते, पर चेहरे पर डर नहीं आने देते। क्योंकि पापा रोते नहीं हैं, पापा बस सहते हैं।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, an Indian father in a simple shirt asking a nurse anxiously at the hospital corridor, one hand checking his wallet, trying to hide his fear behind a calm face, warm corridor lights, vivid colors"
+      "narration": "मम्मी बालों में हाथ फेरती थीं, कोई कहानी सुनाती थीं। न होमवर्क की फ़िक्र रहती थी, न किसी चीज़ का डर। उस गोद में पूरी दुनिया सुरक्षित लगती थी।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, an Indian mother gently stroking her sleepy young son's hair while telling a story, cosy room with a glowing lamp, the child peacefully smiling, vivid colors"
     },
     {
-      "narration": "फिर अचानक बच्चे के रोने की आवाज़ आई। पापा की आँखों से चुपचाप आँसू गिर पड़े, और वो दीवार का सहारा लेकर वहीं बैठ गए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian father sitting against a hospital wall with tears of relief rolling down his face and a trembling smile, the delivery room door in the background, soft golden light, vivid colors"
+      "narration": "फिर हम बड़े हो गए। शहर आ गए, नौकरी की भागदौड़ में लग गए। कंधे पर बैग टाँगे रोज़ थककर चूर होते हैं, पर अब कोई पूछने वाला नहीं है कि बेटा, खाना खाया।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a tired young Indian man with a heavy office bag in a crowded busy city street at evening, exhausted face, glowing city lights around him, vivid colors"
     },
     {
-      "narration": "नर्स ने नन्हे बच्चे को पापा की गोद में रखा। काँपते हाथों से पापा ने उसे थामा। अंदर से माँ कमज़ोर आवाज़ में मुस्कुराकर उन्हें देख रही थी, और उस एक पल में सारा दर्द, सारा डर पिघल गया।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a nurse placing a tiny newborn baby in the trembling hands of a young Indian father, the tired mother smiling weakly from the hospital bed in the background, warm golden light, vivid colors"
+      "narration": "रात को अकेले कमरे में बैठकर जब मम्मी को फ़ोन लगाते हैं, तो बस उनकी एक आवाज़ सुनते ही आँखें भर आती हैं। मम्मी कहती हैं, बेटा, ठीक तो है ना। और सारी थकान जैसे उतर जाती है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian man sitting alone in a small rented room at night holding a phone to his ear with tearful eyes and a soft smile, a warm lamp glow, vivid colors"
     },
     {
-      "narration": "दोस्तो, डिलीवरी का दर्द माँ सहती है, पर उस रात बाहर बैठा पापा भी अंदर से टूटा होता है। माँ को भी सहारा दीजिए, और पापा के उस डर को भी समझिए। ये रील हर उस पापा को भेजिए जिसने चुपचाप वो रात काटी है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a happy young Indian family of father, mother and newborn baby together in a hospital room, the father gently holding the mother's hand with tears of joy, warm sunrise light through the window, vivid colors"
+      "narration": "दोस्तो, दुनिया की हर थकान माँ की आवाज़ से उतर जाती है। आज रात अपनी मम्मी को फ़ोन ज़रूर कीजिए। ये रील उस इंसान को भेजिए जिसे अपनी मम्मी की बहुत याद आती है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a grown Indian son hugging his elderly mother tightly in a sunlit courtyard of a village home, both smiling with tears of joy, warm golden light, vivid colors"
     }
   ]
 }
