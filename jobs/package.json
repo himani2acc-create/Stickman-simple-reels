@@ -1,31 +1,31 @@
 {
-  "title": "मम्मी की गोद, जहाँ हर थकान उतर जाती थी, काश फिर लौट आती",
-  "description": "बचपन में स्कूल से थककर आते ही मम्मी की गोद में सिर रख देते थे, और सारी थकान उतर जाती थी। आज हम बड़े हो गए, पर वो गोद कहीं पीछे छूट गई। आज रात अपनी मम्मी को फ़ोन ज़रूर कीजिए। ये रील उस इंसान को भेजिए जिसे अपनी मम्मी की बहुत याद आती है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["मम्मी", "माँ", "माँकीगोद", "बचपन", "माँकाप्यार", "दिलछूनेवाली", "इमोशनल", "परिवार", "यादें", "Reels"],
-  "hook": "मम्मी की गोद, काश फिर लौट आती!",
+  "title": "बेटी की विदाई की सुबह पापा ने कुछ नहीं कहा, बस उसका बचपन का गुल्लक चुपके से बैग में रख दिया",
+  "description": "विदाई की सुबह सब रो रहे थे, पर पापा की आँखें सूखी थीं। वो चुपचाप बेटी के पुराने कमरे में गए और उसका बचपन का गुल्लक बैग में रख दिया। पापा कहते नहीं हैं, पर बेटी के लिए सब कुछ चुपचाप कर देते हैं। आज अपने पापा को बताइए कि वो आपके लिए क्या हैं। ये रील हर उस बेटी को भेजिए जिसे अपने पापा की बहुत याद आती है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["बेटी", "पापा", "विदाई", "पापाकीपरी", "गुल्लक", "बेटीकीविदाई", "दिलछूनेवाली", "इमोशनल", "परिवार", "Reels"],
+  "hook": "विदाई की सुबह पापा ने बस एक गुल्लक रख दिया!",
   "art_style": "indian_storybook",
-  "voice_style": "धीमी, भीगी हुई, दिल को छू लेने वाली आवाज़ में, जैसे कोई अपने बचपन की सबसे प्यारी याद सुना रहा हो। आख़िर में थोड़ा ठहरकर, गर्मजोशी के साथ",
+  "voice_style": "धीमी, भीगी हुई, दिल को छू लेने वाली आवाज़ में, जैसे कोई किसी पापा की चुपचाप निभाई हुई मोहब्बत की कहानी सुना रहा हो। आख़िर में थोड़ा ठहरकर, गर्मजोशी के साथ",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "याद है, स्कूल से थककर घर आते थे। बैग फेंकते और सीधा मम्मी की गोद में सिर रख देते थे। बस उतना ही काफ़ी होता था।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a small Indian schoolboy in uniform tossing his school bag and resting his head on his smiling mother's lap in a warm Indian home, soft afternoon light, vivid colors"
+      "narration": "विदाई की सुबह थी। घर में सब रो रहे थे, माँ, बुआ, सहेलियाँ। पर आँगन के कोने में पापा चुपचाप खड़े थे, आँखें सूखी, चेहरा पत्थर जैसा। क्योंकि पापा रोते नहीं हैं, पापा बस भीतर ही भीतर टूटते हैं।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, an Indian wedding home courtyard on the morning of the bride's farewell, women crying around, a father standing silently alone in a corner with dry eyes and a heavy face, marigold decorations, vivid colors"
     },
     {
-      "narration": "मम्मी बालों में हाथ फेरती थीं, कोई कहानी सुनाती थीं। न होमवर्क की फ़िक्र रहती थी, न किसी चीज़ का डर। उस गोद में पूरी दुनिया सुरक्षित लगती थी।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, an Indian mother gently stroking her sleepy young son's hair while telling a story, cosy room with a glowing lamp, the child peacefully smiling, vivid colors"
+      "narration": "तभी पापा चुपके से बेटी के पुराने कमरे में गए। अलमारी के ऊपर एक छोटा सा मिट्टी का गुल्लक रखा था, वही, जिसमें बेटी बचपन में चिल्लर जमा करती थी। पापा ने उसे धीरे से उठाया, और उस पर जमी धूल अपने हाथ से पोंछी।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, an Indian father in the daughter's old bedroom gently lifting a small clay piggy bank from the top of a cupboard and wiping dust from it, childhood drawings on the wall, soft morning light, vivid colors"
     },
     {
-      "narration": "फिर हम बड़े हो गए। शहर आ गए, नौकरी की भागदौड़ में लग गए। कंधे पर बैग टाँगे रोज़ थककर चूर होते हैं, पर अब कोई पूछने वाला नहीं है कि बेटा, खाना खाया।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a tired young Indian man with a heavy office bag in a crowded busy city street at evening, exhausted face, glowing city lights around him, vivid colors"
+      "narration": "फिर उसने वो गुल्लक एक कपड़े में लपेटा, और बेटी के विदाई वाले बैग में सबसे नीचे रख दिया। किसी को नहीं बताया, बेटी को भी नहीं। बस इतना सोचा, मेरी गुड़िया जब कभी उदास होगी, तो ये उसे घर की याद दिलाएगा।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, an Indian father secretly wrapping a small clay piggy bank in cloth and placing it at the bottom of his daughter's bridal travel bag, glancing around quietly, warm light, vivid colors"
     },
     {
-      "narration": "रात को अकेले कमरे में बैठकर जब मम्मी को फ़ोन लगाते हैं, तो बस उनकी एक आवाज़ सुनते ही आँखें भर आती हैं। मम्मी कहती हैं, बेटा, ठीक तो है ना। और सारी थकान जैसे उतर जाती है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian man sitting alone in a small rented room at night holding a phone to his ear with tearful eyes and a soft smile, a warm lamp glow, vivid colors"
+      "narration": "ससुराल पहुँचकर, पहली रात, बेटी ने अपना बैग खोला। सबसे नीचे कपड़े में लिपटा वही गुल्लक देखकर वो फूट-फूटकर रो पड़ी। उसे समझ आ गया कि पापा ने कुछ नहीं कहा, पर सब कुछ कह दिया था।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian bride in her new in-laws' room at night opening her bag and holding the small clay piggy bank to her chest, tears rolling down her face, soft lamp light, vivid colors"
     },
     {
-      "narration": "दोस्तो, दुनिया की हर थकान माँ की आवाज़ से उतर जाती है। आज रात अपनी मम्मी को फ़ोन ज़रूर कीजिए। ये रील उस इंसान को भेजिए जिसे अपनी मम्मी की बहुत याद आती है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a grown Indian son hugging his elderly mother tightly in a sunlit courtyard of a village home, both smiling with tears of joy, warm golden light, vivid colors"
+      "narration": "दोस्तो, पापा अपना प्यार शब्दों में नहीं जताते, वो उसे चुपचाप निभाते हैं। आज अपने पापा को बताइए कि वो आपके लिए क्या हैं। ये रील हर उस बेटी को भेजिए जिसे अपने पापा की बहुत याद आती है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a grown Indian daughter hugging her father tightly in a sunlit home courtyard, the father finally smiling with wet eyes, the small clay piggy bank on a shelf behind them, warm golden light, vivid colors"
     }
   ]
 }
