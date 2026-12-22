@@ -1,31 +1,31 @@
 {
-  "title": "पहले हर घर की थाली में पड़ोसी का हिस्सा होता था, अब पड़ोसी का नाम तक नहीं पता!",
-  "description": "पहले मोहल्ले में किसी के घर हलवा बनता था तो कटोरी भरकर पड़ोसी के घर जाती थी। सब साथ बैठकर खाते थे, साथ घूमने जाते थे। आज ऊँची दीवारें हैं, बंद दरवाज़े हैं, और पड़ोसी का नाम तक नहीं पता। दीवारें ऊँची मत कीजिए, दरवाज़ा खटखटा दीजिए। ये रील अपने पुराने मोहल्ले वालों को भेजिए। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["पड़ोसी", "मोहल्ला", "पुरानेदिन", "अपनापन", "हलवा", "बचपनकीयादें", "दिलछूनेवाली", "इमोशनल", "परिवार", "Reels"],
-  "hook": "पहले पड़ोसी के घर कटोरी जाती थी, अब दरवाज़ा तक नहीं खुलता!",
+  "title": "सास-ससुर कितने दिन के हैं, एडजस्ट कर लो! और बहू सहते-सहते खुद ही खत्म हो गई",
+  "description": "लोग कहते हैं, सास-ससुर कितने दिन के हैं, आज एडजस्ट कर लो, कल सुख ही सुख होगा। और बहू सहती जाती है, सहती जाती है। पर सास-ससुर से पहले बहू ही टूट जाती है। बहू भी इंसान है, उसे भी प्यार और इज़्ज़त चाहिए। बहू को बेटी मानिए। ये रील हर उस सास-ससुर और बहू को भेजिए। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["सासबहू", "बहू", "ससुराल", "एडजस्ट", "बहूकोबेटीमानो", "औरत", "दिलछूनेवाली", "इमोशनल", "परिवार", "Reels"],
+  "hook": "सास-ससुर कितने दिन के हैं, एडजस्ट कर लो! पर बहू पहले ही खत्म हो गई",
   "art_style": "indian_storybook",
-  "voice_style": "धीमी, भीगी हुई, दिल को छू लेने वाली आवाज़ में, जैसे कोई पुराने मोहल्ले की यादें सुना रहा हो। आख़िर में थोड़ा ठहरकर, गर्मजोशी के साथ",
+  "voice_style": "धीमी, भारी, दर्द भरी और दिल को छू लेने वाली आवाज़ में, जैसे कोई बहू अपना दर्द सुना रही हो। आख़िर में ठहरकर, सच्चाई और गर्मजोशी के साथ",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "याद है वो मोहल्ला? शाम का वक़्त होता था, और शर्मा आंटी के घर हलवा बनता था। वो कटोरी भरकर बगल वाले घर पहुँचातीं, और बदले में गरम पकौड़े आ जाते। छत से सब आवाज़ लगाते, आज क्या बना है?",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional nostalgic mood, an old Indian neighbourhood at golden evening time, a smiling elderly aunty handing a bowl of halwa across the wall to her neighbour, people calling to each other from rooftops, cozy houses, vivid colors"
+      "narration": "शादी के बाद सब कहते हैं, बेटा, सास-ससुर कितने दिन के हैं? आज एडजस्ट कर लो, कल तुम्हें सुख ही सुख होंगे। और बहू मुस्कुराकर सिर हिला देती है। सोचती है, चलो, कुछ दिन की ही तो बात है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bride in a red saree standing in a courtyard of her in-laws' house, relatives and elders advising her, she nods quietly with a faint smile, warm light, vivid colors"
     },
     {
-      "narration": "आँगन में सब साथ बैठकर खाना खाते थे। बच्चे एक ही थाली से खाते, और बड़े हँसी-मज़ाक करते। फिर सब मिलकर घूमने निकलते, कभी मेले में, कभी मंदिर में, हाथ में हाथ डाले। तब घर अलग थे, पर दिल एक थे।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, many Indian neighbours sitting together in a courtyard eating from shared plates, children eating from one thali and laughing, then a group walking happily to a fair holding hands, warm light, vivid colors"
+      "narration": "सुबह चार बजे से रात बारह बजे तक वो काम में लगी रहती है। रसोई, सफ़ाई, सबकी सेवा। और बदले में मिलते हैं ताने। सास कहती है, तुम्हें कुछ आता ही नहीं। ससुर टोकते हैं, ये क्या बनाया है? और बहू हर बात सह लेती है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a tired Indian daughter-in-law cooking and cleaning in the kitchen, a stern mother-in-law pointing and scolding, father-in-law frowning in the background, vivid colors"
     },
     {
-      "narration": "और आज? वही मोहल्ला है, पर ऊँची दीवारें हैं, बंद दरवाज़े हैं। हर घर में लोग अपने-अपने मोबाइल में गुम हैं। शर्मा आंटी की खिड़की से बगल का दरवाज़ा दिखता है, जो महीनों से नहीं खुला।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional lonely mood, a modern Indian neighbourhood with tall boundary walls and closed doors, people inside houses glued to their mobile phones, an elderly aunty looking sadly through her window at a shut neighbour's door, soft dusk light, vivid colors"
+      "narration": "साल बीतते गए। बहू की आँखों के नीचे काले घेरे आ गए। चेहरे की हँसी कहीं खो गई। पर ताने वैसे ही चलते रहे। वो सहती गई, सहती गई, और सहती गई। क्योंकि सबने कहा था, बस कुछ दिन की बात है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional sad mood, an exhausted Indian daughter-in-law with dark circles under her eyes standing alone by a window at night, calendar pages flying away to show years passing, soft dim light, vivid colors"
     },
     {
-      "narration": "एक दिन आंटी ने हलवा बनाया, और कटोरी हाथ में लिए सोचती रहीं, किसे दूँ? फिर हिम्मत करके उन्होंने बगल का दरवाज़ा खटखटाया। नया पड़ोसी हैरान होकर बोला, आप कौन? आंटी मुस्कुराईं, बेटा, मैं तुम्हारी पड़ोसी हूँ। हलवा लाई हूँ।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, an elderly Indian aunty holding a bowl of halwa knocking gently on a neighbour's door, a surprised young man opening the door, aunty smiling warmly, evening light, vivid colors"
+      "narration": "फिर एक दिन बहू बीमार पड़ गई। कमज़ोर, थकी हुई, बिस्तर पर अकेली। और सास-ससुर? वो तो आज भी सही-सलामत बैठे थे। जिनके जाने का इंतज़ार करते-करते बहू ने अपनी पूरी जवानी गँवा दी, वो तो वहीं के वहीं रहे।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a weak Indian daughter-in-law lying sick on a bed alone in a dim room, while healthy elderly in-laws sit and chat in the next room, vivid colors"
     },
     {
-      "narration": "उस लड़के ने हलवा चखा, और उसकी आँखें भर आईं। बोला, आंटी, कई साल बाद किसी ने ऐसे पूछा। दोनों साथ बैठकर खाने लगे। दोस्तो, दीवारें ऊँची मत कीजिए, दरवाज़ा खटखटा दीजिए। आज ही अपने पड़ोसी से बात कीजिए। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian man and an elderly aunty sitting together at a doorstep eating halwa from one bowl, his eyes wet with tears but smiling, warm golden light, vivid colors"
+      "narration": "सच ये है, सास-ससुर से पहले बहू ही टूट जाती है। सहना हल नहीं है। बहू भी इंसान है, उसे भी प्यार चाहिए, इज़्ज़त चाहिए। सासू माँ, ससुर जी, बहू को बेटी मानिए, वरना बुढ़ापे में बहुत पछताएँगे। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, an elderly Indian mother-in-law and father-in-law gently holding the hands of their daughter-in-law, tears in their eyes and a warm hopeful smile, golden light, vivid colors"
     }
   ]
 }
