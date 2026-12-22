@@ -1,31 +1,31 @@
 {
-  "title": "सास-ससुर का सोना-चाँदी मुझे नहीं चाहिए! पर जवानी में प्यार नहीं दिया, तो बुढ़ापे में ये सब किसके काम आएगा?",
-  "description": "सास-ससुर के साथ रहने में कोई दिक़्क़त नहीं, दिक़्क़त है उन तानों से जो रोज़ दिल में चुभते हैं। सोना-चाँदी दें या ना दें, बस दो मीठे बोल दे दीजिए। बहू को बेटी मानिए, यही सबसे बड़ा गहना है। ये रील हर उस सास-ससुर और बहू को भेजिए। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["सासबहू", "बहू", "ससुराल", "ताने", "बहूकोबेटीमानो", "औरत", "दिलछूनेवाली", "इमोशनल", "परिवार", "Reels"],
-  "hook": "सोना-चाँदी मत दीजिए, बस ताने मत दीजिए",
+  "title": "शादी में कहते हैं हमें कुछ नहीं चाहिए, फिर ताने क्यों? जिस पिता ने औकात से ज़्यादा दिया, उसकी बेटी को ही सुनना पड़ता है!",
+  "description": "शादी में सब कहते हैं, हमें कुछ नहीं चाहिए। और शादी के बाद ताने देते हैं, तुम्हारे घर से ये नहीं आया, वो नहीं आया। जिस पिता ने अपनी औकात से ज़्यादा दिया, उसकी बेटी को ही ताने सुनने पड़ते हैं। माँजी, आपके माँ-बाप ने आपको कितना दिया था? बहू भी किसी की बेटी है। बेटी को दहेज से नहीं, दिल से अपनाइए। ये रील हर उस सास को भेजिए। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["सासबहू", "बहू", "ससुराल", "दहेज", "ताने", "बेटीकापिता", "बहूकोबेटीमानो", "दिलछूनेवाली", "इमोशनल", "Reels"],
+  "hook": "हमें कुछ नहीं चाहिए, फिर शादी के बाद ताने क्यों?",
   "art_style": "indian_storybook",
   "voice_style": "एक जवान बहू की अपनी आवाज़ में, लड़की की नरम, भावुक और दर्द भरी आवाज़ में, जैसे वो खुद अपने मन की बात कह रही हो। कोई नैरेटर नहीं, सिर्फ़ बहू बोल रही है। आख़िर में ठहरकर, हाथ जोड़कर, सच्चाई और गर्मजोशी के साथ",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "मुझे आप लोगों के साथ रहने में कोई दिक़्क़त नहीं है। आप मेरे अपने हैं, मेरा घर हैं। दिक़्क़त बस इतनी है, कि रोज़ के ताने, अब दिल में चुभने लगे हैं।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian daughter-in-law in a saree sitting respectfully in a courtyard near her elderly mother-in-law and father-in-law, gentle sad smile, warm evening light, vivid colors"
+      "narration": "रिश्ते के वक़्त सास मुस्कुराकर बोली थीं, हमें तो कुछ नहीं चाहिए, बस लड़की अच्छी हो। मेरे पापा ने हाथ जोड़ लिए थे, और माँ आँखों में आँसू लिए मेरा सामान बाँध रही थीं।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, an Indian mother-in-law smiling and saying she wants nothing, the bride's father standing with folded hands and the bride's mother tearfully packing her daughter's belongings in a simple home, vivid colors"
     },
     {
-      "narration": "आप सोना-चाँदी दें या ना दें, मुझे कभी कोई शिकायत नहीं रही। मुझे आपके गहने नहीं चाहिए। बस इतना चाहिए, कि आप मुझे ताना ना दें। कि मैं तो बस लेने आई हूँ।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, an Indian mother-in-law closing a jewellery box and pointing a finger sternly, the young daughter-in-law standing with folded hands and teary eyes, vivid colors"
+      "narration": "मेरे पापा ने अपनी औकात से भी ज़्यादा दिया। सोना, बर्तन, पलंग, सब कुछ। कर्ज़ लेकर भी मेरी झोली भर दी, ताकि मुझे ससुराल में कभी कुछ सुनना ना पड़े।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, an Indian father with worried but loving eyes arranging wedding gifts, utensils, a bed and a small box of jewellery for his daughter, a ledger of debt on the table, vivid colors"
     },
     {
-      "narration": "रात को जब अकेली बैठती हूँ, तो सोचती हूँ। पहनने-ओढ़ने के दिन तो यूँ ही बीत गए। जवानी में कुछ नहीं दिया, तो बुढ़ापे में ये सोना-चाँदी किसके काम आएगा? बुढ़ापे में तो इंसान यही सोचता है, कि ये मेरे बच्चों के काम आएगा।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional sad mood, a young Indian daughter-in-law sitting alone at night near a window with moonlight, lost in thought, a closed old jewellery trunk in the corner, vivid colors"
+      "narration": "पर ससुराल आते ही सामान देखकर ताने शुरू हो गए। ये कितने का होगा? तुम्हारे घर से ये नहीं आया, वो नहीं आया। मैं चुपचाप सुनती रही, और मेरी आँखें भर आईं।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional sad mood, a young Indian bride in a red saree standing in her in-laws' house, the mother-in-law inspecting the wedding gifts with a taunting expression, the bride listening quietly with tearful eyes, vivid colors"
     },
     {
-      "narration": "आप देंगे, तो ठीक। नहीं देंगे, तो भी ठीक। जैसे मैंने अपना वक़्त काटा है, वैसे ही मेरे बच्चे भी काट लेंगे। पर याद रखिए, इंसान जो बोता है, वही काटता है। आज जो आप दे रहे हैं, कल वही लौटकर आएगा।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian mother holding her small child close to her chest, looking calmly and sadly toward her in-laws in the background, soft golden light, vivid colors"
+      "narration": "माँजी, जब आपको कुछ नहीं चाहिए था, तो ये हिसाब क्यों? मैं बस इतना पूछना चाहती हूँ, आपके माँ-बाप ने आपको कितना सोना-चाँदी दिया था? और क्या आपकी बहू किसी की बेटी नहीं है?",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian daughter-in-law calmly and bravely looking at her mother-in-law and asking a question with moist eyes, the mother-in-law stunned and silent, warm light, vivid colors"
     },
     {
-      "narration": "सासू माँ, ससुर जी, मैं हाथ जोड़ती हूँ। सोना-चाँदी मत दीजिए, बस दो मीठे बोल दे दीजिए। बहू को बेटी मान लीजिए, यही सबसे बड़ा गहना है। अगर ये बात दिल को छू गई, तो शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian daughter-in-law with folded hands and tears, elderly in-laws looking at her softly with moist eyes, warm golden light, vivid colors"
+      "narration": "बेटी का पिता सब कुछ लुटाकर भी सिर झुकाए खड़ा रहता है। सासू माँ, बहू भी किसी की लाडली बेटी है। उसे दहेज से नहीं, दिल से अपनाइए। अगर बात दिल को छू गई, तो शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian daughter-in-law with folded hands and tears, her father in the background with a tired loving smile, the mother-in-law looking at her softly with moist eyes, golden light, vivid colors"
     }
   ]
 }
