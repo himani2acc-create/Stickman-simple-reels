@@ -1,31 +1,31 @@
 {
-  "title": "सास-ससुर कितने दिन के हैं, एडजस्ट कर लो! और बहू सहते-सहते खुद ही खत्म हो गई",
-  "description": "लोग कहते हैं, सास-ससुर कितने दिन के हैं, आज एडजस्ट कर लो, कल सुख ही सुख होगा। और बहू सहती जाती है, सहती जाती है। पर सास-ससुर से पहले बहू ही टूट जाती है। बहू भी इंसान है, उसे भी प्यार और इज़्ज़त चाहिए। बहू को बेटी मानिए। ये रील हर उस सास-ससुर और बहू को भेजिए। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["सासबहू", "बहू", "ससुराल", "एडजस्ट", "बहूकोबेटीमानो", "औरत", "दिलछूनेवाली", "इमोशनल", "परिवार", "Reels"],
-  "hook": "सास-ससुर कितने दिन के हैं, एडजस्ट कर लो! पर बहू पहले ही खत्म हो गई",
+  "title": "सास-ससुर का सोना-चाँदी मुझे नहीं चाहिए! पर जवानी में प्यार नहीं दिया, तो बुढ़ापे में ये सब किसके काम आएगा?",
+  "description": "सास-ससुर के साथ रहने में कोई दिक़्क़त नहीं, दिक़्क़त है उन तानों से जो रोज़ दिल में चुभते हैं। सोना-चाँदी दें या ना दें, बस दो मीठे बोल दे दीजिए। बहू को बेटी मानिए, यही सबसे बड़ा गहना है। ये रील हर उस सास-ससुर और बहू को भेजिए। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["सासबहू", "बहू", "ससुराल", "ताने", "बहूकोबेटीमानो", "औरत", "दिलछूनेवाली", "इमोशनल", "परिवार", "Reels"],
+  "hook": "सोना-चाँदी मत दीजिए, बस ताने मत दीजिए",
   "art_style": "indian_storybook",
-  "voice_style": "धीमी, भारी, दर्द भरी और दिल को छू लेने वाली आवाज़ में, जैसे कोई बहू अपना दर्द सुना रही हो। आख़िर में ठहरकर, सच्चाई और गर्मजोशी के साथ",
+  "voice_style": "एक जवान बहू की अपनी आवाज़ में, लड़की की नरम, भावुक और दर्द भरी आवाज़ में, जैसे वो खुद अपने मन की बात कह रही हो। कोई नैरेटर नहीं, सिर्फ़ बहू बोल रही है। आख़िर में ठहरकर, हाथ जोड़कर, सच्चाई और गर्मजोशी के साथ",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "शादी के बाद सब कहते हैं, बेटा, सास-ससुर कितने दिन के हैं? आज एडजस्ट कर लो, कल तुम्हें सुख ही सुख होंगे। और बहू मुस्कुराकर सिर हिला देती है। सोचती है, चलो, कुछ दिन की ही तो बात है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bride in a red saree standing in a courtyard of her in-laws' house, relatives and elders advising her, she nods quietly with a faint smile, warm light, vivid colors"
+      "narration": "मुझे आप लोगों के साथ रहने में कोई दिक़्क़त नहीं है। आप मेरे अपने हैं, मेरा घर हैं। दिक़्क़त बस इतनी है, कि रोज़ के ताने, अब दिल में चुभने लगे हैं।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian daughter-in-law in a saree sitting respectfully in a courtyard near her elderly mother-in-law and father-in-law, gentle sad smile, warm evening light, vivid colors"
     },
     {
-      "narration": "सुबह चार बजे से रात बारह बजे तक वो काम में लगी रहती है। रसोई, सफ़ाई, सबकी सेवा। और बदले में मिलते हैं ताने। सास कहती है, तुम्हें कुछ आता ही नहीं। ससुर टोकते हैं, ये क्या बनाया है? और बहू हर बात सह लेती है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a tired Indian daughter-in-law cooking and cleaning in the kitchen, a stern mother-in-law pointing and scolding, father-in-law frowning in the background, vivid colors"
+      "narration": "आप सोना-चाँदी दें या ना दें, मुझे कभी कोई शिकायत नहीं रही। मुझे आपके गहने नहीं चाहिए। बस इतना चाहिए, कि आप मुझे ताना ना दें। कि मैं तो बस लेने आई हूँ।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, an Indian mother-in-law closing a jewellery box and pointing a finger sternly, the young daughter-in-law standing with folded hands and teary eyes, vivid colors"
     },
     {
-      "narration": "साल बीतते गए। बहू की आँखों के नीचे काले घेरे आ गए। चेहरे की हँसी कहीं खो गई। पर ताने वैसे ही चलते रहे। वो सहती गई, सहती गई, और सहती गई। क्योंकि सबने कहा था, बस कुछ दिन की बात है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional sad mood, an exhausted Indian daughter-in-law with dark circles under her eyes standing alone by a window at night, calendar pages flying away to show years passing, soft dim light, vivid colors"
+      "narration": "रात को जब अकेली बैठती हूँ, तो सोचती हूँ। पहनने-ओढ़ने के दिन तो यूँ ही बीत गए। जवानी में कुछ नहीं दिया, तो बुढ़ापे में ये सोना-चाँदी किसके काम आएगा? बुढ़ापे में तो इंसान यही सोचता है, कि ये मेरे बच्चों के काम आएगा।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional sad mood, a young Indian daughter-in-law sitting alone at night near a window with moonlight, lost in thought, a closed old jewellery trunk in the corner, vivid colors"
     },
     {
-      "narration": "फिर एक दिन बहू बीमार पड़ गई। कमज़ोर, थकी हुई, बिस्तर पर अकेली। और सास-ससुर? वो तो आज भी सही-सलामत बैठे थे। जिनके जाने का इंतज़ार करते-करते बहू ने अपनी पूरी जवानी गँवा दी, वो तो वहीं के वहीं रहे।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a weak Indian daughter-in-law lying sick on a bed alone in a dim room, while healthy elderly in-laws sit and chat in the next room, vivid colors"
+      "narration": "आप देंगे, तो ठीक। नहीं देंगे, तो भी ठीक। जैसे मैंने अपना वक़्त काटा है, वैसे ही मेरे बच्चे भी काट लेंगे। पर याद रखिए, इंसान जो बोता है, वही काटता है। आज जो आप दे रहे हैं, कल वही लौटकर आएगा।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian mother holding her small child close to her chest, looking calmly and sadly toward her in-laws in the background, soft golden light, vivid colors"
     },
     {
-      "narration": "सच ये है, सास-ससुर से पहले बहू ही टूट जाती है। सहना हल नहीं है। बहू भी इंसान है, उसे भी प्यार चाहिए, इज़्ज़त चाहिए। सासू माँ, ससुर जी, बहू को बेटी मानिए, वरना बुढ़ापे में बहुत पछताएँगे। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, an elderly Indian mother-in-law and father-in-law gently holding the hands of their daughter-in-law, tears in their eyes and a warm hopeful smile, golden light, vivid colors"
+      "narration": "सासू माँ, ससुर जी, मैं हाथ जोड़ती हूँ। सोना-चाँदी मत दीजिए, बस दो मीठे बोल दे दीजिए। बहू को बेटी मान लीजिए, यही सबसे बड़ा गहना है। अगर ये बात दिल को छू गई, तो शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian daughter-in-law with folded hands and tears, elderly in-laws looking at her softly with moist eyes, warm golden light, vivid colors"
     }
   ]
 }
