@@ -1,0 +1,92 @@
+name: Log Reel Run
+
+# After every "Simple Stickman Reel" run (success, failure or cancelled) its log is saved in logs/.
+# logs/INDEX.md: one line per run, newest first. logs/runs/: error lines plus the end of each log.
+
+on:
+  workflow_run:
+    workflows: ["Simple Stickman Reel"]
+    types: [completed]
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  log:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Save the run log
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          RUN_NUMBER: ${{ github.event.workflow_run.run_number }}
+          ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
+          RESULT: ${{ github.event.workflow_run.conclusion }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+          EVENT: ${{ github.event.workflow_run.event }}
+          URL: ${{ github.event.workflow_run.html_url }}
+        run: |
+          STAMP=$(TZ=Asia/Kolkata date '+%Y-%m-%d_%H-%M')
+          NAME="${STAMP}_run${RUN_NUMBER}-${ATTEMPT}_${RESULT}.md"
+          TITLE="(manual run)"
+          if [ "$EVENT" = "push" ]; then
+            TITLE=$(git show "$HEAD_SHA:jobs/package.json" | jq -r '.title // "(no title)"' | tr '\n|' '  ') || TITLE="(title not read)"
+          fi
+
+          gh run view "$RUN_ID" --attempt "$ATTEMPT" --log > /tmp/full.log 2>&1 || true
+          sed -i -e 's/\x1b\[[0-9;]*m//g' -e 's/\([?&][A-Za-z_-]*\(token\|key\|sig\|signature\)=\)[^& "]*/\1***/gi' /tmp/full.log
+
+          {
+            echo "# Run $RUN_NUMBER (attempt $ATTEMPT): $RESULT"
+            echo
+            echo "- Title: $TITLE"
+            echo "- Time (IST): $STAMP"
+            echo "- Commit: $HEAD_SHA"
+            echo "- Link: $URL"
+            echo
+            echo "## Steps"
+            gh run view "$RUN_ID" --attempt "$ATTEMPT" --json jobs --jq '.jobs[].steps[] | "- \(.name): \(.conclusion)"' || true
+            echo
+            echo "## Error and posting lines"
+            echo '~~~'
+            grep -iE 'error|fail|exception|traceback|buffer|quota|429' /tmp/full.log | cut -c1-600 | tail -n 80 || true
+            echo '~~~'
+            echo
+            echo "## End of log"
+            echo '~~~'
+            tail -n 250 /tmp/full.log | cut -c1-600
+            echo '~~~'
+          } > "/tmp/$NAME"
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          LINE="| $STAMP | $RUN_NUMBER-$ATTEMPT | $RESULT | $TITLE | [log](runs/$NAME) |"
+
+          # retry from a fresh main if something else was pushed meanwhile
+          for i in 1 2 3 4 5; do
+            git fetch origin main && git reset --hard origin/main
+            mkdir -p logs/runs
+            cp "/tmp/$NAME" logs/runs/
+            OLD=$(tail -n +5 logs/INDEX.md 2>/dev/null | head -n 99 || true)
+            {
+              echo "# Reel run log"
+              echo
+              echo "| Time (IST) | Run | Result | Title | Log |"
+              echo "|---|---|---|---|---|"
+              echo "$LINE"
+              [ -n "$OLD" ] && echo "$OLD"
+            } > logs/INDEX.md
+            # keep the 100 newest log files
+            ls -1 logs/runs/*.md | sort -r | tail -n +101 | xargs -r rm
+            git add -A logs
+            git commit -m "log: run $RUN_NUMBER $RESULT [skip ci]"
+            git push origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
