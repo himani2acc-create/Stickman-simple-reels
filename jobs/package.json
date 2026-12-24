@@ -1,31 +1,31 @@
 {
-  "title": "जो माँ-बाप अपने बेटे को ही नहीं अपना पाए, ज़रूरत पर इस्तेमाल करके फेंक दिया, वो बहू को क्या अपनाएँगे!",
-  "description": "जो माँ-बाप अपने ही बेटे को अपना नहीं पाते, सिर्फ़ ज़रूरत पर उसे याद करते हैं और काम निकलते ही ताने देते हैं, वो दूसरे घर से आई बेटी को कैसे अपनाएँगे। बेटे को बेटा मानिए, सिर्फ़ ज़रूरत का सहारा नहीं। ये रील हर उस माँ-बाप को भेजिए जो ये बात समझ नहीं पाते। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["बहू", "बेटा", "माँबाप", "ससुराल", "रिश्ते", "बहूकोबेटीमानो", "दिलछूनेवाली", "इमोशनल", "परिवार", "Reels"],
-  "hook": "जो अपने बेटे को न अपना सका, वो बहू को क्या अपनाएगा",
+  "title": "अरेंज मैरिज में रिश्ता बराबरी का देखिए! वरना बेटी ज़िंदगी भर गालियाँ सुनेगी",
+  "description": "अरेंज मैरिज में सिर्फ़ घर और कमाई मत देखिए, लड़के का स्वभाव देखिए। रिश्ता बराबरी का हो, चाहे एक कमाए और एक घर सँभाले, इज़्ज़त दोनों की बराबर हो। जो पति गालियाँ दे, उसके साथ बेटी सारी उम्र झेलेगी। ये रील हर उस माँ-बाप को भेजिए जो बेटी का रिश्ता देख रहे हैं। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["अरेंजमैरिज", "पतिपत्नी", "बेटी", "शादी", "रिश्ते", "बराबरी", "माँबाप", "दिलछूनेवाली", "इमोशनल", "Reels"],
+  "hook": "बेटी का रिश्ता करें, तो लड़का नहीं, उसका स्वभाव देखिए",
   "art_style": "indian_storybook",
-  "voice_style": "एक जवान बहू की अपनी आवाज़ में, लड़की की नरम, भावुक और दर्द भरी आवाज़ में, जैसे वो खुद अपने मन की बात कह रही हो। कोई नैरेटर नहीं, सिर्फ़ बहू बोल रही है। आख़िर में ठहरकर, सच्चाई और गर्मजोशी के साथ",
+  "voice_style": "एक जवान लड़की की अपनी आवाज़ में, नरम, भावुक और दर्द भरी आवाज़ में, जैसे वो खुद अपने मन की बात कह रही हो। कोई नैरेटर नहीं, सिर्फ़ वही लड़की बोल रही है। आख़िर में ठहरकर, हाथ जोड़कर, सच्चाई और गर्मजोशी के साथ",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "मैंने इस घर में आकर एक बात देखी। मेरे पति सुबह से शाम तक घर की दुकान पर खड़े रहते हैं। माल उतारते हैं, ग्राहक सँभालते हैं। फिर भी माँ-बाप कहते हैं, तू करता ही क्या है, बस दुकान पर खड़ा रहता है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian man working hard behind the counter of a small family grocery shop, carrying sacks, while his elderly parents sit at the cash box looking at him coldly, warm evening light, vivid colors"
+      "narration": "मेरी अरेंज मैरिज तय हो रही थी। लड़के वाले आए, चाय-नाश्ता हुआ। मेरे माँ-बाप ने बस इतना देखा, कि घर अच्छा है और लड़का कमाता है। ना उसका स्वभाव पूछा, ना उसकी बातचीत देखी। मैं चुपचाप खड़ी रही।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, an Indian arranged marriage meeting in a living room, a young bride in a simple saree standing quietly with lowered eyes while her parents and the groom's family talk over tea, warm evening light, vivid colors"
     },
     {
-      "narration": "पर जिस दिन दुकान पर भीड़ होती है, या बाबूजी की तबीयत ढीली होती है, तब यही बेटा सब सँभालता है। तब कहते हैं, बेटा, तू ना होता तो हम क्या करते। और जैसे ही काम निकल जाता है, फिर वही ताने।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a busy crowded Indian shop, the son managing everything alone while the elderly father rests on a stool and the mother pats his shoulder, next frame feeling of her turning away, vivid colors"
+      "narration": "शादी के बाद मैंने देखा, यहाँ रिश्ता बराबरी का नहीं है। मैं सुबह से रात तक घर सँभालती हूँ। फिर भी वो कहते हैं, तू करती ही क्या है, कमाता तो मैं हूँ। मेरी मेहनत की कोई क़ीमत ही नहीं।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional sad mood, a young Indian wife in a saree tired after cooking and cleaning in a home kitchen, her husband pointing a finger at her sternly from the doorway, vivid colors"
     },
     {
-      "narration": "मैं देखती रही। इस घर में बेटे को भी ज़रूरत पर पुकारा जाता है, और काम निकलते ही किनारे कर दिया जाता है। उसकी थकान किसी को नहीं दिखती। उसका दर्द, सिर्फ़ मुझे दिखा।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional sad mood, a young Indian daughter-in-law in a saree standing at the doorway of the shop, watching her tired husband sitting alone on a sack while the elderly parents ignore him, soft golden light, vivid colors"
+      "narration": "छोटी-छोटी बात पर वो गालियाँ देने लगे। मैं रोती रही, पर चुप रही। जब फ़ोन पर माँ को बताया, तो माँ ने कहा, बेटा सह ले, अब वही तेरा घर है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional sad mood, a young Indian wife sitting alone in a corner of a room holding a phone to her ear with tears on her cheeks, her angry husband shadow in the background, vivid colors"
     },
     {
-      "narration": "मैं रात को सोचती हूँ। जो माँ-बाप अपने खून को ही नहीं अपना पाए, वो दूसरे घर से आई बेटी को कैसे अपनाएँगे? शटर गिराकर जब वो चुपचाप आए, तो मैंने बस उनका हाथ थाम लिया।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian husband pulling down the shop shutter at night, his wife gently holding his hand, moonlight and warm shop lamp glow, vivid colors"
+      "narration": "रात को अकेली बैठकर सोचती हूँ। काश मेरे माँ-बाप ने रिश्ता जोड़ने से पहले देख लिया होता, कि ये इंसान कैसा है। घर और दौलत नहीं, इंसान देखना चाहिए था। अब पूरी ज़िंदगी झेलनी है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian wife sitting alone at night near a window with moonlight on her face, lost in thought, an old wedding photo frame beside her, vivid colors"
     },
     {
-      "narration": "माँजी, बाबूजी, मैं हाथ जोड़कर कहती हूँ। बेटे को बेटा मानिए, सिर्फ़ ज़रूरत का सहारा नहीं। जो अपने बच्चे को अपना लेता है, वही बहू को भी बेटी बना पाता है। अगर ये बात दिल को छू गई, तो शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian daughter-in-law with folded hands and tears looking straight ahead, her husband beside her, elderly parents in the background with moist eyes, warm golden light, vivid colors"
+      "narration": "माँ-बाप जी, मैं हाथ जोड़कर कहती हूँ। बेटी की शादी करें, तो लड़के का स्वभाव देखिए। रिश्ता बराबरी का हो, चाहे एक कमाए और एक घर सँभाले, इज़्ज़त दोनों की बराबर हो। अगर ये बात दिल को छू गई, तो शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian daughter with folded hands and tears looking straight ahead, her elderly parents behind her with moist eyes, warm golden light, vivid colors"
     }
   ]
 }
