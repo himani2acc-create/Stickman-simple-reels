@@ -1,31 +1,31 @@
 {
-  "title": "सास-ससुर का सोना-चाँदी मुझे नहीं चाहिए! पर जवानी में प्यार नहीं दिया, तो बुढ़ापे में ये सब किसके काम आएगा?",
-  "description": "सास-ससुर के साथ रहने में कोई दिक़्क़त नहीं, दिक़्क़त है उन तानों से जो रोज़ दिल में चुभते हैं। सोना-चाँदी दें या ना दें, बस दो मीठे बोल दे दीजिए। बहू को बेटी मानिए, यही सबसे बड़ा गहना है। ये रील हर उस सास-ससुर और बहू को भेजिए। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["सासबहू", "बहू", "ससुराल", "ताने", "बहूकोबेटीमानो", "औरत", "दिलछूनेवाली", "इमोशनल", "परिवार", "Reels"],
-  "hook": "सोना-चाँदी मत दीजिए, बस ताने मत दीजिए",
+  "title": "जो माँ-बाप अपने बेटे को ही नहीं अपना पाए, ज़रूरत पर इस्तेमाल करके फेंक दिया, वो बहू को क्या अपनाएँगे!",
+  "description": "जो माँ-बाप अपने ही बेटे को अपना नहीं पाते, सिर्फ़ ज़रूरत पर उसे याद करते हैं और काम निकलते ही ताने देते हैं, वो दूसरे घर से आई बेटी को कैसे अपनाएँगे। बेटे को बेटा मानिए, सिर्फ़ ज़रूरत का सहारा नहीं। ये रील हर उस माँ-बाप को भेजिए जो ये बात समझ नहीं पाते। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["बहू", "बेटा", "माँबाप", "ससुराल", "रिश्ते", "बहूकोबेटीमानो", "दिलछूनेवाली", "इमोशनल", "परिवार", "Reels"],
+  "hook": "जो अपने बेटे को न अपना सका, वो बहू को क्या अपनाएगा",
   "art_style": "indian_storybook",
-  "voice_style": "एक जवान बहू की अपनी आवाज़ में, लड़की की नरम, भावुक और दर्द भरी आवाज़ में, जैसे वो खुद अपने मन की बात कह रही हो। कोई नैरेटर नहीं, सिर्फ़ बहू बोल रही है। आख़िर में ठहरकर, हाथ जोड़कर, सच्चाई और गर्मजोशी के साथ",
+  "voice_style": "एक जवान बहू की अपनी आवाज़ में, लड़की की नरम, भावुक और दर्द भरी आवाज़ में, जैसे वो खुद अपने मन की बात कह रही हो। कोई नैरेटर नहीं, सिर्फ़ बहू बोल रही है। आख़िर में ठहरकर, सच्चाई और गर्मजोशी के साथ",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "मुझे आप लोगों के साथ रहने में कोई दिक़्क़त नहीं है। आप मेरे अपने हैं, मेरा घर हैं। दिक़्क़त बस इतनी है, कि रोज़ के ताने, अब दिल में चुभने लगे हैं।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian daughter-in-law in a saree sitting respectfully in a courtyard near her elderly mother-in-law and father-in-law, gentle sad smile, warm evening light, vivid colors"
+      "narration": "मैंने इस घर में आकर एक बात देखी। मेरे पति सुबह से शाम तक घर की दुकान पर खड़े रहते हैं। माल उतारते हैं, ग्राहक सँभालते हैं। फिर भी माँ-बाप कहते हैं, तू करता ही क्या है, बस दुकान पर खड़ा रहता है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian man working hard behind the counter of a small family grocery shop, carrying sacks, while his elderly parents sit at the cash box looking at him coldly, warm evening light, vivid colors"
     },
     {
-      "narration": "आप सोना-चाँदी दें या ना दें, मुझे कभी कोई शिकायत नहीं रही। मुझे आपके गहने नहीं चाहिए। बस इतना चाहिए, कि आप मुझे ताना ना दें। कि मैं तो बस लेने आई हूँ।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, an Indian mother-in-law closing a jewellery box and pointing a finger sternly, the young daughter-in-law standing with folded hands and teary eyes, vivid colors"
+      "narration": "पर जिस दिन दुकान पर भीड़ होती है, या बाबूजी की तबीयत ढीली होती है, तब यही बेटा सब सँभालता है। तब कहते हैं, बेटा, तू ना होता तो हम क्या करते। और जैसे ही काम निकल जाता है, फिर वही ताने।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a busy crowded Indian shop, the son managing everything alone while the elderly father rests on a stool and the mother pats his shoulder, next frame feeling of her turning away, vivid colors"
     },
     {
-      "narration": "रात को जब अकेली बैठती हूँ, तो सोचती हूँ। पहनने-ओढ़ने के दिन तो यूँ ही बीत गए। जवानी में कुछ नहीं दिया, तो बुढ़ापे में ये सोना-चाँदी किसके काम आएगा? बुढ़ापे में तो इंसान यही सोचता है, कि ये मेरे बच्चों के काम आएगा।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional sad mood, a young Indian daughter-in-law sitting alone at night near a window with moonlight, lost in thought, a closed old jewellery trunk in the corner, vivid colors"
+      "narration": "मैं देखती रही। इस घर में बेटे को भी ज़रूरत पर पुकारा जाता है, और काम निकलते ही किनारे कर दिया जाता है। उसकी थकान किसी को नहीं दिखती। उसका दर्द, सिर्फ़ मुझे दिखा।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional sad mood, a young Indian daughter-in-law in a saree standing at the doorway of the shop, watching her tired husband sitting alone on a sack while the elderly parents ignore him, soft golden light, vivid colors"
     },
     {
-      "narration": "आप देंगे, तो ठीक। नहीं देंगे, तो भी ठीक। जैसे मैंने अपना वक़्त काटा है, वैसे ही मेरे बच्चे भी काट लेंगे। पर याद रखिए, इंसान जो बोता है, वही काटता है। आज जो आप दे रहे हैं, कल वही लौटकर आएगा।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian mother holding her small child close to her chest, looking calmly and sadly toward her in-laws in the background, soft golden light, vivid colors"
+      "narration": "मैं रात को सोचती हूँ। जो माँ-बाप अपने खून को ही नहीं अपना पाए, वो दूसरे घर से आई बेटी को कैसे अपनाएँगे? शटर गिराकर जब वो चुपचाप आए, तो मैंने बस उनका हाथ थाम लिया।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian husband pulling down the shop shutter at night, his wife gently holding his hand, moonlight and warm shop lamp glow, vivid colors"
     },
     {
-      "narration": "सासू माँ, ससुर जी, मैं हाथ जोड़ती हूँ। सोना-चाँदी मत दीजिए, बस दो मीठे बोल दे दीजिए। बहू को बेटी मान लीजिए, यही सबसे बड़ा गहना है। अगर ये बात दिल को छू गई, तो शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian daughter-in-law with folded hands and tears, elderly in-laws looking at her softly with moist eyes, warm golden light, vivid colors"
+      "narration": "माँजी, बाबूजी, मैं हाथ जोड़कर कहती हूँ। बेटे को बेटा मानिए, सिर्फ़ ज़रूरत का सहारा नहीं। जो अपने बच्चे को अपना लेता है, वही बहू को भी बेटी बना पाता है। अगर ये बात दिल को छू गई, तो शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian daughter-in-law with folded hands and tears looking straight ahead, her husband beside her, elderly parents in the background with moist eyes, warm golden light, vivid colors"
     }
   ]
 }
