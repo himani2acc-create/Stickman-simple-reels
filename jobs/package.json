@@ -1,31 +1,31 @@
 {
-  "title": "अरेंज मैरिज में रिश्ता बराबरी का देखिए! वरना बेटी ज़िंदगी भर गालियाँ सुनेगी",
-  "description": "अरेंज मैरिज में सिर्फ़ घर और कमाई मत देखिए, लड़के का स्वभाव देखिए। रिश्ता बराबरी का हो, चाहे एक कमाए और एक घर सँभाले, इज़्ज़त दोनों की बराबर हो। जो पति गालियाँ दे, उसके साथ बेटी सारी उम्र झेलेगी। ये रील हर उस माँ-बाप को भेजिए जो बेटी का रिश्ता देख रहे हैं। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["अरेंजमैरिज", "पतिपत्नी", "बेटी", "शादी", "रिश्ते", "बराबरी", "माँबाप", "दिलछूनेवाली", "इमोशनल", "Reels"],
-  "hook": "बेटी का रिश्ता करें, तो लड़का नहीं, उसका स्वभाव देखिए",
+  "title": "टीचर बनाम बंटी! पाँच आम में से तीन ही क्यों बचे? हँसी न रुके",
+  "description": "टीचर ने पूछा पाँच आम में से दो माँग लूँ तो क्या बचेगा, और बंटी का जवाब सुनकर टीचर ने सिर पकड़ लिया। ये चुटकुला उस दोस्त को भेजिए जिसे हँसना पसंद है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["चुटकुला", "बंटी", "टीचर", "कॉमेडी", "हँसी", "स्कूल", "मज़ेदार", "फनी", "Reels"],
+  "hook": "टीचर बनाम बंटी: पाँच आम का हिसाब",
   "art_style": "indian_storybook",
-  "voice_style": "एक जवान लड़की की अपनी आवाज़ में, नरम, भावुक और दर्द भरी आवाज़ में, जैसे वो खुद अपने मन की बात कह रही हो। कोई नैरेटर नहीं, सिर्फ़ वही लड़की बोल रही है। आख़िर में ठहरकर, हाथ जोड़कर, सच्चाई और गर्मजोशी के साथ",
-  "mood": "emotional",
+  "voice_style": "हल्की-फुल्की, मज़ेदार और चुलबुली आवाज़ में, जैसे कोई दोस्त चुटकुला सुना रहा हो। टीचर के संवाद में थोड़ी गंभीरता, और बंटी के संवाद में मासूम शरारत। आख़िर में हँसी के साथ",
+  "mood": "comedy",
   "scenes": [
     {
-      "narration": "मेरी अरेंज मैरिज तय हो रही थी। लड़के वाले आए, चाय-नाश्ता हुआ। मेरे माँ-बाप ने बस इतना देखा, कि घर अच्छा है और लड़का कमाता है। ना उसका स्वभाव पूछा, ना उसकी बातचीत देखी। मैं चुपचाप खड़ी रही।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, an Indian arranged marriage meeting in a living room, a young bride in a simple saree standing quietly with lowered eyes while her parents and the groom's family talk over tea, warm evening light, vivid colors"
+      "narration": "आज की कहानी है, टीचर बनाम बंटी। क्लास में टीचर ने पूछा, बंटी, बताओ, अगर तुम्हारे पास पाँच आम हों, और मैं दो माँग लूँ, तो क्या बचेगा? बंटी तुरंत बोला, मैडम, तीन आम।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, an Indian school classroom, a teacher in a saree standing near the blackboard asking a question, a cheerful little boy Bunty in school uniform standing at his desk answering confidently, vivid colors"
     },
     {
-      "narration": "शादी के बाद मैंने देखा, यहाँ रिश्ता बराबरी का नहीं है। मैं सुबह से रात तक घर सँभालती हूँ। फिर भी वो कहते हैं, तू करती ही क्या है, कमाता तो मैं हूँ। मेरी मेहनत की कोई क़ीमत ही नहीं।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional sad mood, a young Indian wife in a saree tired after cooking and cleaning in a home kitchen, her husband pointing a finger at her sternly from the doorway, vivid colors"
+      "narration": "टीचर खुश होकर बोली, शाबाश! फिर उसने पूछा, अब ये बताओ, तुम्हारे पास पाँच आम हों, और मैं दो छीन लूँ, तो? बंटी ने थोड़ा सोचा, और बोला, मैडम, तब भी तीन आम बचेंगे।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a smiling Indian teacher clapping in a classroom, a little schoolboy Bunty scratching his head thinking with a thought bubble of mangoes, vivid colors"
     },
     {
-      "narration": "छोटी-छोटी बात पर वो गालियाँ देने लगे। मैं रोती रही, पर चुप रही। जब फ़ोन पर माँ को बताया, तो माँ ने कहा, बेटा सह ले, अब वही तेरा घर है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional sad mood, a young Indian wife sitting alone in a corner of a room holding a phone to her ear with tears on her cheeks, her angry husband shadow in the background, vivid colors"
+      "narration": "टीचर हैरान रह गई। उसने पूछा, कैसे? बंटी ने मासूम चेहरे से कहा, मैडम, बाकी तीन आम तो मैंने पहले ही खा लिए थे। इसलिए पाँच थे ही नहीं!",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a shocked Indian teacher with wide eyes and open mouth, a mischievous little boy Bunty with an innocent grin and mango juice on his face, a mango seed on his desk, vivid colors"
     },
     {
-      "narration": "रात को अकेली बैठकर सोचती हूँ। काश मेरे माँ-बाप ने रिश्ता जोड़ने से पहले देख लिया होता, कि ये इंसान कैसा है। घर और दौलत नहीं, इंसान देखना चाहिए था। अब पूरी ज़िंदगी झेलनी है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian wife sitting alone at night near a window with moonlight on her face, lost in thought, an old wedding photo frame beside her, vivid colors"
+      "narration": "टीचर ने अपना सिर पकड़ लिया। पूरी क्लास हँसते-हँसते लोटपोट हो गई। और बंटी, वो पीछे बैठकर मुस्कुराता रहा, जैसे कुछ हुआ ही न हो।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a teacher holding her head in despair, school children laughing loudly at their desks, Bunty smiling calmly in the back row, vivid colors"
     },
     {
-      "narration": "माँ-बाप जी, मैं हाथ जोड़कर कहती हूँ। बेटी की शादी करें, तो लड़के का स्वभाव देखिए। रिश्ता बराबरी का हो, चाहे एक कमाए और एक घर सँभाले, इज़्ज़त दोनों की बराबर हो। अगर ये बात दिल को छू गई, तो शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional heart-touching mood, a young Indian daughter with folded hands and tears looking straight ahead, her elderly parents behind her with moist eyes, warm golden light, vivid colors"
+      "narration": "तो दोस्तों, बंटी से हिसाब में जीतना मुश्किल है। अगर ये चुटकुला सुनकर हँसी आई, तो उस दोस्त को भेजिए जिसे हँसना पसंद है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a happy little boy Bunty holding a big juicy mango and giving a thumbs up with a wide smile, colorful confetti around, vivid colors"
     }
   ]
 }
