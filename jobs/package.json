@@ -1,31 +1,31 @@
 {
-  "title": "टीचर बनाम बंटी! पाँच आम में से तीन ही क्यों बचे? हँसी न रुके",
-  "description": "टीचर ने पूछा पाँच आम में से दो माँग लूँ तो क्या बचेगा, और बंटी का जवाब सुनकर टीचर ने सिर पकड़ लिया। ये चुटकुला उस दोस्त को भेजिए जिसे हँसना पसंद है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["चुटकुला", "बंटी", "टीचर", "कॉमेडी", "हँसी", "स्कूल", "मज़ेदार", "फनी", "Reels"],
-  "hook": "टीचर बनाम बंटी: पाँच आम का हिसाब",
+  "title": "पापा बोले रिज़ल्ट कैसा आया? पप्पू बोला, एक अच्छी ख़बर है! हँसी न रुके",
+  "description": "पप्पू रिज़ल्ट लेकर आया और बोला, पापा, एक अच्छी ख़बर है और एक बुरी। अच्छी ख़बर सुनकर पापा खुश हुए, पर बुरी ख़बर सुनकर चप्पल उठा ली। ये चुटकुला उस दोस्त को भेजिए जिसका रिज़ल्ट कभी अच्छा नहीं आया। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["चुटकुला", "पप्पू", "पापा", "रिज़ल्ट", "कॉमेडी", "हँसी", "स्कूल", "मज़ेदार", "फनी", "Reels"],
+  "hook": "पप्पू का रिज़ल्ट: एक अच्छी ख़बर और एक बुरी ख़बर",
   "art_style": "indian_storybook",
-  "voice_style": "हल्की-फुल्की, मज़ेदार और चुलबुली आवाज़ में, जैसे कोई दोस्त चुटकुला सुना रहा हो। टीचर के संवाद में थोड़ी गंभीरता, और बंटी के संवाद में मासूम शरारत। आख़िर में हँसी के साथ",
+  "voice_style": "हल्की-फुल्की, मज़ेदार और चुलबुली आवाज़ में, जैसे कोई दोस्त चुटकुला सुना रहा हो। पप्पू के संवाद में मासूम शरारत, पापा के संवाद में पहले खुशी और फिर गुस्सा। आख़िर में हँसी के साथ",
   "mood": "comedy",
   "scenes": [
     {
-      "narration": "आज की कहानी है, टीचर बनाम बंटी। क्लास में टीचर ने पूछा, बंटी, बताओ, अगर तुम्हारे पास पाँच आम हों, और मैं दो माँग लूँ, तो क्या बचेगा? बंटी तुरंत बोला, मैडम, तीन आम।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, an Indian school classroom, a teacher in a saree standing near the blackboard asking a question, a cheerful little boy Bunty in school uniform standing at his desk answering confidently, vivid colors"
+      "narration": "आज की कहानी है, पप्पू और उसके पापा। पप्पू स्कूल से रिज़ल्ट लेकर घर आया। दरवाज़े पर ही रुककर बोला, पापा, एक अच्छी ख़बर है, और एक बुरी। पापा ने कहा, पहले अच्छी वाली सुनाओ। पप्पू बोला, पापा, मैं फेल नहीं हुआ।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a little Indian schoolboy Pappu standing at the door of a home holding a report card behind his back with a nervous smile, his father in a kurta sitting on a chair looking curious, vivid colors"
     },
     {
-      "narration": "टीचर खुश होकर बोली, शाबाश! फिर उसने पूछा, अब ये बताओ, तुम्हारे पास पाँच आम हों, और मैं दो छीन लूँ, तो? बंटी ने थोड़ा सोचा, और बोला, मैडम, तब भी तीन आम बचेंगे।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a smiling Indian teacher clapping in a classroom, a little schoolboy Bunty scratching his head thinking with a thought bubble of mangoes, vivid colors"
+      "narration": "पापा खुश होकर बोले, शाबाश बेटा! उन्होंने पप्पू को गले लगा लिया। फिर पूछा, अब बुरी ख़बर बताओ। पप्पू ने धीरे से कहा, पापा, मैं स्कूल गया ही नहीं था, तो फेल कैसे होता।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a happy Indian father hugging his little son Pappu, the boy whispering something in his ear with a guilty grin, vivid colors"
     },
     {
-      "narration": "टीचर हैरान रह गई। उसने पूछा, कैसे? बंटी ने मासूम चेहरे से कहा, मैडम, बाकी तीन आम तो मैंने पहले ही खा लिए थे। इसलिए पाँच थे ही नहीं!",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a shocked Indian teacher with wide eyes and open mouth, a mischievous little boy Bunty with an innocent grin and mango juice on his face, a mango seed on his desk, vivid colors"
+      "narration": "पापा की आँखें फटी रह गईं। उन्होंने झट से चप्पल उठाई। पप्पू आगे-आगे भागा, पापा पीछे-पीछे, पूरे मोहल्ले में।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a little boy Pappu running fast down an Indian village lane, his angry father chasing him holding a slipper in the air, neighbours watching and laughing, vivid colors"
     },
     {
-      "narration": "टीचर ने अपना सिर पकड़ लिया। पूरी क्लास हँसते-हँसते लोटपोट हो गई। और बंटी, वो पीछे बैठकर मुस्कुराता रहा, जैसे कुछ हुआ ही न हो।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a teacher holding her head in despair, school children laughing loudly at their desks, Bunty smiling calmly in the back row, vivid colors"
+      "narration": "मम्मी बालकनी से ये सब देख रही थीं। वो हँसते हुए बोलीं, इसका बाप भी बचपन में ऐसा ही था। पापा ने रुककर पीछे देखा, और चप्पल धीरे से नीचे कर ली।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a smiling Indian mother in a saree laughing on a balcony, below in the lane the father stopping with a sheepish face and lowering his slipper, the boy Pappu peeking from behind a wall, vivid colors"
     },
     {
-      "narration": "तो दोस्तों, बंटी से हिसाब में जीतना मुश्किल है। अगर ये चुटकुला सुनकर हँसी आई, तो उस दोस्त को भेजिए जिसे हँसना पसंद है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a happy little boy Bunty holding a big juicy mango and giving a thumbs up with a wide smile, colorful confetti around, vivid colors"
+      "narration": "तो दोस्तों, पप्पू का रिज़ल्ट तो ऐसा ही रहा। अगर ये चुटकुला सुनकर हँसी आई, तो उस दोस्त को भेजिए जिसका रिज़ल्ट कभी अच्छा नहीं आया। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, funny comedy mood, a cheerful little boy Pappu with a big grin holding a report card up high, his parents laughing behind him, colorful confetti around, vivid colors"
     }
   ]
 }
