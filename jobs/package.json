@@ -1,31 +1,31 @@
 {
-  "title": "जहाँ आपकी कद्र नहीं, वहाँ ज़रूरी मत बनिए! जो हक नहीं जताता, उस पर आप भी हक मत जताइए",
-  "description": "एक बहू रात को अकेली बैठकर खुद से कहती है, जहाँ मेरी ज़रूरत ही नहीं थी, वहाँ मैं खुद को ज़रूरी क्यों समझती रही। जो जितना ज़रूरी समझे, उतना ही उसके पास जाइए। कोई आप पर हक नहीं जताता, तो आप भी उस पर हक मत जताइए। अगर ये बात आपके दिल को छू गई, तो इसे उस इंसान को भेजिए जो बार-बार उन्हीं के पास जाता है जो उसे धुतकारते हैं। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["कद्र", "बहू", "रिश्ते", "हक", "आत्मसम्मान", "जिंदगी", "दिलकीबात", "जीवनसीख", "भावुक", "Reels"],
-  "hook": "जहाँ आपकी ज़रूरत नहीं, वहाँ से दूर हट जाइए",
+  "title": "जिसकी माँ से नफ़रत हो, उसके बच्चों से कभी सच्चा प्यार नहीं होता! मुँह पर दिखावा, मन में दूरी",
+  "description": "लोग कहते हैं बच्चों से कभी नफ़रत नहीं होती। पर एक बहू ने देखा है, जिसे बच्चे की माँ से नफ़रत हो, उसे बच्चे से सच्चा प्यार कभी नहीं होता। मुँह पर प्यार दिखाया जा सकता है, पर मन में नहीं। अगर ये बात आपके दिल को छू गई, तो इसे उस इंसान को भेजिए जो ये दर्द समझता है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["बहू", "सासबहू", "माँ", "बच्चे", "रिश्ते", "सच्चाई", "दिलकीबात", "जीवनसीख", "भावुक", "Reels"],
+  "hook": "बच्चों से कभी नफ़रत नहीं होती, ऐसा कहते हैं लोग",
   "art_style": "indian_storybook",
-  "voice_style": "धीमी, थकी हुई पर शांत और सच्ची आवाज़ में, जैसे एक बहू रात में अकेले बैठकर खुद से बात कर रही हो। गुस्सा नहीं, बस दर्द और फिर सुकून। कोई नैरेटर नहीं, सिर्फ बहू की अपनी आवाज़",
+  "voice_style": "धीमी, भारी और सच्ची आवाज़ में, जैसे एक बहू अपने बच्चे को गोद में लेकर अपने मन की बात कह रही हो। गुस्सा नहीं, बस दर्द और सच्चाई। कोई नैरेटर नहीं, सिर्फ बहू की अपनी आवाज़",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "सुबह से रात तक मैं सबके लिए भागती रही। जिसने जब बुलाया, मैं तब हाज़िर थी। मुझे लगता था, इस घर को मेरी बहुत ज़रूरत है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bahu in a simple saree rushing around a busy home from kitchen to courtyard serving family members, warm morning light, soft vivid colors"
+      "narration": "लोग कहते हैं, बच्चों से तो कभी नफ़रत नहीं होती। मैं चुपचाप सुनती हूँ। क्योंकि मैंने कुछ और देखा है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bahu in a simple saree holding her baby close, standing quietly at the edge of a courtyard while family members talk in the background, soft vivid colors"
     },
     {
-      "narration": "पर जब मैंने अपनी बात कही, तो उन्होंने झिड़क दिया। बोले, तुम्हारी ज़रूरत किसे है, अपना काम करो। मैं चुप रह गई।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bahu standing quietly with lowered eyes while family members wave her away dismissively in a home courtyard, soft vivid colors"
+      "narration": "सबके सामने सासू माँ मेरे बच्चे को गोद में लेकर खूब लाड़ दिखाती हैं। पर उनकी नज़र, तिरछी होकर मुझ पर रहती है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, an Indian mother-in-law in a saree holding a baby with a wide smile in front of guests while her eyes glance sideways coldly at the young bahu standing nearby, soft vivid colors"
     },
     {
-      "narration": "रात को अकेली बैठकर सोचा, जहाँ मेरी ज़रूरत ही नहीं थी, वहाँ मैं खुद को ज़रूरी क्यों समझती रही। जो मुझे बार-बार धुतकारता रहा, मैं उसी के पास बार-बार क्यों गई।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a tired young Indian bahu sitting alone at night near a window with a thoughtful sad face, warm dim lamp light, everyone asleep, soft vivid colors"
+      "narration": "और जैसे ही मैं कमरे में जाती हूँ, वो बच्चे को दूर कर देती हैं। चेहरा सख़्त हो जाता है। बच्चा सब देखता है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, an Indian mother-in-law with a stern face handing a baby away as the young bahu enters the room, the small baby looking up with wide innocent eyes, soft vivid colors"
     },
     {
-      "narration": "अब मैंने तय कर लिया है। जो जितना ज़रूरी समझे, मैं उतना ही उसके पास जाऊँगी। जो मुझ पर हक नहीं जताता, मैं भी उस पर हक नहीं जताऊँगी।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bahu with a calm resolved expression, one hand on her heart, a faint gentle glow around her, soft vivid colors"
+      "narration": "मैंने समझ लिया है। जिसे मुझसे नफ़रत है, उसे मेरे बच्चे से सच्चा प्यार कभी नहीं होगा। मुँह पर प्यार हो सकता है, पर मन में कभी नहीं।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bahu sitting alone at night with her baby in her lap, a calm sad but understanding face, warm dim lamp light, soft vivid colors"
     },
     {
-      "narration": "अब मेरा मन हल्का है। जहाँ कद्र न हो, वहाँ से चुपचाप हट जाइए। किसी से इतना लगाव मत रखिए कि वो धुतकारे और आप फिर भी उसके पास जाएँ। ये बात उसे भेजिए जो बार-बार उन्हीं के पास जाता है जो उसकी कद्र नहीं करते। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bahu smiling softly with peace on her face while doing her own work in a sunlit corner of the home, feeling of calm and self respect, soft vivid colors"
+      "narration": "मेरा बच्चा मेरी ताक़त है। मैं उसे सीने से लगाकर कहती हूँ, तुझे सच्चा प्यार मैं दूँगी। ये बात उसे भेजिए जो ये दर्द समझता है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bahu hugging her baby tightly to her chest with a soft loving smile and a faint warm glow around them, feeling of strength and love, soft vivid colors"
     }
   ]
 }
