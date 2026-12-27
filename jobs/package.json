@@ -1,31 +1,31 @@
 {
-  "title": "अब मुझे किसी से कुछ नहीं चाहिए! सुकून चाहिए तो ये तीन चीज़ें छोड़ दो",
-  "description": "एक बहू अकेले बैठी खुद से कहती है, मैंने उम्मीद रखकर देख ली, बहस करके देख ली, सब कुछ करके देख लिया। अब न बहस, न सफाई, न उम्मीद। सुकून चाहिए तो ये तीन चीज़ें छोड़ दो। अगर आपके दिल को ये बात छू गई, तो इसे उस इंसान को भेजिए जो सबके लिए करते-करते थक गया है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["सुकून", "बहू", "जिंदगी", "बहस", "सफाई", "उम्मीद", "दिलकीबात", "जीवनसीख", "भावुक", "Reels"],
-  "hook": "अब मुझे किसी से कुछ नहीं चाहिए",
+  "title": "जहाँ आपकी कद्र नहीं, वहाँ ज़रूरी मत बनिए! जो हक नहीं जताता, उस पर आप भी हक मत जताइए",
+  "description": "एक बहू रात को अकेली बैठकर खुद से कहती है, जहाँ मेरी ज़रूरत ही नहीं थी, वहाँ मैं खुद को ज़रूरी क्यों समझती रही। जो जितना ज़रूरी समझे, उतना ही उसके पास जाइए। कोई आप पर हक नहीं जताता, तो आप भी उस पर हक मत जताइए। अगर ये बात आपके दिल को छू गई, तो इसे उस इंसान को भेजिए जो बार-बार उन्हीं के पास जाता है जो उसे धुतकारते हैं। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["कद्र", "बहू", "रिश्ते", "हक", "आत्मसम्मान", "जिंदगी", "दिलकीबात", "जीवनसीख", "भावुक", "Reels"],
+  "hook": "जहाँ आपकी ज़रूरत नहीं, वहाँ से दूर हट जाइए",
   "art_style": "indian_storybook",
-  "voice_style": "धीमी, थकी हुई पर शांत और सच्ची आवाज़ में, जैसे एक बहू रात में अकेले बैठकर खुद से बात कर रही हो। गुस्सा नहीं, बस थकान और सुकून। कोई नैरेटर नहीं, सिर्फ बहू की अपनी आवाज़",
+  "voice_style": "धीमी, थकी हुई पर शांत और सच्ची आवाज़ में, जैसे एक बहू रात में अकेले बैठकर खुद से बात कर रही हो। गुस्सा नहीं, बस दर्द और फिर सुकून। कोई नैरेटर नहीं, सिर्फ बहू की अपनी आवाज़",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "रात हो गई है, घर में सब सो गए हैं। मैं अकेली बैठी हूँ, सामने खाने की थाली है। और आज मैं खुद से कह रही हूँ, मैंने उम्मीद रखकर भी देख ली।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a tired young Indian bahu in a simple saree sitting alone at night on the floor of a quiet home with a plate of food in front of her, warm dim lamp light, everyone else asleep in the background, soft vivid colors"
+      "narration": "सुबह से रात तक मैं सबके लिए भागती रही। जिसने जब बुलाया, मैं तब हाज़िर थी। मुझे लगता था, इस घर को मेरी बहुत ज़रूरत है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bahu in a simple saree rushing around a busy home from kitchen to courtyard serving family members, warm morning light, soft vivid colors"
     },
     {
-      "narration": "सबके लिए सब कुछ करके देख लिया। बहस भी करके देख ली। पर कुछ नहीं बदला। न किसी को मेरी मेहनत दिखी, न मेरी बात सुनी गई।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bahu with a calm tired face remembering her day, faint scenes of her cooking and cleaning in the background while family members look away, soft vivid colors"
+      "narration": "पर जब मैंने अपनी बात कही, तो उन्होंने झिड़क दिया। बोले, तुम्हारी ज़रूरत किसे है, अपना काम करो। मैं चुप रह गई।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bahu standing quietly with lowered eyes while family members wave her away dismissively in a home courtyard, soft vivid colors"
     },
     {
-      "narration": "इसलिए अब मुझे किसी को सफाई नहीं देनी। जिसको जो कहना है, वो कहता रहे। मैं अपनी जगह शांत हूँ। जो मुझे समझना चाहेगा, वो बिना सफाई के भी समझ जाएगा।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a peaceful young Indian bahu sitting calmly with a faint gentle smile while shadowy figures of relatives talk behind her, but their words fade away, soft vivid colors"
+      "narration": "रात को अकेली बैठकर सोचा, जहाँ मेरी ज़रूरत ही नहीं थी, वहाँ मैं खुद को ज़रूरी क्यों समझती रही। जो मुझे बार-बार धुतकारता रहा, मैं उसी के पास बार-बार क्यों गई।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a tired young Indian bahu sitting alone at night near a window with a thoughtful sad face, warm dim lamp light, everyone asleep, soft vivid colors"
     },
     {
-      "narration": "अब मैं किसी के लिए इतना नहीं करूँगी कि वो उन्हें ज़्यादा लगे। मैं उतना ही करूँगी, जितना मैं खाती हूँ। उससे ज़्यादा, मैं करूँगी ही नहीं।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, close view of a young Indian bahu lifting a small bite of food from her plate with a calm resolved expression, warm lamp light, soft vivid colors"
+      "narration": "अब मैंने तय कर लिया है। जो जितना ज़रूरी समझे, मैं उतना ही उसके पास जाऊँगी। जो मुझ पर हक नहीं जताता, मैं भी उस पर हक नहीं जताऊँगी।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bahu with a calm resolved expression, one hand on her heart, a faint gentle glow around her, soft vivid colors"
     },
     {
-      "narration": "अब न बहस, न सफाई, न उम्मीद। बस मैं, और मेरा सुकून। अगर आपको भी सुकून चाहिए, तो ये तीन चीज़ें छोड़ दीजिए, बहस, सफाई और उम्मीद। ये बात उसे भेजिए जो सबके लिए करते-करते थक गया है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bahu smiling softly in the dark room as she switches off the lamp, a faint warm glow around her, feeling of peace, soft vivid colors"
+      "narration": "अब मेरा मन हल्का है। जहाँ कद्र न हो, वहाँ से चुपचाप हट जाइए। किसी से इतना लगाव मत रखिए कि वो धुतकारे और आप फिर भी उसके पास जाएँ। ये बात उसे भेजिए जो बार-बार उन्हीं के पास जाता है जो उसकी कद्र नहीं करते। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bahu smiling softly with peace on her face while doing her own work in a sunlit corner of the home, feeling of calm and self respect, soft vivid colors"
     }
   ]
 }
