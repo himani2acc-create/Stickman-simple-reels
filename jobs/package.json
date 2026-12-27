@@ -1,31 +1,31 @@
 {
-  "title": "जिसकी माँ से नफ़रत हो, उसके बच्चों से कभी सच्चा प्यार नहीं होता! मुँह पर दिखावा, मन में दूरी",
-  "description": "लोग कहते हैं बच्चों से कभी नफ़रत नहीं होती। पर एक बहू ने देखा है, जिसे बच्चे की माँ से नफ़रत हो, उसे बच्चे से सच्चा प्यार कभी नहीं होता। मुँह पर प्यार दिखाया जा सकता है, पर मन में नहीं। अगर ये बात आपके दिल को छू गई, तो इसे उस इंसान को भेजिए जो ये दर्द समझता है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["बहू", "सासबहू", "माँ", "बच्चे", "रिश्ते", "सच्चाई", "दिलकीबात", "जीवनसीख", "भावुक", "Reels"],
-  "hook": "बच्चों से कभी नफ़रत नहीं होती, ऐसा कहते हैं लोग",
+  "title": "मेरा सबके साथ अच्छा होने का सफ़र, इसी दिसंबर में ख़त्म होता है! अब सिर्फ़ अपने लिए जिऊँगी",
+  "description": "एक बहू दिसंबर की आख़िरी रात अकेली बैठकर कहती है, मैं सबके साथ अच्छी बनकर रही, सबकी सुनी, सबका किया, पर मुझे किसने पूछा। मेरा सबके साथ अच्छा होने का सफ़र, इसी दिसंबर में ख़त्म होता है। अब मैं बुरी नहीं बनूँगी, पर सबके लिए खुद को ख़त्म भी नहीं करूँगी। अगर ये बात आपके दिल को छू गई, तो इसे उस इंसान को भेजिए जो सबके लिए अच्छा बनते-बनते थक गया है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["दिसंबर", "नयासाल", "बहू", "आत्मसम्मान", "रिश्ते", "जिंदगी", "दिलकीबात", "जीवनसीख", "भावुक", "Reels"],
+  "hook": "मेरा सबके साथ अच्छा होने का सफ़र, इसी दिसंबर में ख़त्म होता है",
   "art_style": "indian_storybook",
-  "voice_style": "धीमी, भारी और सच्ची आवाज़ में, जैसे एक बहू अपने बच्चे को गोद में लेकर अपने मन की बात कह रही हो। गुस्सा नहीं, बस दर्द और सच्चाई। कोई नैरेटर नहीं, सिर्फ बहू की अपनी आवाज़",
+  "voice_style": "धीमी, थकी हुई पर शांत और सच्ची आवाज़ में, जैसे एक बहू साल की आख़िरी रात अकेले बैठकर खुद से बात कर रही हो। गुस्सा नहीं, बस थकान, फ़ैसला और सुकून। कोई नैरेटर नहीं, सिर्फ बहू की अपनी आवाज़",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "लोग कहते हैं, बच्चों से तो कभी नफ़रत नहीं होती। मैं चुपचाप सुनती हूँ। क्योंकि मैंने कुछ और देखा है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bahu in a simple saree holding her baby close, standing quietly at the edge of a courtyard while family members talk in the background, soft vivid colors"
+      "narration": "मैं सबके साथ अच्छी बनकर रही। सबकी सुनी, सबका किया, किसी को कभी मना नहीं किया। मैंने सोचा था, अच्छाई का बदला अच्छाई ही मिलता है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bahu in a simple saree smiling gently while serving tea and food to several family members in a busy home, warm light, soft vivid colors"
     },
     {
-      "narration": "सबके सामने सासू माँ मेरे बच्चे को गोद में लेकर खूब लाड़ दिखाती हैं। पर उनकी नज़र, तिरछी होकर मुझ पर रहती है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, an Indian mother-in-law in a saree holding a baby with a wide smile in front of guests while her eyes glance sideways coldly at the young bahu standing nearby, soft vivid colors"
+      "narration": "पर बदले में मुझे ताने मिले। किसी ने कद्र नहीं की, किसी ने शुक्रिया नहीं कहा। जितना मैंने किया, उसे बस मेरा फ़र्ज़ कह दिया गया।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bahu standing with a tired quiet face while family members point and taunt her in a home courtyard, nobody looking at her with kindness, soft vivid colors"
     },
     {
-      "narration": "और जैसे ही मैं कमरे में जाती हूँ, वो बच्चे को दूर कर देती हैं। चेहरा सख़्त हो जाता है। बच्चा सब देखता है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, an Indian mother-in-law with a stern face handing a baby away as the young bahu enters the room, the small baby looking up with wide innocent eyes, soft vivid colors"
+      "narration": "आज दिसंबर की आख़िरी रात है। मैं अकेली बैठकर सोच रही हूँ, इस पूरे साल मैंने सबको खुश रखा। पर मुझे किसने पूछा, कि मैं कैसी हूँ।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bahu sitting alone near a window on a quiet winter night, a wall calendar showing the last days of December, warm dim lamp light, thoughtful sad face, soft vivid colors"
     },
     {
-      "narration": "मैंने समझ लिया है। जिसे मुझसे नफ़रत है, उसे मेरे बच्चे से सच्चा प्यार कभी नहीं होगा। मुँह पर प्यार हो सकता है, पर मन में कभी नहीं।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bahu sitting alone at night with her baby in her lap, a calm sad but understanding face, warm dim lamp light, soft vivid colors"
+      "narration": "इसलिए मैंने फ़ैसला कर लिया है। मेरा सबके साथ अच्छा होने का सफ़र, इसी दिसंबर में ख़त्म होता है। अब मैं बुरी नहीं बनूँगी, पर सबके लिए खुद को ख़त्म भी नहीं करूँगी।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bahu with a calm resolved expression turning a calendar page, one hand on her heart, a faint gentle glow around her, soft vivid colors"
     },
     {
-      "narration": "मेरा बच्चा मेरी ताक़त है। मैं उसे सीने से लगाकर कहती हूँ, तुझे सच्चा प्यार मैं दूँगी। ये बात उसे भेजिए जो ये दर्द समझता है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bahu hugging her baby tightly to her chest with a soft loving smile and a faint warm glow around them, feeling of strength and love, soft vivid colors"
+      "narration": "नया साल आ गया है। आज मैं अपने लिए चाय बना रही हूँ, और मेरे चेहरे पर सुकून है। अगर आप भी सबके लिए अच्छा बनते-बनते थक गए हैं, तो ये बात उन्हें भेजिए। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bahu smiling softly at sunrise while pouring herself a cup of tea in a peaceful kitchen corner, new year morning light, feeling of calm and self respect, soft vivid colors"
     }
   ]
 }
