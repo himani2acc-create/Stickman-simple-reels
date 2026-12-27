@@ -1,31 +1,31 @@
 {
-  "title": "मेरा सबके साथ अच्छा होने का सफ़र, इसी दिसंबर में ख़त्म होता है! अब सिर्फ़ अपने लिए जिऊँगी",
-  "description": "एक बहू दिसंबर की आख़िरी रात अकेली बैठकर कहती है, मैं सबके साथ अच्छी बनकर रही, सबकी सुनी, सबका किया, पर मुझे किसने पूछा। मेरा सबके साथ अच्छा होने का सफ़र, इसी दिसंबर में ख़त्म होता है। अब मैं बुरी नहीं बनूँगी, पर सबके लिए खुद को ख़त्म भी नहीं करूँगी। अगर ये बात आपके दिल को छू गई, तो इसे उस इंसान को भेजिए जो सबके लिए अच्छा बनते-बनते थक गया है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["दिसंबर", "नयासाल", "बहू", "आत्मसम्मान", "रिश्ते", "जिंदगी", "दिलकीबात", "जीवनसीख", "भावुक", "Reels"],
-  "hook": "मेरा सबके साथ अच्छा होने का सफ़र, इसी दिसंबर में ख़त्म होता है",
+  "title": "सास ने बिस्तर गीला कर दिया, रोते हुए बोली, मैंने तुम्हारा काम बढ़ा दिया! तब बहू ने जो कहा, सबको रुला गया",
+  "description": "बुज़ुर्ग सास ने बिस्तर गीला कर दिया और रोते हुए बोली, देखो, मैंने तुम्हारा काम बढ़ा दिया। तब बहू को याद आया, शादी के दूसरे दिन इसी सास ने चाय का कप थमाकर कहा था, डरो मत, मैं हूँ ना। गर्भ में बच्चा था तो झाड़ू भी नहीं लगाने दी, बच्चा हुआ तो रात-रात भर साथ जागी। आज बहू वही लौटा रही है। जो आज बोओगे, कल वही पाओगे। बहू को बेटी मानिए। अगर ये कहानी आपके दिल को छू गई, तो इसे किसी सास या बहू को भेजिए। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["सासबहू", "सास", "बहू", "कर्मोंकाहिसाब", "रिश्ते", "बुढ़ापा", "दिलकीबात", "जीवनसीख", "भावुक", "Reels"],
+  "hook": "सास ने बिस्तर गीला कर दिया, और रोते हुए कहा, मैंने तुम्हारा काम बढ़ा दिया",
   "art_style": "indian_storybook",
-  "voice_style": "धीमी, थकी हुई पर शांत और सच्ची आवाज़ में, जैसे एक बहू साल की आख़िरी रात अकेले बैठकर खुद से बात कर रही हो। गुस्सा नहीं, बस थकान, फ़ैसला और सुकून। कोई नैरेटर नहीं, सिर्फ बहू की अपनी आवाज़",
+  "voice_style": "धीमी, भारी और भीगी हुई आवाज़ में, जैसे एक बहू अपनी बूढ़ी सास के पास बैठकर पुरानी यादें दोहरा रही हो। शुरुआत में दर्द, यादों में प्यार और गर्मजोशी, आख़िर में अपनापन और सुकून। कोई नैरेटर नहीं, सिर्फ बहू की अपनी आवाज़",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "मैं सबके साथ अच्छी बनकर रही। सबकी सुनी, सबका किया, किसी को कभी मना नहीं किया। मैंने सोचा था, अच्छाई का बदला अच्छाई ही मिलता है।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bahu in a simple saree smiling gently while serving tea and food to several family members in a busy home, warm light, soft vivid colors"
+      "narration": "आज मेरी बूढ़ी सास का बिस्तर गीला हो गया। वो शर्मिंदा होकर रोने लगीं, और बोलीं, देखो, मैंने तुम्हारा काम बढ़ा दिया। मैं उनके पास बैठी, और मुझे कुछ साल पुरानी बात याद आ गई।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, an elderly Indian mother-in-law sitting on a bed with tears in her eyes and an ashamed face, a young bahu sitting beside her with a gentle worried expression, soft morning light in a simple home, soft vivid colors"
     },
     {
-      "narration": "पर बदले में मुझे ताने मिले। किसी ने कद्र नहीं की, किसी ने शुक्रिया नहीं कहा। जितना मैंने किया, उसे बस मेरा फ़र्ज़ कह दिया गया।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bahu standing with a tired quiet face while family members point and taunt her in a home courtyard, nobody looking at her with kindness, soft vivid colors"
+      "narration": "शादी का दूसरा दिन था। मैं सुबह देर से उठी, घबराकर नहाई और किचन की तरफ़ भागी। आठ बज चुके थे, और सासू माँ वहीं खड़ी थीं। मुझे लगा, आज डाँट पड़ेगी। पर उन्होंने चाय का कप थमाया और बोलीं, डरो मत, मैं हूँ ना। ये दिन लौटकर नहीं आते, शादी को एंजॉय करो।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a nervous newly married Indian bahu in a bright saree at a kitchen doorway in the morning while a kind middle-aged mother-in-law smiles warmly and hands her a cup of tea, soft vivid colors"
     },
     {
-      "narration": "आज दिसंबर की आख़िरी रात है। मैं अकेली बैठकर सोच रही हूँ, इस पूरे साल मैंने सबको खुश रखा। पर मुझे किसने पूछा, कि मैं कैसी हूँ।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bahu sitting alone near a window on a quiet winter night, a wall calendar showing the last days of December, warm dim lamp light, thoughtful sad face, soft vivid colors"
+      "narration": "कुछ दिन बाद मैं माँ बनने वाली थी। सासू माँ ने मुझे बहुत लाड़ किया, अपने हाथ से खाना खिलाया। मैं झाड़ू उठाती, तो वो रोक देतीं, कहतीं, अभी मेरा पोता सो रहा है।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a pregnant Indian bahu holding a broom in a courtyard while her loving mother-in-law gently takes it from her hands and leads her to sit, a plate of food waiting, soft vivid colors"
     },
     {
-      "narration": "इसलिए मैंने फ़ैसला कर लिया है। मेरा सबके साथ अच्छा होने का सफ़र, इसी दिसंबर में ख़त्म होता है। अब मैं बुरी नहीं बनूँगी, पर सबके लिए खुद को ख़त्म भी नहीं करूँगी।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bahu with a calm resolved expression turning a calendar page, one hand on her heart, a faint gentle glow around her, soft vivid colors"
+      "narration": "फिर बच्चा हुआ। मैं रात-रात भर जागी, और सासू माँ मेरे साथ बैठी रहीं। जब मैं थककर रो पड़ी, तो उन्होंने मेरे सिर पर हाथ रखकर कहा, मैं हूँ ना।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a tired young bahu holding a newborn baby at night in a dim room while her mother-in-law sits beside her with a hand on her head, warm lamp light, soft vivid colors"
     },
     {
-      "narration": "नया साल आ गया है। आज मैं अपने लिए चाय बना रही हूँ, और मेरे चेहरे पर सुकून है। अगर आप भी सबके लिए अच्छा बनते-बनते थक गए हैं, तो ये बात उन्हें भेजिए। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bahu smiling softly at sunrise while pouring herself a cup of tea in a peaceful kitchen corner, new year morning light, feeling of calm and self respect, soft vivid colors"
+      "narration": "आज मैंने सासू माँ का हाथ थामा, और गीला बिस्तर बदलते हुए मुस्कुराकर कहा, माँजी, काम नहीं बढ़ा, आपका क़र्ज़ उतर रहा है। जो आपने मुझे दिया, वही आज मैं लौटा रही हूँ। जो आज बोओगे, कल वही पाओगे। बहू को बेटी मानिए। ये कहानी किसी सास या बहू को भेजिए। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a loving bahu smiling through tears while changing the bedsheet and holding the hand of her elderly mother-in-law who looks at her with gratitude, warm golden light, feeling of love and kindness returning, soft vivid colors"
     }
   ]
 }
