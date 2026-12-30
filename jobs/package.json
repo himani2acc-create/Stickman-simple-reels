@@ -1,31 +1,27 @@
 {
-  "title": "शादी के बाद पहली बार मायके आई बेटी, और माँ ने उसका कमरा वैसा ही रखा था",
-  "description": "शादी के बाद बेटी पहली बार मायके आई तो देखा, माँ ने उसका कमरा ज़रा भी नहीं बदला था। वही किताबें, वही गुड़िया, वही दुपट्टा। रात को माँ चुपके से आई और उसका माथा सहलाया, जैसे बचपन में। बेटी चाहे कितनी भी दूर चली जाए, माँ के दिल में उसका कमरा हमेशा वैसा ही रहता है। अपनी माँ को आज फ़ोन ज़रूर कीजिए। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-  "hashtags": ["माँबेटी", "मायका", "बेटी", "माँ", "रिश्ते", "दिलकीबात", "जीवनसीख", "भावुक", "विदाई", "Reels"],
-  "hook": "शादी के बाद पहली बार मायके आई बेटी, और माँ ने उसका कमरा वैसा ही रखा था",
+  "title": "इंसान सब भूल जाता है, पर जिसने दिल दुखाया, उसका चेहरा कभी नहीं भूलता!",
+  "description": "स्कूल में सबके सामने दोस्त ने कहा, तू किसी काम का नहीं है। सब हँसे और वो चुप रह गया। बीस साल बीत गए, वो बहुत कुछ भूल गया, पर वो एक लाइन और वो चेहरा नहीं भूला। बात कहने में एक पल लगता है, पर घाव भरने में उम्र निकल जाती है। किसी को इतना बुरा मत कहिए कि उसका दिल टूट जाए। ये कहानी उस इंसान को भेजिए जो बिना सोचे कुछ भी बोल देता है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+  "hashtags": ["दिलकीबात", "जीवनसीख", "रिश्ते", "दोस्ती", "शब्द", "ज़ख़्म", "भावुक", "सच्चीबात", "ज़िंदगी", "Reels"],
+  "hook": "इंसान सब भूल जाता है, पर जिसने दिल दुखाया, उसका चेहरा कभी नहीं भूलता",
   "art_style": "indian_storybook",
-  "voice_style": "धीमी, नरम और भीगी हुई आवाज़ में, जैसे एक बेटी अपने मायके की याद सुना रही हो। शुरुआत में उत्सुकता और खुशी, बीच में भावुकता, आख़िर में आँखें नम और अपनापन। कोई नैरेटर नहीं, सिर्फ बेटी की अपनी आवाज़",
+  "voice_style": "धीमी, गहरी और भीगी हुई आवाज़ में, जैसे एक आदमी अपने पुराने ज़ख़्म की बात शांति से सुना रहा हो। शुरुआत में दर्द, बीच में खामोशी, आख़िर में ठहराव और सीख। कोई नैरेटर नहीं, सिर्फ उस आदमी की अपनी आवाज़",
   "mood": "emotional",
   "scenes": [
     {
-      "narration": "शादी के बाद पहली बार मैं अपने मायके आई थी। दरवाज़े पर पहुँची ही थी कि माँ आँचल से हाथ पोंछते हुए दौड़ती आईं, और मुझे ऐसे देखा, जैसे सालों बाद देख रही हों।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young newly married Indian bride in a bright saree standing at the door of her childhood home while her mother runs towards her wiping her hands on her saree end, tears of joy, warm afternoon light, soft vivid colors"
+      "narration": "स्कूल का आख़िरी साल था। सबके सामने मेरे दोस्त ने हँसकर कहा, तू किसी काम का नहीं है। पूरी क्लास हँस पड़ी, और मैं चुप रह गया। मैंने कुछ नहीं कहा, पर वो लाइन मेरे दिल में उतर गई।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a quiet Indian schoolboy sitting at his desk with a hurt face while classmates laugh and a friend points at him, bright classroom with soft light, soft vivid colors"
     },
     {
-      "narration": "मैं अपने पुराने कमरे में गई, तो रुक गई। किताबें वैसी ही थीं, गुड़िया वैसी ही, और दुपट्टा वैसे ही टँगा था। बिस्तर पर साफ़ चादर बिछी थी, जैसे माँ रोज़ मेरा इंतज़ार करती थीं।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian bride standing in her old childhood bedroom touching her old books and doll, a dupatta hanging on the wall, a neatly made bed with a clean sheet, soft golden light, soft vivid colors"
+      "narration": "साल बीतते गए। मैंने पढ़ाई की, मेहनत की, और बहुत कुछ भूल गया। कितने त्योहार, कितने चेहरे, कितनी बातें। पर वो एक लाइन मैं कभी नहीं भूला।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a young Indian man studying late at night under a lamp, calendar pages flying past, a faint memory bubble of a laughing classroom behind him, soft vivid colors"
     },
     {
-      "narration": "रात को मैं सोने का नाटक कर रही थी। तभी माँ चुपके से आईं, मेरे पास बैठीं, और मेरा माथा सहलाने लगीं, जैसे बचपन में सहलाती थीं। मेरी आँखों से आँसू बहते रहे, पर मैंने उन्हें बताया नहीं।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, at night a mother sitting on the edge of the bed gently stroking the forehead of her grown daughter who pretends to sleep with a tear on her cheek, dim warm lamp light, soft vivid colors"
+      "narration": "बीस साल बाद बाज़ार में वही दोस्त मिल गया। वो हँसकर गले मिलने आया। उसे कुछ याद भी नहीं था। पर मुझे वही दिन, वही हँसी और वही चेहरा याद आ गया।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a busy Indian market lane where a smiling middle-aged man opens his arms to hug an old friend who stands still with a distant pained look, soft vivid colors"
     },
     {
-      "narration": "सुबह माँ ने मेरी पसंद का नाश्ता बनाया। मैं खाती रही, और माँ बस मुझे देखती रहीं। मैंने कहा, माँ, आप भी खाइए। वो मुस्कुराकर बोलीं, मेरा तो पेट तुझे देखकर ही भर गया।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a daughter eating breakfast at a simple kitchen floor mat while her mother sits beside her smiling lovingly and watching her, plates of paratha and sweets, soft morning light, soft vivid colors"
-    },
-    {
-      "narration": "जाते वक़्त मैंने माँ को गले लगाया, तो वो धीरे से बोलीं, बेटी, ये कमरा हमेशा तेरा है। उस दिन समझ आया, बेटी कितनी भी दूर चली जाए, माँ के दिल में उसका कमरा हमेशा वैसा ही रहता है। अपनी माँ को आज फ़ोन ज़रूर कीजिए। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
-      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a daughter hugging her mother tightly at the doorway of their home with a small bag in hand, both with tears and soft smiles, golden evening light, soft vivid colors"
+      "narration": "मैंने मुस्कुराकर हाथ मिला लिया, पर दिल का घाव वहीं था। बात कहने में एक पल लगता है, पर घाव भरने में उम्र निकल जाती है। किसी को इतना बुरा मत कहिए कि उसका दिल टूट जाए। ये कहानी उस इंसान को भेजिए जो बिना सोचे बोल देता है। शेयर कीजिए, कमेंट कीजिए, और फॉलो ज़रूर कीजिए।",
+      "image_prompt": "Colorful full-frame vertical 9:16 illustration in Indian storybook style, emotional mood, a man shaking hands with a polite smile while his other hand rests on his chest, golden evening light, a soft glowing heart with a faint crack, soft vivid colors"
     }
   ]
 }
